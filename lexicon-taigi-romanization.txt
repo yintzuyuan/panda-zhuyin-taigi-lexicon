@@ -100,6 +100,7 @@
 䆀甲有齊勻	ㆠㄞˋ ㄍㄚㆷ ㄨ˫ ㄐㄧㄠˊ ㄨㄣˊ	bái kah ū tsiâu-ûn	bái kah ū chiâu-ûn
 䆀甲死絕	ㆠㄞˋ ㄍㄚㆷ ㄒㄧˋ ㄗㆤㆷ̇	bái kah sí-tse̍h	bái kah sí-che̍h
 䆀空	ㆠㄞˋ ㄎㄤ	bái-khang	bái-khang
+䆀豆	ㆠㄞˋ ㄉㄠ˫	bái-tāu	bái-tāu
 䆀豆仔	ㆠㄞˋ ㄉㄠ˫ ㄚˋ	bái-tāu-á	bái-tāu-á
 䆀貨	ㆠㄞˋ ㄏㄨㆤ˪	bái-huè	bái-hòe
 䇭履仔	ㄌㄛˋ ㄌㄧˋ ㄚˋ	ló-lí-á	ló-lí-á
@@ -188,6 +189,8 @@
 一例一休	ㄧㆵ ㄌㆤ˫ ㄧㆵ ㄏㄧㄨ	it-lē-it-hiu	it-lē-it-hiu
 一例一歇	ㄐㄧㆵ̇ ㄌㆤ˫ ㄐㄧㆵ̇ ㄏㄧㄛㆷ	tsi̍t lē tsi̍t hioh	chi̍t lē chi̍t hioh
 一例一歇	ㄧㆵ ㄌㆤ˫ ㄧㆵ ㄏㄧㄛㆷ	it-lē-it-hioh	it-lē-it-hioh
+一個外月	ㄐㄧㆵ̇ ㄍㄛ˪ ㆣㄨㄚ˫ ㆣㄨㆤㆷ̇	tsi̍t kò-guā-gue̍h	chi̍t kò-gōa-goe̍h
+一個外月	ㄐㄧㆵ̇ ㄍㄛ˪ ㆣㄨㄚ˫ ㆣㆤㆷ̇	tsi̍t kò-guā-ge̍h	chi̍t kò-gōa-ge̍h
 一個月	ㄐㄧㆵ̇ ㄍㄛ˪ ㆣㄨㆤㆷ̇	tsi̍t kò gue̍h	chi̍t kò goe̍h
 一個月	ㄐㄧㆵ̇ ㄍㄛ˪ ㆣㆤㆷ̇	tsi̍t kò ge̍h	chi̍t kò ge̍h
 一個月內	ㄐㄧㆵ̇ ㄍㄛ˪ ㆣㄨㆤㆷ̇ ㄌㄞ˫	tsi̍t kò gue̍h lāi	chi̍t kò goe̍h lāi
@@ -238,8 +241,8 @@
 一去不還	ㄧㆵ ㄎㄧ˪ ㄅㄨㆵ ㄏㄨㄢˊ	it khì put huân	it khì put hoân
 一口井	ㄐㄧㆵ̇ ㄎㄠˋ ㄗㆥˋ	tsi̍t kháu tsénn	chi̍t kháu chéⁿ
 一口劍	ㄐㄧㆵ̇ ㄎㄠˋ ㄍㄧㆰ˪	tsi̍t kháu kiàm	chi̍t kháu kiàm
-一口灶	ㄐㄧㆵ̇ ㄎㄠˋ ㄗㄠ˪	tsi̍t kháu tsàu	chi̍t kháu chàu
-一口竈	ㄐㄧㆵ̇ ㄎㄠˋ ㄗㄠ˪	tsi̍t kháu tsàu	chi̍t kháu chàu
+一口灶	ㄐㄧㆵ̇ ㄎㄠˋ ㄗㄠ˪	tsi̍t kháu-tsàu	chi̍t kháu-chàu
+一口竈	ㄐㄧㆵ̇ ㄎㄠˋ ㄗㄠ˪	tsi̍t kháu-tsàu	chi̍t kháu-chàu
 一句半句	ㄐㄧㆵ̇ ㄍㄨ˪ ㄅㄨㆩ˪ ㄍㄨ˪	tsi̍t-kù-puànn-kù	chi̍t-kù-pòaⁿ-kù
 一句話	ㄐㄧㆵ̇ ㄍㄨ˪ ㄨㆤ˫	tsi̍t kù uē	chi̍t kù ōe
 一只衛生紙	ㄐㄧㆵ̇ ㄐㄧˋ ㄨㆤ˫ ㄒㄧㄥ ㄗㄨㄚˋ	tsi̍t tsí uē-sing-tsuá	chi̍t chí ōe-seng-chóa
@@ -270,8 +273,8 @@
 一坵田	ㄐㄧㆵ̇ ㄎㄨ ㄘㄢˊ	tsi̍t khu tshân	chi̍t khu chhân
 一垺尿	ㄐㄧㆵ̇ ㄅㄨˊ ㄌㄧㄛ˫	tsi̍t-pû-liō	chi̍t-pû-liō
 一垺尿	ㄐㄧㆵ̇ ㄅㄨˊ ㆢㄧㄛ˫	tsi̍t-pû-jiō	chi̍t-pû-jiō
-一垺屎	ㄐㄧㆵ̇ ㄅㄨˊ ㄙㄞˋ	tsi̍t-pû-sái	chi̍t-pû-sái
-一垺屎	ㄐㄧㆵ̇ ㄆㄨˊ ㄙㄞˋ	tsi̍t-phû-sái	chi̍t-phû-sái
+一垺屎	ㄐㄧㆵ̇ ㄅㄨˊ ㄙㄞˋ	tsi̍t pû sái	chi̍t pû sái
+一垺屎	ㄐㄧㆵ̇ ㄆㄨˊ ㄙㄞˋ	tsi̍t phû sái	chi̍t phû sái
 一垺草	ㄐㄧㆵ̇ ㄅㄨˊ ㄘㄠˋ	tsi̍t pû tsháu	chi̍t pû chháu
 一堵壁	ㄐㄧㆵ̇ ㄉㆦˋ ㄅㄧㄚㆷ	tsi̍t tóo piah	chi̍t tó͘ piah
 一塊	ㄐㄧㆵ̇ ㄉㆤ˪	tsi̍t-tè	chi̍t-tè
@@ -294,7 +297,7 @@
 一大片	ㄐㄧㆵ̇ ㄉㄨㄚ˫ ㄆㆪ˪	tsi̍t-tuā-phìnn	chi̍t-tōa-phìⁿ
 一大箱的冊	ㄐㄧㆵ̇ ㄉㄨㄚ˫ ㄒㄧㆫ ㆤˊ ㄘㆤㆷ	tsi̍t tuā siunn ê tsheh	chi̍t tōa siuⁿ ê chheh
 一失一得	ㄧㆵ ㄒㄧㆵ ㄧㆵ ㄉㄧㆵ	it-sit it-tit	it-sit it-tit
-一套衫	ㄐㄧㆵ̇ ㄊㄛ˪ ㄙㆩ	tsi̍t-thò-sann	chi̍t-thò-saⁿ
+一套衫	ㄐㄧㆵ̇ ㄊㄛ˪ ㄙㆩ	tsi̍t thò sann	chi̍t thò saⁿ
 一女中	ㄧㆵ ㄌㄨˋ ㄉㄧㆲ	It-lú-tiong	It-lú-tiong
 一子	ㄐㄧㆵ̇ ㄌㄧˋ	tsi̍t-lí	chi̍t-lí
 一子	ㄐㄧㆵ̇ ㆢㄧˋ	tsi̍t-jí	chi̍t-jí
@@ -326,15 +329,15 @@
 一尾魚落鼎	ㄐㄧㆵ̇ ㆠㄨㆤˋ ㄏㄧˊ ㄌㄛㆷ̇ ㄉㄧㆩˋ	tsi̍t-bué-hî lo̍h tiánn	chi̍t-bóe-hî lo̍h tiáⁿ
 一屑仔	ㄐㄧㆵ̇ ㄙㄨㆵ ㄚˋ	tsi̍t-sut-á	chi̍t-sut-á
 一岫鴨仔	ㄐㄧㆵ̇ ㄒㄧㄨ˫ ㄚㆷ ㄚˋ	tsi̍t siū ah-á	chi̍t siū ah-á
-一工	ㄐㄧㆵ̇ ㄍㄤ	tsi̍t-kang	chi̍t-kang
+一工	ㄐㄧㆵ̇ ㄍㄤ	tsi̍t kang	chi̍t kang
 一工到暗	ㄐㄧㆵ̇ ㄍㄤ ㄍㄠ˪ ㆰ˪	tsi̍t-kang kàu-àm	chi̍t-kang kàu-àm
 一工貼貼	ㄐㄧㆵ̇ ㄍㄤ ㄉㄚㆷ ㄉㄚㆷ	tsi̍t kang tah-tah	chi̍t kang tah-tah
 一己	ㄧㆵ ㄍㄧˋ	it-kí	it-kí
 一帆風順	ㄧㆵ ㄆㄤˊ ㄏㆲ ㄙㄨㄣ˫	it-phâng hong-sūn	it-phâng hong-sūn
 一帆風順	ㄧㆵ ㄏㄨㄢˊ ㄏㆲ ㄙㄨㄣ˫	it-huân-hong-sūn	it-hoân-hong-sūn
 一帕塗	ㄐㄧㆵ̇ ㄆㆤ˪ ㄊㆦˊ	tsi̍t phè thôo	chi̍t phè thô͘
-一帖藥	ㄐㄧㆵ̇ ㄊㄧㄚㆴ ㄧㄛㆷ̇	tsi̍t-thiap-io̍h	chi̍t-thiap-io̍h
-一帖藥仔	ㄐㄧㆵ̇ ㄊㄧㄚㆴ ㄧㄛㆷ̇ ㄚˋ	tsi̍t-thiap-io̍h-á	chi̍t-thiap-io̍h-á
+一帖藥	ㄐㄧㆵ̇ ㄊㄧㄚㆴ ㄧㄛㆷ̇	tsi̍t thiap io̍h	chi̍t thiap io̍h
+一帖藥仔	ㄐㄧㆵ̇ ㄊㄧㄚㆴ ㄧㄛㆷ̇ ㄚˋ	tsi̍t thiap io̍h-á	chi̍t thiap io̍h-á
 一席之地	ㄧㆵ ㄒㄧㆻ̇ ㄐㄧ ㄉㄨㆤ˫	it-si̍k-tsi-tuē	it-se̍k-chi-tōe
 一席之地	ㄧㆵ ㄒㄧㆻ̇ ㄐㄧ ㄉㆤ˫	it-si̍k-tsi-tē	it-se̍k-chi-tē
 一帶	ㄧㆵ ㄉㄞ˪	it-tài	it-tài
@@ -360,8 +363,8 @@
 一座城	ㄐㄧㆵ̇ ㄗㄛ˫ ㄒㄧㆩˊ	tsi̍t tsō siânn	chi̍t chō siâⁿ
 一座山	ㄐㄧㆵ̇ ㄗㄛ˫ ㄙㄨㆩ	tsi̍t tsō suann	chi̍t chō soaⁿ
 一廂情願	ㄧㆵ ㄒㄧㆲ ㄐㄧㄥˊ ㆣㄨㄢ˫	it-siong-tsîng-guān	it-siong-chêng-goān
-一弓	ㄐㄧㆵ̇ ㄍㄧㄥ	tsi̍t-king	chi̍t-keng
-一弓	ㄐㄧㆵ̇ ㄍㄧㆲ	tsi̍t-kiong	chi̍t-kiong
+一弓	ㄐㄧㆵ̇ ㄍㄧㄥ	tsi̍t king	chi̍t keng
+一弓	ㄐㄧㆵ̇ ㄍㄧㆲ	tsi̍t kiong	chi̍t kiong
 一弓弓蕉	ㄐㄧㆵ̇ ㄍㄧㄥ ㄍㄧㄥ ㄐㄧㄛ	tsi̍t king king-tsio	chi̍t keng keng-chio
 一張批	ㄐㄧㆵ̇ ㄉㄧㆫ ㄆㄨㆤ	tsi̍t tiunn phue	chi̍t tiuⁿ phoe
 一張眠床	ㄐㄧㆵ̇ ㄉㄧㆫ ㆠㄧㄣˊ ㄘㆭˊ	tsi̍t tiunn bîn-tshn̂g	chi̍t tiuⁿ bîn-chhn̂g
@@ -379,6 +382,7 @@
 一必一中	ㄧㆵ ㄅㄧㆵ ㄧㆵ ㄉㄧㆲ˪	it-pit-it-tiòng	it-pit-it-tiòng
 一意孤行	ㄧㆵ ㄧ˪ ㄍㆦ ㄏㄧㄥˊ	it-ì-koo-hîng	it-ì-ko͘-hêng
 一應俱全	ㄧㆵ ㄧㄥ˪ ㄍㄨ˫ ㄗㄨㄢˊ	it-ìng-kū-tsuân	it-èng-kū-choân
+一戶	ㄐㄧㆵ̇ ㄏㆦ˫	tsi̍t hōo	chi̍t hō͘
 一戶人家	ㄐㄧㆵ̇ ㄏㆦ˫ ㄌㄧㄣˊ ㄍㆤ	tsi̍t hōo lîn-ke	chi̍t hō͘ lîn-ke
 一戶人家	ㄐㄧㆵ̇ ㄏㆦ˫ ㆢㄧㄣˊ ㄍㆤ	tsi̍t hōo jîn-ke	chi̍t hō͘ jîn-ke
 一所在	ㄐㄧㆵ̇ ㄙㆦˋ ㄗㄞ˫	tsi̍t-sóo-tsāi	chi̍t-só͘-chāi
@@ -424,9 +428,9 @@
 一方通行	ㄧㆵ ㄏㆲ ㄊㆲ ㄏㄧㄥˊ	it-hong-thong-hîng	it-hong-thong-hêng
 一方面	ㄐㄧㆵ̇ ㄏㆲ ㆠㄧㄣ˫	tsi̍t-hong-bīn	chi̍t-hong-bīn
 一旁	ㄐㄧㆵ̇ ㄅㄧㄥˊ	tsi̍t-pîng	chi̍t-pêng
-一日	ㄐㄧㆵ̇ ㄌㄧㆵ̇	tsi̍t-li̍t	chi̍t-li̍t
-一日	ㄐㄧㆵ̇ ㆢㄧㆵ̇	tsi̍t-ji̍t	chi̍t-ji̍t
-一日	ㄐㄧㆵ̇ ㆣㄧㆵ̇	tsi̍t-gi̍t	chi̍t-gi̍t
+一日	ㄐㄧㆵ̇ ㄌㄧㆵ̇	tsi̍t li̍t	chi̍t li̍t
+一日	ㄐㄧㆵ̇ ㆢㄧㆵ̇	tsi̍t ji̍t	chi̍t ji̍t
+一日	ㄐㄧㆵ̇ ㆣㄧㆵ̇	tsi̍t gi̍t	chi̍t gi̍t
 一日一日	ㄐㄧㆵ̇ ㄌㄧㆵ̇ ㄐㄧㆵ̇ ㄌㄧㆵ̇	tsi̍t-li̍t-tsi̍t-li̍t	chi̍t-li̍t-chi̍t-li̍t
 一日一日	ㄐㄧㆵ̇ ㆢㄧㆵ̇ ㄐㄧㆵ̇ ㆢㄧㆵ̇	tsi̍t-ji̍t-tsi̍t-ji̍t	chi̍t-ji̍t-chi̍t-ji̍t
 一日三行情	ㄐㄧㆵ̇ ㄌㄧㆵ̇ ㄙㆩ ㄏㄤˊ ㄐㄧㄥˊ	tsi̍t-li̍t sann hâng-tsîng	chi̍t-li̍t saⁿ hâng-chêng
@@ -457,11 +461,13 @@
 一月	ㄧㆵ ㆣㆤㆷ̇	it--ge̍h	it--ge̍h
 一月外	ㄐㄧㆵ̇ ㆣㄨㆤㆷ̇ ㆣㄨㄚ˫	tsi̍t-gue̍h-guā	chi̍t-goe̍h-gōa
 一月外	ㄐㄧㆵ̇ ㆣㆤㆷ̇ ㆣㄨㄚ˫	tsi̍t-ge̍h-guā	chi̍t-ge̍h-gōa
+一月外日	ㄐㄧㆵ̇ ㆣㄨㆤㆷ̇ ㆣㄨㄚ˫ ㆢㄧㆵ̇	tsi̍t gue̍h-guā-ji̍t	chi̍t goe̍h-gōa-ji̍t
+一月外日	ㄐㄧㆵ̇ ㆣㆤㆷ̇ ㆣㄨㄚ˫ ㄌㄧㆵ̇	tsi̍t ge̍h-guā-li̍t	chi̍t ge̍h-gōa-li̍t
 一月捅	ㄐㄧㆵ̇ ㆣㄨㆤㆷ̇ ㄊㆲˋ	tsi̍t-gue̍h-thóng	chi̍t-goe̍h-thóng
 一月捅	ㄐㄧㆵ̇ ㆣㆤㆷ̇ ㄊㆲˋ	tsi̍t-ge̍h-thóng	chi̍t-ge̍h-thóng
 一月日	ㄐㄧㆵ̇ ㆣㄨㆤㆷ̇ ㆢㄧㆵ̇	tsi̍t gue̍h-ji̍t	chi̍t goe̍h-ji̍t
 一月日	ㄐㄧㆵ̇ ㆣㆤㆷ̇ ㄌㄧㆵ̇	tsi̍t ge̍h-li̍t	chi̍t ge̍h-li̍t
-一服藥	ㄐㄧㆵ̇ ㄏㆦㆻ̇ ㄧㄛㆷ̇	tsi̍t-ho̍k-io̍h	chi̍t-ho̍k-io̍h
+一服藥	ㄐㄧㆵ̇ ㄏㆦㆻ̇ ㄧㄛㆷ̇	tsi̍t ho̍k io̍h	chi̍t ho̍k io̍h
 一望無邊	ㄧㆵ ㆠㆲ˫ ㆠㄨˊ ㄅㄧㄢ	it bōng bû pian	it bōng bû pian
 一朝	ㄧㆵ ㄉㄧㄠ	it-tiau	it-tiau
 一本冊	ㄐㄧㆵ̇ ㄅㄨㄣˋ ㄘㆤㆷ	tsi̍t pún tsheh	chi̍t pún chheh
@@ -471,8 +477,8 @@
 一束花	ㄐㄧㆵ̇ ㄙㆦㆻ ㄏㄨㆤ	tsi̍t sok hue	chi̍t sok hoe
 一板一眼	ㄧㆵ ㄅㄢˋ ㄧㆵ ㆣㄢˋ	it pán it gán	it pán it gán
 一板橋	ㄐㄧㆵ̇ ㄅㄢˋ ㄍㄧㄛˊ	tsi̍t pán kiô	chi̍t pán kiô
-一枇	ㄐㄧㆵ̇ ㄅㄧˊ	tsi̍t-pî	chi̍t-pî
-一枇	ㄐㄧㆵ̇ ㄅㆪˊ	tsi̍t-pînn	chi̍t-pîⁿ
+一枇	ㄐㄧㆵ̇ ㄅㄧˊ	tsi̍t pî	chi̍t pî
+一枇	ㄐㄧㆵ̇ ㄅㆪˊ	tsi̍t pînn	chi̍t pîⁿ
 一枇弓蕉	ㄐㄧㆵ̇ ㄅㄧˊ ㄍㄧㄥ ㄐㄧㄛ	tsi̍t pî king-tsio	chi̍t pî keng-chio
 一枝獨秀	ㄧㆵ ㄍㄧ ㄉㆦㆻ̇ ㄒㄧㄨ˪	it-ki-to̍k-siù	it-ki-to̍k-siù
 一枝筆	ㄐㄧㆵ̇ ㄍㄧ ㄅㄧㆵ	tsi̍t ki pit	chi̍t ki pit
@@ -503,9 +509,9 @@
 一橛甘蔗	ㄐㄧㆵ̇ ㄍㄨㆤㆷ̇ ㄍㆰ ㄐㄧㄚ˪	tsi̍t kue̍h kam-tsià	chi̍t koe̍h kam-chià
 一橫	ㄐㄧㆵ̇ ㄏㄨㆪˊ	tsi̍t-huînn	chi̍t-hûiⁿ
 一橫	ㄐㄧㆵ̇ ㄏㄨㆮˊ	tsi̍t-huâinn	chi̍t-hoâiⁿ
-一櫓	ㄐㄧㆵ̇ ㄌㆦˋ	tsi̍t-lóo	chi̍t-ló͘
-一欉樹	ㄐㄧㆵ̇ ㄗㄤˊ ㄑㄧㄨ˫	tsi̍t-tsâng-tshiū	chi̍t-châng-chhiū
-一欉樹仔	ㄐㄧㆵ̇ ㄗㄤˊ ㄑㄧㄨ˫ ㄚˋ	tsi̍t-tsâng-tshiū-á	chi̍t-châng-chhiū-á
+一櫓	ㄐㄧㆵ̇ ㄌㆦˋ	tsi̍t lóo	chi̍t ló͘
+一欉樹	ㄐㄧㆵ̇ ㄗㄤˊ ㄑㄧㄨ˫	tsi̍t tsâng tshiū	chi̍t châng chhiū
+一欉樹仔	ㄐㄧㆵ̇ ㄗㄤˊ ㄑㄧㄨ˫ ㄚˋ	tsi̍t tsâng tshiū-á	chi̍t châng chhiū-á
 一欉香	ㄐㄧㆵ̇ ㄗㄤˊ ㄏㄧㆫ	tsi̍t-tsâng-hiunn	chi̍t-châng-hiuⁿ
 一步取	ㄐㄧㆵ̇ ㄅㆦ˫ ㄘㄨˋ	tsi̍t-pōo-tshú	chi̍t-pō͘-chhú
 一步登天	ㄧㆵ ㄅㆦ˫ ㄉㄧㄥ ㄊㄧㄢ	it pōo ting-thian	it pō͘ teng-thian
@@ -550,9 +556,9 @@
 一片枋仔	ㄐㄧㆵ̇ ㄆㆪ˪ ㄅㄤ ㄚˋ	tsi̍t phìnn pang-á	chi̍t phìⁿ pang-á
 一牛車	ㄐㄧㆵ̇ ㆣㄨˊ ㄑㄧㄚ	tsi̍t-gû-tshia	chi̍t-gû-chhia
 一牢雞牢	ㄐㄧㆵ̇ ㄉㄧㄠˊ ㄍㆤ ㄉㄧㄠˊ	tsi̍t tiâu ke-tiâu	chi̍t tiâu ke-tiâu
-一瓣柑	ㄐㄧㆵ̇ ㄅㄢ˫ ㄍㆰ	tsi̍t-pān-kam	chi̍t-pān-kam
-一瓣柑	ㄐㄧㆵ̇ ㆠㄢ˫ ㄍㆰ	tsi̍t-bān-kam	chi̍t-bān-kam
-一瓣柑仔	ㄐㄧㆵ̇ ㄅㄢ˫ ㄍㆰ ㄚˋ	tsi̍t-pān-kam-á	chi̍t-pān-kam-á
+一瓣柑	ㄐㄧㆵ̇ ㄅㄢ˫ ㄍㆰ	tsi̍t pān kam	chi̍t pān kam
+一瓣柑	ㄐㄧㆵ̇ ㆠㄢ˫ ㄍㆰ	tsi̍t bān kam	chi̍t bān kam
+一瓣柑仔	ㄐㄧㆵ̇ ㄅㄢ˫ ㄍㆰ ㄚˋ	tsi̍t pān kam-á	chi̍t pān kam-á
 一甕酒	ㄐㄧㆵ̇ ㄤ˪ ㄐㄧㄨˋ	tsi̍t àng tsiú	chi̍t àng chiú
 一生	ㄧㆵ ㄒㄧㄥ	it-sing	it-seng
 一甲子	ㄐㄧㆵ̇ ㄍㄚㆷ ㄐㄧˋ	tsi̍t kah-tsí	chi̍t kah-chí
@@ -563,8 +569,8 @@
 一痎	ㄧㆵ ㄏㄞ	it-hai	it-hai
 一百	ㄐㄧㆵ̇ ㄅㄚ˪	tsi̍t-pà	chi̍t-pà
 一百	ㄐㄧㆵ̇ ㄅㄚㆷ	tsi̍t-pah	chi̍t-pah
-一百空一	ㄐㄧㆵ̇ ㄅㄚㆷ ㄎㆲ˪ ㄐㄧㆵ̇	tsi̍t-pah-khòng-tsi̍t	chi̍t-pah-khòng-chi̍t
-一百空一	ㄐㄧㆵ̇ ㄅㄚㆷ ㄎㆲ˪ ㄧㆵ	tsi̍t-pah-khòng-it	chi̍t-pah-khòng-it
+一百空一	ㄐㄧㆵ̇ ㄅㄚㆷ ㄎㆲ˪ ㄐㄧㆵ̇	tsi̍t-pah khòng tsi̍t	chi̍t-pah khòng chi̍t
+一百空一	ㄐㄧㆵ̇ ㄅㄚㆷ ㄎㆲ˪ ㄧㆵ	tsi̍t-pah khòng it	chi̍t-pah khòng it
 一百空七年	ㄐㄧㆵ̇ ㄅㄚㆷ ㄎㆲ˪ ㄑㄧㆵ ㄋㄧˊ	tsi̍t-pah khòng-tshit nî	chi̍t-pah khòng-chhit nî
 一百箍	ㄐㄧㆵ̇ ㄅㄚㆷ ㄎㆦ	tsi̍t pah khoo	chi̍t pah kho͘
 一盆花	ㄐㄧㆵ̇ ㄆㄨㄣˊ ㄏㄨㆤ	tsi̍t phûn hue	chi̍t phûn hoe
@@ -610,18 +616,18 @@
 一等一	ㄧㆵ ㄉㄧㄥˋ ㄧㆵ	it-tíng-it	it-téng-it
 一等好	ㄧㆵ ㄉㄧㄥˋ ㄏㄛˋ	it-tíng-hó	it-téng-hó
 一等星	ㄧㆵ ㄉㄧㄥˋ ㄘㆥ	it-tíng-tshenn	it-téng-chheⁿ
-一箍	ㄐㄧㆵ̇ ㄎㆦ	tsi̍t-khoo	chi̍t-kho͘
+一箍	ㄐㄧㆵ̇ ㄎㆦ	tsi̍t khoo	chi̍t kho͘
 一箍人	ㄐㄧㆵ̇ ㄎㆦ ㄌㄤˊ	tsi̍t-khoo-lâng	chi̍t-kho͘-lâng
 一箍圍	ㄐㄧㆵ̇ ㄎㆦ ㄨㄧˊ	tsi̍t-khoo-uî	chi̍t-kho͘-ûi
 一箍拄天	ㄐㄧㆵ̇ ㄎㆦ ㄉㄨˋ ㄊㆪ	tsi̍t-khoo tú-thinn	chi̍t-kho͘ tú-thiⁿ
 一箍槌槌	ㄐㄧㆵ̇ ㄎㆦ ㄊㄨㄧˊ ㄊㄨㄧˊ	tsi̍t khoo thuî-thuî	chi̍t kho͘ thûi-thûi
 一箍若天柱	ㄐㄧㆵ̇ ㄎㆦ ㄋㄚ˫ ㄊㆪ ㄊㄧㄠ˫	tsi̍t-khoo nā thinn-thiāu	chi̍t-kho͘ nā thiⁿ-thiāu
-一箍銀	ㄐㄧㆵ̇ ㄎㆦ ㆣㄧㄣˊ	tsi̍t-khoo-gîn	chi̍t-kho͘-gîn
-一箍銀	ㄐㄧㆵ̇ ㄎㆦ ㆣㆨㄣˊ	tsi̍t-khoo-gîrn	chi̍t-kho͘-gîrn
+一箍銀	ㄐㄧㆵ̇ ㄎㆦ ㆣㄧㄣˊ	tsi̍t khoo gîn	chi̍t kho͘ gîn
+一箍銀	ㄐㄧㆵ̇ ㄎㆦ ㆣㆨㄣˊ	tsi̍t khoo gîrn	chi̍t kho͘ gîrn
 一節甘蔗	ㄐㄧㆵ̇ ㄗㄚㆵ ㄍㆰ ㄐㄧㄚ˪	tsi̍t tsat kam-tsià	chi̍t chat kam-chià
 一節課	ㄐㄧㆵ̇ ㄐㄧㄚㆵ ㄎㄛ˪	tsi̍t tsiat khò	chi̍t chiat khò
 一篋仔餅	ㄐㄧㆵ̇ ㄎㆤㆷ ㄚˋ ㄅㄧㆩˋ	tsi̍t kheh-á piánn	chi̍t kheh-á piáⁿ
-一篙	ㄐㄧㆵ̇ ㄍㄛ	tsi̍t-ko	chi̍t-ko
+一篙	ㄐㄧㆵ̇ ㄍㄛ	tsi̍t ko	chi̍t ko
 一篷人	ㄐㄧㆵ̇ ㄆㄤˊ ㄌㄤˊ	tsi̍t-phâng-lâng	chi̍t-phâng-lâng
 一篷貨	ㄐㄧㆵ̇ ㄆㄤˊ ㄏㄨㆤ˪	tsi̍t phâng huè	chi̍t phâng hòe
 一簇仔	ㄐㄧㆵ̇ ㄘㆦㆻ ㄚˋ	tsi̍t-tshok-á	chi̍t-chhok-á
@@ -715,13 +721,13 @@
 一路取	ㄐㄧㆵ̇ ㄌㆦ˫ ㄘㄨˋ	tsi̍t-lōo-tshú	chi̍t-lō͘-chhú
 一路順風	ㄐㄧㆵ̇ ㄌㆦ˫ ㄙㄨㄣ˫ ㄏㆲ	tsi̍t-lōo sūn-hong	chi̍t-lō͘ sūn-hong
 一蹶不振	ㄧㆵ ㄍㄨㄚㆵ ㄅㄨㆵ ㄐㄧㄣˋ	it-kuat-put-tsín	it-koat-put-chín
-一身	ㄐㄧㆵ̇ ㄒㄧㄢ	tsi̍t-sian	chi̍t-sian
-一身	ㄐㄧㆵ̇ ㄒㄧㄣ	tsi̍t-sin	chi̍t-sin
+一身	ㄐㄧㆵ̇ ㄒㄧㄢ	tsi̍t sian	chi̍t sian
+一身	ㄐㄧㆵ̇ ㄒㄧㄣ	tsi̍t sin	chi̍t sin
 一身佛	ㄐㄧㆵ̇ ㄒㄧㄢ ㄅㄨㆵ̇	tsi̍t sian pu̍t	chi̍t sian pu̍t
 一身神明	ㄐㄧㆵ̇ ㄒㄧㄢ ㄒㄧㄣˊ ㆠㄧㄥˊ	tsi̍t sian sîn-bîng	chi̍t sian sîn-bêng
 一身頭尾	ㄐㄧㆵ̇ ㄒㄧㄣ ㄊㄠˊ ㆠㄨㆤˋ	tsi̍t-sin thâu-bué	chi̍t-sin thâu-bóe
 一軀	ㄐㄧㆵ̇ ㄙㄨ	tsi̍t-su	chi̍t-su
-一軀衫	ㄐㄧㆵ̇ ㄙㄨ ㄙㆩ	tsi̍t-su-sann	chi̍t-su-saⁿ
+一軀衫	ㄐㄧㆵ̇ ㄙㄨ ㄙㆩ	tsi̍t su sann	chi̍t su saⁿ
 一軀西裝	ㄐㄧㆵ̇ ㄙㄨ ㄙㆤ ㄗㆲ	tsi̍t su se-tsong	chi̍t su se-chong
 一軍	ㄧㆵ ㄍㄨㄣ	it-kun	it-kun
 一輒久	ㄐㄧㆵ̇ ㄉㄧㄚㆴ ㄍㄨˋ	tsi̍t-tiap-kú	chi̍t-tiap-kú
@@ -767,11 +773,11 @@
 一隊人馬	ㄐㄧㆵ̇ ㄉㄨㄧ˫ ㆢㄧㄣˊ ㄇㄚˋ	tsi̍t tuī jîn-má	chi̍t tūi jîn-má
 一隻	ㄐㄧㆵ̇ ㄐㄧㄚㆷ	tsi̍t tsiah	chi̍t chiah
 一隻囝	ㄐㄧㆵ̇ ㄐㄧㄚㆷ ㄍㄧㆩˋ	tsi̍t-tsiah-kiánn	chi̍t-chiah-kiáⁿ
-一隻牛	ㄐㄧㆵ̇ ㄐㄧㄚㆷ ㆣㄨˊ	tsi̍t-tsiah-gû	chi̍t-chiah-gû
-一隻牛仔	ㄐㄧㆵ̇ ㄐㄧㄚㆷ ㆣㄨˊ ㄚˋ	tsi̍t-tsiah-gû-á	chi̍t-chiah-gû-á
+一隻牛	ㄐㄧㆵ̇ ㄐㄧㄚㆷ ㆣㄨˊ	tsi̍t tsiah gû	chi̍t chiah gû
+一隻牛仔	ㄐㄧㆵ̇ ㄐㄧㄚㆷ ㆣㄨˊ ㄚˋ	tsi̍t tsiah gû-á	chi̍t chiah gû-á
 一隻貓	ㄐㄧㆵ̇ ㄐㄧㄚㆷ ㄋㄧㄠ	tsi̍t tsiah niau	chi̍t chiah niau
-一雙	ㄐㄧㆵ̇ ㄒㄧㄤ	tsi̍t-siang	chi̍t-siang
-一雙	ㄐㄧㆵ̇ ㄙㄤ	tsi̍t-sang	chi̍t-sang
+一雙	ㄐㄧㆵ̇ ㄒㄧㄤ	tsi̍t siang	chi̍t siang
+一雙	ㄐㄧㆵ̇ ㄙㄤ	tsi̍t sang	chi̍t sang
 一雙鞋	ㄐㄧㆵ̇ ㄒㄧㄤ ㆤˊ	tsi̍t siang ê	chi̍t siang ê
 一雷天下響	ㄧㆵ ㄌㄨㄧˊ ㄊㄧㄢ ㄏㄚ˫ ㄏㄧㄤˋ	it-luî thian-hā hiáng	it-lûi thian-hā hiáng
 一霎仔	ㄐㄧㆵ̇ ㄉㄧㄚㆴ̇ ㄚˋ	tsi̍t-tia̍p-á	chi̍t-tia̍p-á
@@ -785,7 +791,7 @@
 一項代誌	ㄐㄧㆵ̇ ㄏㄤ˫ ㄉㄞ˫ ㄐㄧ˪	tsi̍t hāng tāi-tsì	chi̍t hāng tāi-chì
 一領	ㄐㄧㆵ̇ ㄋㄧㄚˋ	tsi̍t-niá	chi̍t-niá
 一領毯仔	ㄐㄧㆵ̇ ㄋㄧㄚˋ ㄊㄢˋ ㄚˋ	tsi̍t niá thán-á	chi̍t niá thán-á
-一領衫	ㄐㄧㆵ̇ ㄋㄧㄚˋ ㄙㆩ	tsi̍t-niá-sann	chi̍t-niá-saⁿ
+一領衫	ㄐㄧㆵ̇ ㄋㄧㄚˋ ㄙㆩ	tsi̍t niá sann	chi̍t niá saⁿ
 一頭菜	ㄐㄧㆵ̇ ㄊㄠˊ ㄘㄞ˪	tsi̍t thâu tshài	chi̍t thâu chhài
 一頭貨	ㄐㄧㆵ̇ ㄊㄠˊ ㄏㄨㆤ˪	tsi̍t thâu huè	chi̍t thâu hòe
 一頭霧水	ㄐㄧㆵ̇ ㄊㄠˊ ㆠㄨ˫ ㄗㄨㄧˋ	tsi̍t-thâu-bū-tsuí	chi̍t-thâu-bū-chúi
@@ -836,6 +842,7 @@
 七仔科	ㄑㄧㆵ ㄚˋ ㄎㄨㆤ	tshit-á-khue	chhit-á-khoe
 七仔笑八仔	ㄑㄧㆵ ㄚ˙ ㄑㄧㄛ˪ ㄅㆤㆷ ㄚ˙	tshit--á tshiò peh--á	chhit--á chhiò peh--á
 七仔詼	ㄑㄧㆵ ㄚˋ ㄎㄨㆤ	tshit-á-khue	chhit-á-khoe
+七仔詼	ㄑㄧㆵ ㄚˋ ㄎㆤ	tshit-á-khe	chhit-á-khe
 七創八創	ㄑㄧㆵ ㄘㆲ˪ ㄅㆤㆷ ㄘㆲ˪	tshit-tshòng-peh-tshòng	chhit-chhòng-peh-chhòng
 七匼八笑	ㄑㄧㆵ ㄎㄚㆴ ㄅㆤㆷ ㄑㄧㄛ˪	tshit-khap-peh-tshiò	chhit-khap-peh-chhiò
 七十二坎	ㄑㄧㆵ ㄗㄚㆴ̇ ㄌㄧ˫ ㄎㆰˋ	Tshit-tsa̍p-lī-khám	Chhit-cha̍p-lī-khám
@@ -903,6 +910,8 @@
 七歪八斜	ㄑㄧㆵ ㄨㄞ ㄅㆤㆷ ㄘㄨㄚㆷ̇	tshit uai peh tshua̍h	chhit oai peh chhoa̍h
 七歪八跩	ㄑㄧㆵ ㄨㄞ ㄅㄨㆤㆷ ㄗㄨㄞ˫	tshit-uai-pueh-tsuāi	chhit-oai-poeh-choāi
 七歪八跩	ㄑㄧㆵ ㄨㄞ ㄅㄨㆤㆷ ㄗㄨㆮ˫	tshit-uai-pueh-tsuāinn	chhit-oai-poeh-choāiⁿ
+七洋八洋	ㄑㄧㆵ ㄧㆫˊ ㄅㄨㆤㆷ ㄧㆫˊ	tshit-iûnn-pueh-iûnn	chhit-iûⁿ-poeh-iûⁿ
+七洋八洋	ㄑㄧㆵ ㄧㆫˊ ㄅㆤㆷ ㄧㆫˊ	tshit-iûnn-peh-iûnn	chhit-iûⁿ-peh-iûⁿ
 七煞八敗	ㄑㄧㆵ ㄙㄨㄚㆷ ㄅㆤㆷ ㄅㄞ˫	tshit suah peh pāi	chhit soah peh pāi
 七爺	ㄑㄧㆵ ㄧㄚˊ	Tshit-iâ	Chhit-iâ
 七爺八爺	ㄑㄧㆵ ㄧㄚˊ ㄅㄨㆤㆷ ㄧㄚˊ	Tshit-iâ Pueh-iâ	Chhit-iâ Poeh-iâ
@@ -1406,6 +1415,7 @@
 三項賽	ㄙㆩ ㄏㄤ˫ ㄙㄞ˪	sann-hāng-sài	saⁿ-hāng-sài
 三頓	ㄙㆩ ㄉㆭ˪	sann tǹg	saⁿ tǹg
 三頓綴人袂著	ㄙㆩ ㄉㆭ˪ ㄉㄨㆤ˪ ㄌㄤˊ ㆠㆤ˫ ㄉㄧㄛㆷ̇	sann-tǹg tuè-lâng bē-tio̍h	saⁿ-tǹg tòe-lâng bē-tio̍h
+三頓袂齊勻	ㄙㆩ ㄉㆭ˫ ㆠㆤ˫ ㄐㄧㄠˊ ㄨㄣˊ	sann-tn̄g bē tsiâu-ûn	saⁿ-tn̄g bē chiâu-ûn
 三領衫	ㄙㆩ ㄋㄧㄚˋ ㄙㆩ	sann niá sann	saⁿ niá saⁿ
 三頭二	ㄙㆩ ㄊㄠˊ ㄌㄧ˫	sann-thâu-lī	saⁿ-thâu-lī
 三頭二	ㄙㆩ ㄊㄠˊ ㆢㄧ˫	sann-thâu-jī	saⁿ-thâu-jī
@@ -1685,6 +1695,7 @@
 上頭仔	ㄒㄧㄤ˫ ㄊㄠˊ ㄚˋ	siāng-thâu-á	siāng-thâu-á
 上頭仔	ㄒㄧㄥˊ ㄊㄠˊ ㄚˋ	sîng-thâu-á	sêng-thâu-á
 上頭仔	ㄒㄧㆲ˫ ㄊㄠˊ ㄚˋ	siōng-thâu-á	siōng-thâu-á
+上顎骨	ㄒㄧㆲ˫ ㆣㆦㆻ̇ ㄍㄨㆵ	siōng-go̍k-kut	siōng-go̍k-kut
 上香	ㄒㄧㄤ˫ ㄏㄧㄤ	siāng-hiang	siāng-hiang
 上香	ㄒㄧㆲ˫ ㄏㄧㄤ	siōng-hiang	siōng-hiang
 上馬寒	ㄐㄧㆫ˫ ㆠㆤˋ ㄏㄢˊ	tsiūnn-bé-hân	chiūⁿ-bé-hân
@@ -1930,6 +1941,7 @@
 下賂	ㄏㆤ˫ ㄌㆦ˫	hē-lōo	hē-lō͘
 下賤	ㄏㄚ˫ ㄐㄧㄢ˫	hā-tsiān	hā-chiān
 下跤	ㆤ˫ ㄎㄚ	ē-kha	ē-kha
+下跤手	ㆤ˫ ㄎㄚ ㄑㄧㄨˋ	ē-kha-tshiú	ē-kha-chhiú
 下跤手人	ㆤ˫ ㄎㄚ ㄑㄧㄨˋ ㄌㄤˊ	ē-kha-tshiú-lâng	ē-kha-chhiú-lâng
 下跤手儂	ㆤ˫ ㄎㄚ ㄑㄧㄨˋ ㄌㄤˊ	ē-kha-tshiú-lâng	ē-kha-chhiú-lâng
 下跤料	ㄏㄚ˫ ㄎㄚ ㄌㄧㄠ˫	hā-kha-liāu	hā-kha-liāu
@@ -2343,6 +2355,7 @@
 並駕齊驅	ㄅㄧㄥ˫ ㄍㄚ˪ ㄗㄨㆤˊ ㄎㄨ	pīng-kà-tsuê-khu	pēng-kà-chôe-khu
 並駕齊驅	ㄅㄧㄥ˫ ㄍㄚ˪ ㄗㆤˊ ㄎㄨ	pīng-kà-tsê-khu	pēng-kà-chê-khu
 丩	ㄍㄧㄨ	kiu	kiu
+丩丩圇圇	ㄍㄧㄨ ㄍㄧㄨ ㄌㄨㄣ ㄌㄨㄣ	kiu-kiu-lun-lun	kiu-kiu-lun-lun
 丩跤丩手	ㄍㄧㄨ ㄎㄚ ㄍㄧㄨ ㄑㄧㄨˋ	kiu-kha-kiu-tshiú	kiu-kha-kiu-chhiú
 个	ㆤˊ	ê	ê
 中	ㄉㄧㄥ	ting	teng
@@ -2973,6 +2986,7 @@
 乖螺	ㄍㄨㆮ˫ ㄌㆤˊ	kuāinn-lê	koāiⁿ-lê
 乘	ㄒㄧㄥˊ	sîng	sêng
 乘	ㄒㄧㄥ˫	sīng	sēng
+乘便	ㄒㄧㄥ˫ ㄅㄧㄢ˫	sīng-piān	sēng-piān
 乘勝追擊	ㄒㄧㄥˊ ㄒㄧㄥ˪ ㄉㄨㄧ ㄍㄧㆻ	sîng-sìng-tui-kik	sêng-sèng-tui-kek
 乘勢	ㄒㄧㄥˊ ㄒㄧ˪	sîng-sì	sêng-sì
 乘勢	ㄒㄧㄥˊ ㄙㆤ˪	sîng-sè	sêng-sè
@@ -2993,6 +3007,7 @@
 乘法表	ㄒㄧㄥˊ ㄏㄨㄚㆵ ㄅㄧㄛˋ	sîng-huat-pió	sêng-hoat-pió
 乘波	ㄒㄧㄥˊ ㄆㄛ	sîng-pho	sêng-pho
 乘積	ㄒㄧㄥˊ ㄐㄧㆻ	sîng-tsik	sêng-chek
+乘紲	ㄒㄧㄣ˫ ㄙㄨㄚ˪	sīn-suà	sīn-sòa
 乘紲	ㄒㄧㄥ˫ ㄙㄨㄚ˪	sīng-suà	sēng-sòa
 乘虔	ㄒㄧㄥ˫ ㄎㄧㄢˊ	sīng-khiân	sēng-khiân
 乘號	ㄒㄧㄥˊ ㄏㄛ˫	sîng-hō	sêng-hō
@@ -3246,6 +3261,7 @@
 亂主說	ㄌㄨㄢ˫ ㄗㄨˋ ㄙㄨㆤㆷ	luān-tsú-sueh	loān-chú-soeh
 亂主說	ㄌㄨㄢ˫ ㄗㄨˋ ㄙㆤㆷ	luān-tsú-seh	loān-chú-seh
 亂主講	ㄌㄨㄢ˫ ㄗㄨˋ ㄍㆲˋ	luān-tsú-kóng	loān-chú-kóng
+亂亂	ㄌㄨㄢ˫ ㄌㄨㄢ˫	luān-luān	loān-loān
 亂交參	ㄌㄨㄢ˫ ㄍㄠ ㄘㆰ	luān-kau-tsham	loān-kau-chham
 亂使	ㄌㄨㄢ˫ ㄙㄨˋ	luān-sú	loān-sú
 亂使來	ㄌㄨㄢ˫ ㄙㄨˋ ㄌㄞˊ	luān-sú-lâi	loān-sú-lâi
@@ -4061,6 +4077,7 @@
 交枝連	ㄍㄠ ㄍㄧ ㄌㄧㄢˊ	kau-ki-liân	kau-ki-liân
 交椅	ㄍㄠ ㄧˋ	kau-í	kau-í
 交流	ㄍㄠ ㄌㄧㄨˊ	kau-liû	kau-liû
+交流道	ㄍㄠ ㄌㄧㄨˊ ㄉㄛ˫	kau-liû-tō	kau-liû-tō
 交涉	ㄍㄠ ㄒㄧㄚㆴ̇	kau-sia̍p	kau-sia̍p
 交球	ㄍㄠ ㄍㄧㄨˊ	kau-kiû	kau-kiû
 交界	ㄍㄠ ㄍㄞ˪	kau-kài	kau-kài
@@ -4109,6 +4126,7 @@
 交通運輸	ㄍㄠ ㄊㆲ ㄨㄣ˫ ㄙㄨ	kau-thong ūn-su	kau-thong ūn-su
 交通運輸網	ㄍㄠ ㄊㆲ ㄨㄣ˫ ㄙㄨ ㆠㄤ˫	kau-thong ūn-su-bāng	kau-thong ūn-su-bāng
 交通部	ㄍㄠ ㄊㆲ ㄅㆦ˫	Kau-thong-pōo	Kau-thong-pō͘
+交遊	ㄍㄠ ㄧㄨˊ	kau-iû	kau-iû
 交還	ㄍㄠ ㄏㄨㄢˊ	kau-huân	kau-hoân
 交配	ㄍㄠ ㄆㄨㆤ˪	kau-phuè	kau-phòe
 交釘	ㄍㄠ ㄉㄧㄥ	kau-ting	kau-teng
@@ -4895,6 +4913,7 @@
 代溝	ㄉㄞ˫ ㄍㄠ	tāi-kau	tāi-kau
 代為	ㄉㄞ˫ ㄨㄧˊ	tāi-uî	tāi-ûi
 代理	ㄉㄞ˫ ㄌㄧˋ	tāi-lí	tāi-lí
+代理人	ㄉㄞ˫ ㄌㄧˋ ㄌㄤˊ	tāi-lí-lâng	tāi-lí-lâng
 代理人	ㄉㄞ˫ ㄌㄧˋ ㄌㄧㄣˊ	tāi-lí-lîn	tāi-lí-lîn
 代理人	ㄉㄞ˫ ㄌㄧˋ ㆢㄧㄣˊ	tāi-lí-jîn	tāi-lí-jîn
 代理商	ㄉㄞ˫ ㄌㄧˋ ㄒㄧㆲ	tāi-lí-siong	tāi-lí-siong
@@ -5660,7 +5679,7 @@
 佮	ㄍㄚㆴ	kap	kap
 佮	ㄍㄚㆷ	kah	kah
 佮	ㄏㄚㆷ̇	ha̍h	ha̍h
-佮人硩定矣	ㄍㄚㆷ ㄌㄤˊ ㄉㆤㆷ ㄉㄧㆩ˫ ㄚㆷ̇	kah-lâng-teh-tiānn--ah	kah-lâng-teh-tiāⁿ--ah
+佮人硩定矣	ㄍㄚㆷ ㄌㄤˊ ㄉㆤㆷ ㄉㄧㆩ˫ ㄚㆷ̇	kah lâng teh-tiānn--ah	kah lâng teh-tiāⁿ--ah
 佮你底代	ㄍㄚㆷ ㄌㄧˋ ㄉㄧ˫ ㄉㄞ˫	kah-lí tī-tāi	kah-lí tī-tāi
 佮你底大代	ㄍㄚㆷ ㄌㄧˋ ㄉㄧ˫ ㄉㄨㄚ˫ ㄉㄞ˫	kah-lí tī tuā-tāi	kah-lí tī tōa-tāi
 佮你有啥底代	ㄍㄚㆷ ㄌㄧˋ ㄨ˫ ㄒㄧㆩˋ ㄉㄧ˫ ㄉㄞ˫	kah lí ū siánn tī-tāi	kah lí ū siáⁿ tī-tāi
@@ -6016,6 +6035,7 @@
 便利商店	ㄅㄧㄢ˫ ㄌㄧ˫ ㄒㄧㆲ ㄉㄧㆰ˪	piān-lī-siong-tiàm	piān-lī-siong-tiàm
 便利貼	ㄅㄧㄢ˫ ㄌㄧ˫ ㄉㄚㆷ	piān-lī-tah	piān-lī-tah
 便印	ㄅㄧㄢ˫ ㄧㄣ˪	piān-ìn	piān-ìn
+便印仔	ㄅㄧㄢ˫ ㄧㄣ˪ ㄚˋ	piān-ìn-á	piān-ìn-á
 便品	ㄅㄧㄢ˫ ㄆㄧㄣˋ	piān-phín	piān-phín
 便器	ㄅㄧㄢ˫ ㄎㄧ˪	piān-khì	piān-khì
 便套藥	ㄅㄧㄢ˫ ㄊㄛ˪ ㄧㄛㆷ̇	piān-thò-io̍h	piān-thò-io̍h
@@ -6126,6 +6146,8 @@
 俗	ㄒㄧㄛㆷ̇	sio̍h	sio̍h
 俗	ㄒㄧㆦㆻ̇	sio̍k	sio̍k
 俗事	ㄒㄧㆦㆻ̇ ㄙㄨ˫	sio̍k-sū	sio̍k-sū
+俗仔貨	ㄒㄧㆦㆻ̇ ㄚˋ ㄏㄨㆤ˪	sio̍k-á-huè	sio̍k-á-hòe
+俗仔貨	ㄒㄧㆦㆻ̇ ㄚˋ ㄏㆤ˪	sio̍k-á-hè	sio̍k-á-hè
 俗例	ㄒㄧㆦㆻ̇ ㄌㆤ˫	sio̍k-lē	sio̍k-lē
 俗俗仔病	ㄒㄧㆦㆻ̇ ㄒㄧㆦㆻ̇ ㄚˋ ㄅㆥ˫	sio̍k-sio̍k-á-pēnn	sio̍k-sio̍k-á-pēⁿ
 俗價	ㄒㄧㆦㆻ̇ ㄍㆤ˪	sio̍k-kè	sio̍k-kè
@@ -6418,6 +6440,7 @@
 俺姑	ㄢˋ ㄍㆦ	án-koo	án-ko͘
 俺娘	ㄢˋ ㄋㄧㄚˊ	án-niâ	án-niâ
 俺娘仔	ㄢˋ ㄋㄧㄚˊ ㄚ˙	án-niâ--á	án-niâ--á
+俺娘喂	ㄢˋ ㄋㄧㄚˊ ㄨㆤˊ	án-niâ-uê	án-niâ-ôe
 俺媽	ㄢˋ ㄇㄚˋ	án-má	án-má
 俺媽體	ㄢˋ ㄇㄚˋ ㄊㆤˋ	án-má-thé	án-má-thé
 俺嬸	ㄢˋ ㄐㄧㆬˋ	án-tsím	án-chím
@@ -6785,6 +6808,7 @@
 倚節	ㄨㄚˋ ㄗㄨㆤㆷ	uá-tsueh	óa-choeh
 倚節	ㄨㄚˋ ㄗㆤㆷ	uá-tseh	óa-cheh
 倚索仔分錢	ㄨㄚˋ ㄙㄛㆷ ㄚˋ ㄅㄨㄣ ㄐㆪˊ	uá soh-á pun-tsînn	óa soh-á pun-chîⁿ
+倚股	ㄨㄚˋ ㄍㆦˋ	uá-kóo	óa-kó͘
 倚舵	ㄨㄚˋ ㄉㄨㄚ˫	uá-tuā	óa-tōa
 倚船	ㄨㄚˋ ㄗㄨㄣˊ	uá-tsûn	óa-chûn
 倚行	ㄨㄚˋ ㄏㄤˊ	uá-hâng	óa-hâng
@@ -6868,6 +6892,7 @@
 倩鬼拆藥單	ㄑㄧㆩ˪ ㄍㄨㄧˋ ㄊㄧㄚㆷ ㄧㄛㆷ̇ ㄉㄨㆩ	tshiànn kuí thiah io̍h-tuann	chhiàⁿ kúi thiah io̍h-toaⁿ
 倪	ㆣㆤˊ	Gê	Gê
 倫	ㄌㄨㄣˊ	lûn	lûn
+倫常	ㄌㄨㄣˊ ㄒㄧㆲˊ	lûn-siông	lûn-siông
 倫敦	ㄌㄨㄣˊ ㄉㄨㄣ	Lûn-tun	Lûn-tun
 倫理	ㄌㄨㄣˊ ㄌㄧˋ	lûn-lí	lûn-lí
 倫理道德	ㄌㄨㄣˊ ㄌㄧˋ ㄉㄛ˫ ㄉㄧㆻ	lûn-lí tō-tik	lûn-lí tō-tek
@@ -7562,6 +7587,7 @@
 做肉	ㄗㄛ˪ ㆠㄚㆷ	tsò-bah	chò-bah
 做肉	ㄗㄨㆤ˪ ㆠㄚㆷ	tsuè-bah	chòe-bah
 做肉砧	ㄗㄛ˪ ㆠㄚㆷ ㄉㄧㆰ	tsò-bah-tiam	chò-bah-tiam
+做肉砧	ㄗㄨㆤ˪ ㆠㄚㆷ ㄉㄧㆰ	tsuè-bah-tiam	chòe-bah-tiam
 做肉餅	ㄗㄛ˪ ㆠㄚㆷ ㄅㄧㆩˋ	tsò-bah-piánn	chò-bah-piáⁿ
 做肉餅	ㄗㄨㆤ˪ ㆠㄚㆷ ㄅㄧㆩˋ	tsuè-bah-piánn	chòe-bah-piáⁿ
 做腳手	ㄗㄛ˪ ㄎㄚ ㄑㄧㄨˋ	tsò-kha-tshiú	chò-kha-chhiú
@@ -7726,6 +7752,7 @@
 停車	ㄊㄧㄥˊ ㄑㄧㄚ	thîng-tshia	thêng-chhia
 停車場	ㄊㄧㄥˊ ㄑㄧㄚ ㄉㄧㆫˊ	thîng-tshia-tiûnn	thêng-chhia-tiûⁿ
 停車格仔	ㄊㄧㄥˊ ㄑㄧㄚ ㄍㆤㆷ ㄚˋ	thîng-tshia-keh-á	thêng-chhia-keh-á
+停車費	ㄊㄧㄥˊ ㄑㄧㄚ ㄏㄨㄧ˪	thîng-tshia-huì	thêng-chhia-hùi
 停辦	ㄊㄧㄥˊ ㄅㄢ˫	thîng-pān	thêng-pān
 停電	ㄊㄧㄥˊ ㄉㄧㄢ˫	thîng-tiān	thêng-tiān
 停靈	ㄊㄧㄥˊ ㄌㄧㄥˊ	thîng-lîng	thêng-lêng
@@ -7734,9 +7761,9 @@
 停骹	ㄊㄧㄥˊ ㄎㄚ	thîng-kha	thêng-kha
 偝	ㄧㄤ˫	iāng	iāng
 偝	ㆮ˫	āinn	āiⁿ
-偝囡仔	ㄐㄧㄤ˫ ㆣㄧㄣˋ ㄚ˙	tsiāng-gín--á	chiāng-gín--á
-偝囡仔	ㄧㄤ˫ ㆣㄧㄣˋ ㄚ˙	iāng-gín--á	iāng-gín--á
-偝囡仔	ㆮ˫ ㆣㄧㄣˋ ㄚˋ	āinn-gín-á	āiⁿ-gín-á
+偝囡仔	ㄐㄧㄤ˫ ㆣㄧㄣˋ ㄚ˙	tsiāng gín--á	chiāng gín--á
+偝囡仔	ㄧㄤ˫ ㆣㄧㄣˋ ㄚ˙	iāng gín--á	iāng gín--á
+偝囡仔	ㆮ˫ ㆣㄧㄣˋ ㄚˋ	āinn gín-á	āiⁿ gín-á
 偝巾	ㄤ˫ ㄍㆨㄣ	āng-kirn	āng-kirn
 偝巾	ㄧㄤ˫ ㄍㄧㄣ	iāng-kin	iāng-kin
 偝巾	ㄧㄤ˫ ㄍㄨㄣ	iāng-kun	iāng-kun
@@ -7767,7 +7794,7 @@
 健談	ㄍㄧㄢ˫ ㄉㆰˊ	kiān-tâm	kiān-tâm
 健身	ㄍㄧㄢ˫ ㄒㄧㄣ	kiān-sin	kiān-sin
 健身	ㄍㄧㆩ˫ ㄒㄧㄣ	kiānn-sin	kiāⁿ-sin
-健身房	ㄍㄧㄢ˫ ㄒㄧㄣ ㄅㄤˊ	kiān-sin pâng	kiān-sin pâng
+健身房	ㄍㄧㄢ˫ ㄒㄧㄣ ㄅㄤˊ	kiān-sin-pâng	kiān-sin-pâng
 側	ㄑㄧㆻ	tshik	chhek
 側併步	ㄑㄧㆻ ㄅㄧㄥ˪ ㄅㆦ˫	tshik-pìng-pōo	chhek-pèng-pō͘
 側勾拳	ㄑㄧㆻ ㄍㄠ ㄍㄨㄣˊ	tshik-kau-kûn	chhek-kau-kûn
@@ -8191,6 +8218,7 @@
 傾倒	ㄎㄧㄥ ㄉㄛˋ	khing-tó	kheng-tó
 傾吐	ㄎㄧㄥ ㄊㆦ˪	khing-thòo	kheng-thò͘
 傾向	ㄎㄧㄥ ㄏㄧㆲ˪	khing-hiòng	kheng-hiòng
+傾家蕩產	ㄎㄧㄥ ㄍㄚ ㄉㆲ˫ ㄙㄢˋ	khing-ka-tōng-sán	kheng-ka-tōng-sán
 傾巢而出	ㄎㄧㄥ ㄗㄠˊ ㄌㄧˊ ㄘㄨㆵ	khing-tsâu-lî-tshut	kheng-châu-lî-chhut
 傾巢而出	ㄎㄧㄥ ㄗㄠˊ ㆢㄧˊ ㄘㄨㆵ	khing-tsâu-jî-tshut	kheng-châu-jî-chhut
 傾心	ㄎㄧㄥ ㄒㄧㆬ	khing-sim	kheng-sim
@@ -8278,6 +8306,7 @@
 僥行喔	ㄏㄧㄠ ㄏㄧㄥ˫ ㆦㆷ̇	hiau-hīng--ooh	hiau-hēng--o͘h
 僥負	ㄏㄧㄠ ㄏㄨ˫	hiau-hū	hiau-hū
 僥起	ㄏㄧㄠ ㄎㄧˋ	hiau-khí	hiau-khí
+僥雄	ㄏㄧㄠ ㄏㄧㆲˊ	hiau-hiông	hiau-hiông
 僧	ㄐㄧㄥ	tsing	cheng
 僧	ㄒㄧㄥ	sing	seng
 僧伽	ㄐㄧㄥ ㄍㄚ	tsing-ka	cheng-ka
@@ -8384,6 +8413,7 @@
 儉樸	ㄎㄧㆰ˫ ㄆㆦㆻ	khiām-phok	khiām-phok
 儉死死	ㄎㄧㆰ˫ ㄒㄧˋ ㄒㄧˋ	khiām-sí-sí	khiām-sí-sí
 儉水	ㄎㄧㆰ˫ ㄗㄨㄧˋ	khiām-tsuí	khiām-chúi
+儉用	ㄎㄧㆰ˫ ㄧㄥ˫	khiām-īng	khiām-ēng
 儉用	ㄎㄧㆰ˫ ㄧㆲ˫	khiām-iōng	khiām-iōng
 儉相	ㄎㄧㆫ˫ ㄒㄧㆫ˪	khiūnn-siùnn	khiūⁿ-siùⁿ
 儉省	ㄎㄧㆰ˫ ㄒㄧㄥˋ	khiām-síng	khiām-séng
@@ -8553,7 +8583,7 @@
 元年	ㆣㄨㄢˊ ㄋㄧˊ	guân-nî	goân-nî
 元掌	ㆣㄨㄢˊ ㄐㄧㄤˋ	Guân-tsiáng	Goân-chiáng
 元掌	ㆣㄨㄢˊ ㄐㄧㆲˋ	Guân-tsióng	Goân-chióng
-元旦	ㆣㄨㄢˊ ㄉㄢ˪	guân-tàn	goân-tàn
+元旦	ㆣㄨㄢˊ ㄉㄢ˪	Guân-tàn	Goân-tàn
 元曲	ㆣㄨㄢˊ ㄎㄧㆻ	Guân-khik	Goân-khek
 元氣	ㆣㄨㄢˊ ㄎㄧ˪	guân-khì	goân-khì
 元神	ㆣㄨㄢˊ ㄒㄧㄣˊ	guân-sîn	goân-sîn
@@ -8610,6 +8640,7 @@
 兆位	ㄉㄧㄠ˫ ㄨㄧ˫	tiāu-uī	tiāu-ūi
 兆頭	ㄉㄧㄠ˫ ㄊㄠˊ	tiāu-thâu	tiāu-thâu
 兇	ㄏㄧㆲ	hiong	hiong
+兇兇狂狂	ㄏㄧㆲ ㄏㄧㆲ ㄍㆲˊ ㄍㆲˊ	hiong-hiong-kông-kông	hiong-hiong-kông-kông
 兇刀	ㄏㄧㆲ ㄉㄛ	hiong-to	hiong-to
 兇嫌	ㄏㄧㆲ ㄏㄧㆰˊ	hiong-hiâm	hiong-hiâm
 兇年歹冬	ㄏㄧㆲ ㄋㄧˊ ㄆㆮˋ ㄉㄤ	hiong-nî-pháinn-tang	hiong-nî-pháiⁿ-tang
@@ -8801,6 +8832,7 @@
 光輝	ㄍㆲ ㄏㄨㄧ	kong-hui	kong-hui
 光通	ㄍㆭ ㄊㄤ	kng-thang	kng-thang
 光速	ㄍㆲ ㄙㆦㆻ	kong-sok	kong-sok
+光采	ㄍㆲ ㄘㄞˋ	kong-tshái	kong-chhái
 光金	ㄍㆭ ㄍㄧㆬ	kng-kim	kng-kim
 光鎖	ㄍㆭ ㄙㄛˋ	kng-só	kng-só
 光鏡	ㄍㆭ ㄍㄧㆩ˪	kng-kiànn	kng-kiàⁿ
@@ -9222,7 +9254,7 @@
 內寮	ㄌㄞ˫ ㄌㄧㄠˊ	Lāi-liâu	Lāi-liâu
 內山	ㄌㄞ˫ ㄙㄨㆩ	lāi-suann	lāi-soaⁿ
 內山人	ㄌㄞ˫ ㄙㄨㆩ ㄌㄤˊ	lāi-suann-lâng	lāi-soaⁿ-lâng
-內山倯	ㄌㄞ˫ ㄙㄨㆩ ㄙㆲˊ	lāi-suann sông	lāi-soaⁿ sông
+內山倯	ㄌㄞ˫ ㄙㄨㆩ ㄙㆲˊ	lāi-suann-sông	lāi-soaⁿ-sông
 內山做大水	ㄌㄞ˫ ㄙㄨㆩ ㄗㄛ˪ ㄉㄨㄚ˫ ㄗㄨㄧˋ	lāi-suann tsò-tuā-tsuí	lāi-soaⁿ chò-tōa-chúi
 內山傖	ㄌㄞ˫ ㄙㄨㆩ ㄙㆲˊ	lāi-suann-sông	lāi-soaⁿ-sông
 內山兄哥	ㄌㄞ˫ ㄙㄨㆩ ㄏㄧㆩ ㄍㄛ	lāi-suann hiann-ko	lāi-soaⁿ hiaⁿ-ko
@@ -9527,8 +9559,8 @@
 兩用	ㄌㄧㆲˋ ㄧㆲ˫	lióng-iōng	lióng-iōng
 兩百八	ㄋㆭ˫ ㄅㄚㆷ ㄅㄨㆤㆷ	nn̄g-pah-pueh	nn̄g-pah-poeh
 兩百八	ㄋㆭ˫ ㄅㄚㆷ ㄅㆤㆷ	nn̄g-pah-peh	nn̄g-pah-peh
-兩百八十	ㄋㆭ˫ ㄅㄚㆷ ㄅㄨㆤㆷ ㄗㄚㆴ̇	nn̄g-pah-pueh-tsa̍p	nn̄g-pah-poeh-cha̍p
-兩百八十	ㄋㆭ˫ ㄅㄚㆷ ㄅㆤㆷ ㄗㄚㆴ̇	nn̄g-pah-peh-tsa̍p	nn̄g-pah-peh-cha̍p
+兩百八十	ㄋㆭ˫ ㄅㄚㆷ ㄅㄨㆤㆷ ㄗㄚㆴ̇	nn̄g-pah pueh-tsa̍p	nn̄g-pah poeh-cha̍p
+兩百八十	ㄋㆭ˫ ㄅㄚㆷ ㄅㆤㆷ ㄗㄚㆴ̇	nn̄g-pah peh-tsa̍p	nn̄g-pah peh-cha̍p
 兩相	ㄋㄧㄨˋ ㄒㄧㆫ˪	niú-siùnn	niú-siùⁿ
 兩眼	ㄌㄧㆲˋ ㆣㄢˋ	lióng-gán	lióng-gán
 兩種物件	ㄋㆭ˫ ㄐㄧㆲˋ ㄇㄧㆷ̇ ㄍㄧㆩ˫	nn̄g tsióng mi̍h-kiānn	nn̄g chióng mi̍h-kiāⁿ
@@ -9711,6 +9743,7 @@
 公交車	ㄍㆲ ㄍㄠ ㄑㄧㄚ	kong-kau-tshia	kong-kau-chhia
 公代	ㄍㆲ ㄉㄞ˫	kong-tāi	kong-tāi
 公企中心	ㄍㆲ ㄎㄧ˪ ㄉㄧㆲ ㄒㄧㆬ	Kong-khì Tiong-sim	Kong-khì Tiong-sim
+公休	ㄍㆲ ㄏㄧㄨ	kong-hiu	kong-hiu
 公休日	ㄍㆲ ㄏㄧㄨ ㄌㄧㆵ̇	kong-hiu-li̍t	kong-hiu-li̍t
 公休日	ㄍㆲ ㄏㄧㄨ ㆢㄧㆵ̇	kong-hiu-ji̍t	kong-hiu-ji̍t
 公佈	ㄍㆲ ㄅㆦ˪	kong-pòo	kong-pò͘
@@ -10344,6 +10377,7 @@
 冗冗	ㄌㄧㆲ˫ ㄌㄧㆲ˫	liōng-liōng	liōng-liōng
 冗剩	ㄌㄧㆲ˫ ㄒㄧㄥ˫	liōng-sīng	liōng-sēng
 冗剩	ㄌㄧㆲ˫ ㄒㄧㆲ˫	liōng-siōng	liōng-siōng
+冗剩錢	ㄌㄧㆲ˫ ㄒㄧㆲ˫ ㄐㆪˊ	liōng-siōng-tsînn	liōng-siōng-chîⁿ
 冗去	ㄌㄧㄥ˫ ㄎㄧ˙	līng--khì	lēng--khì
 冗早	ㄌㄧㆲ˫ ㄗㄚˋ	liōng-tsá	liōng-chá
 冗氣	ㄌㄧㄥ˫ ㄎㄨㄧ˪	līng-khuì	lēng-khùi
@@ -10378,6 +10412,7 @@
 冤家	ㄨㄢ ㄍㆤ	uan-ke	oan-ke
 冤家主	ㄨㄢ ㄍㆤ ㄗㄨˋ	uan-ke-tsú	oan-ke-chú
 冤家人	ㄨㄢ ㄍㆤ ㄌㄤˊ	uan-ke-lâng	oan-ke-lâng
+冤家勞債	ㄨㄢ ㄍㆤ ㄌㄛˊ ㄗㆤ˪	uan-ke-lô-tsè	oan-ke-lô-chè
 冤家變親家	ㄨㄢ ㄍㆤ ㄅㄧㄢ˪ ㄑㄧㄣ ㄍㆤ	uan-ke piàn tshin-ke	oan-ke piàn chhin-ke
 冤家量債	ㄨㄢ ㄍㆤ ㄋㄧㄨˊ ㄗㆤ˪	uan-ke-niû-tsè	oan-ke-niû-chè
 冤屈	ㄨㄢ ㄎㄨㆵ	uan-khut	oan-khut
@@ -10385,6 +10420,7 @@
 冤枉	ㄨㄢ ㆲˋ	uan-óng	oan-óng
 冤枉球	ㄨㄢ ㆲˋ ㄍㄧㄨˊ	uan-óng-kiû	oan-óng-kiû
 冤枉路	ㄨㄢ ㆲˋ ㄌㆦ˫	uan-óng-lōo	oan-óng-lō͘
+冤枉錢	ㄨㄢ ㆲˋ ㄐㆪˊ	uan-óng-tsînn	oan-óng-chîⁿ
 冤獄	ㄨㄢ ㆣㄚㆻ̇	uan-ga̍k	oan-ga̍k
 冤禍	ㄨㄢ ㆤ˫	uan-ē	oan-ē
 冤讎	ㄨㄢ ㄒㄧㄨˊ	uan-siû	oan-siû
@@ -10800,6 +10836,7 @@
 凹版印刷	ㄋㄚㆷ ㄅㄢˋ ㄧㄣ˪ ㄙㄨㄚㆵ	nah-pán ìn-suat	nah-pán ìn-soat
 凹目鮕	ㄊㄚㆴ ㆠㄚㆻ̇ ㄍㆦ	thap-ba̍k-koo	thap-ba̍k-ko͘
 凹磕	ㄌㄚㆴ ㄎㄚㆴ̇	lap-kha̍p	lap-kha̍p
+凹窩	ㄋㄚㆷ ㄛ	nah-o	nah-o
 凹腰	ㄋㄚㆷ ㄧㄛ	nah-io	nah-io
 凹落去	ㄊㄚㆴ ㄌㄛㆷ̇ ㄎㄧ˪	thap-lo̍h-khì	thap-lo̍h-khì
 凹落去	ㄊㄚㆴ ㄌㄛㆷ̇ ㄎㄨ˪	thap-lo̍h-khù	thap-lo̍h-khù
@@ -11335,6 +11372,7 @@
 分針	ㄏㄨㄣ ㄐㄧㆰ	hun-tsiam	hun-chiam
 分銷	ㄏㄨㄣ ㄒㄧㄠ	hun-siau	hun-siau
 分錢	ㄅㄨㄣ ㄐㆪˊ	pun-tsînn	pun-chîⁿ
+分錢的	ㄅㄨㄣ ㄐㆪˊ ㆤ˙	pun-tsînn--ê	pun-chîⁿ--ê
 分鐘	ㄏㄨㄣ ㄐㄧㄥ	hun-tsing	hun-cheng
 分門別類	ㄏㄨㄣ ㆠㄨㄣˊ ㄅㄧㄚㆵ̇ ㄌㄨㄧ˫	hun-bûn-pia̍t-luī	hun-bûn-pia̍t-lūi
 分開	ㄅㄨㄣ ㄎㄨㄧ	pun-khui	pun-khui
@@ -11856,6 +11894,7 @@
 刻劃	ㄎㄧㆻ ㄨㆤ˫	khik-uē	khek-ōe
 刻印	ㄎㄧㆻ ㄧㄣ˪	khik-ìn	khek-ìn
 刻印仔	ㄎㄧㆻ ㄧㄣ˪ ㄚˋ	khik-ìn-á	khek-ìn-á
+刻字	ㄎㄧㆻ ㄌㄧ˫	khik-lī	khek-lī
 刻字	ㄎㄧㆻ ㆢㄧ˫	khik-jī	khek-jī
 刻尪仔	ㄎㄧㆻ ㄤ ㄚˋ	khik ang-á	khek ang-á
 刻度	ㄎㄧㆻ ㄉㆦ˫	khik-tōo	khek-tō͘
@@ -12271,6 +12310,7 @@
 剺一下	ㄌㆤㆷ̇ ㄐㄧㆵ̇ ㆤ˙	le̍h--tsi̍t-ē	le̍h--chi̍t-ē
 剺皮	ㄌㆤㆷ̇ ㄆㄨㆤˊ	le̍h phuê	le̍h phôe
 剺破	ㄌㄧ˪ ㄆㄨㄚ˪	lì-phuà	lì-phòa
+剺破面	ㄌㄧ˪ ㄆㄨㄚ˪ ㆠㄧㄣ˫	lì-phuà-bīn	lì-phòa-bīn
 剺紙	ㄌㄧ˪ ㄗㄨㄚˋ	lì tsuá	lì chóa
 剺肚	ㄌㆤㆷ̇ ㄉㆦ˫	le̍h tōo	le̍h tō͘
 剺腹肚	ㄌㆤㆷ̇ ㄅㄚㆻ ㄉㆦˋ	le̍h pak-tóo	le̍h pak-tó͘
@@ -12366,6 +12406,8 @@
 劍橋	ㄍㄧㆰ˪ ㄍㄧㄛˊ	Kiàm-kiô	Kiàm-kiô
 劍潭	ㄍㄧㆰ˪ ㄊㆰˊ	Kiàm-thâm	Kiàm-thâm
 劍竹	ㄍㄧㆰ˪ ㄉㄧㆻ	kiàm-tik	kiàm-tek
+劍竹仔	ㄍㄧㆰ˪ ㄉㄧㆻ ㄚˋ	kiàm-tik-á	kiàm-tek-á
+劍竹仔筍	ㄍㄧㆰ˪ ㄉㄧㆻ ㄚˋ ㄙㄨㄣˋ	kiàm-tik-á-sún	kiàm-tek-á-sún
 劍筍	ㄍㄧㆰ˪ ㄙㄨㄣˋ	kiàm-sún	kiàm-sún
 劍脊	ㄍㄧㆰ˪ ㄐㄧㆵ	kiàm-tsit	kiàm-chit
 劍英草	ㄍㄧㆰ˪ ㄧㄥ ㄘㄠˋ	kiàm-ing-tsháu	kiàm-eng-chháu
@@ -12543,6 +12585,7 @@
 加熱薰	ㄍㄚ ㄌㄧㄚㆵ̇ ㄏㄨㄣ	ka-lia̍t-hun	ka-lia̍t-hun
 加熱薰	ㄍㄚ ㆢㄧㄚㆵ̇ ㄏㄨㄣ	ka-jia̍t-hun	ka-jia̍t-hun
 加班	ㄍㄚ ㄅㄢ	ka-pan	ka-pan
+加班車	ㄍㄚ ㄅㄢ ㄑㄧㄚ	ka-pan-tshia	ka-pan-chhia
 加現實	ㄍㆤ ㄏㄧㄢ˫ ㄒㄧㆵ̇	ke-hiān-si̍t	ke-hiān-si̍t
 加用	ㄍㆤ ㄧㆲ˫	ke iōng	ke iōng
 加的字	ㄍㆤ ㆤˊ ㄌㄧ˫	ke-ê-lī	ke-ê-lī
@@ -12582,7 +12625,8 @@
 加謗	ㄍㆤ ㄅㆲ˪	ke-pòng	ke-pòng
 加講話	ㄍㆤ ㄍㆲˋ ㄨㆤ˫	ke-kóng-uē	ke-kóng-ōe
 加護	ㄍㄚ ㄏㆦ˫	ka-hōo	ka-hō͘
-加護病房	ㄍㄚ ㄏㆦ˫ ㄅㆥ˫ ㄅㄤˊ	ka-hōo-pēnn-pâng	ka-hō͘-pēⁿ-pâng
+加護病房	ㄍㄚ ㄏㆦ˫ ㄅㆥ˫ ㄅㄤˊ	ka-hōo pēnn-pâng	ka-hō͘ pēⁿ-pâng
+加護病房	ㄍㄚ ㄏㆦ˫ ㄅㆪ˫ ㄅㄤˊ	ka-hōo pīnn-pâng	ka-hō͘ pīⁿ-pâng
 加貝	ㄍㄚ ㄅㄨㆤ	ka-pue	ka-poe
 加走灣	ㄍㄚ ㄗㄠˋ ㄨㄢ	Ka-tsáu-uan	Ka-cháu-oan
 加起來	ㄍㄚ ㄎㄧ˙ ㄌㄞ˙	ka--khí-lâi	ka--khí-lâi
@@ -12785,6 +12829,7 @@
 動著	ㄉㄤ˫ ㄉㄧㄛㆷ̇	tāng--tio̍h	tāng--tio̍h
 動詞	ㄉㆲ˫ ㄙㄨˊ	tōng-sû	tōng-sû
 動議	ㄉㆲ˫ ㆣㄧ˫	tōng-gī	tōng-gī
+動跤動手	ㄉㄤ˫ ㄎㄚ ㄉㄤ˫ ㄑㄧㄨˋ	tāng-kha-tāng-tshiú	tāng-kha-tāng-chhiú
 動身	ㄉㆲ˫ ㄒㄧㄣ	tōng-sin	tōng-sin
 動車	ㄉㆲ˫ ㄑㄧㄚ	tōng-tshia	tōng-chhia
 動輦車	ㄉㆲ˫ ㄌㄧㄢˋ ㄑㄧㄚ	tōng-lián-tshia	tōng-lián-chhia
@@ -12866,6 +12911,7 @@
 勞里散	ㄌㄛˊ ㄌㄧˋ ㄙㄢˋ	Lô-lí-sán	Lô-lí-sán
 勞駕	ㄌㄛˊ ㄍㄚ˪	lô-kà	lô-kà
 募	ㆠㆦ˫	bōo	bō͘
+募兵	ㆠㆦ˫ ㄅㄧㄥ	bōo-ping	bō͘-peng
 募得	ㆠㆦ˫ ㄉㄧㆵ	bōo-tit	bō͘-tit
 募捐	ㆠㆦ˫ ㄍㄨㄢ	bōo-kuan	bō͘-koan
 募款	ㆠㆦ˫ ㄎㄨㄢˋ	bōo-khuán	bō͘-khoán
@@ -12964,6 +13010,8 @@
 勼之溜	ㄍㄧㄨ ㄐㄧ ㄌㄧㄨ˪	kiu-tsi-liù	kiu-chi-liù
 勼勼	ㄍㄧㄨ ㄍㄧㄨ	kiu-kiu	kiu-kiu
 勼勼凹凹	ㄍㄧㄨ ㄍㄧㄨ ㄋㆤㆷ ㄋㆤㆷ	kiu-kiu-neh-neh	kiu-kiu-neh-neh
+勼勼圇圇	ㄍㄧㄨ ㄍㄧㄨ ㄌㄨㄣ ㄌㄨㄣ	kiu-kiu-lun-lun	kiu-kiu-lun-lun
+勼勼圇圇	ㄍㄧㄨ ㄍㄧㄨ ㄌㄨㄣˊ ㄌㄨㄣˊ	kiu-kiu-lûn-lûn	kiu-kiu-lûn-lûn
 勼勼狹狹	ㄍㄧㄨ ㄍㄧㄨ ㄍㄨㆤㆷ̇ ㄍㄨㆤㆷ̇	kiu-kiu-kue̍h-kue̍h	kiu-kiu-koe̍h-koe̍h
 勼去	ㄍㄧㄨ ㄎㄧ˙	kiu--khì	kiu--khì
 勼去	ㄍㄧㄨ ㄎㄧ˪	kiu-khì	kiu-khì
@@ -13131,6 +13179,7 @@
 化學家	ㄏㄨㄚ˪ ㄏㄚㆻ̇ ㄍㄚ	huà-ha̍k-ka	hòa-ha̍k-ka
 化學工程	ㄏㄨㄚ˪ ㄏㄚㆻ̇ ㄍㄤ ㄉㄧㄥˊ	huà-ha̍k kang-tîng	hòa-ha̍k kang-têng
 化學物質	ㄏㄨㄚ˪ ㄏㄚㆻ̇ ㆠㄨㆵ̇ ㄐㄧㆵ	huà-ha̍k bu̍t-tsit	hòa-ha̍k bu̍t-chit
+化學肥	ㄏㄨㄚ˪ ㄏㄚㆻ̇ ㄅㄨㄧˊ	huà-ha̍k-puî	hòa-ha̍k-pûi
 化工	ㄏㄨㄚ˪ ㄍㄤ	huà-kang	hòa-kang
 化工業	ㄏㄨㄚ˪ ㄍㄤ ㆣㄧㄚㆴ̇	huà-kang-gia̍p	hòa-kang-gia̍p
 化整為零	ㄏㄨㄚ˪ ㄐㄧㄥˋ ㄨㄧˊ ㄌㄧㄥˊ	huà-tsíng-uî-lîng	hòa-chéng-ûi-lêng
@@ -14554,6 +14603,7 @@
 原住民文化	ㆣㄨㄢˊ ㄗㄨ˫ ㆠㄧㄣˊ ㆠㄨㄣˊ ㄏㄨㄚ˪	guân-tsū-bîn bûn-huà	goân-chū-bîn bûn-hòa
 原住民族	ㆣㄨㄢˊ ㄗㄨ˫ ㆠㄧㄣˊ ㄗㆦㆻ̇	Guân-tsū-bîn-tso̍k	Goân-chū-bîn-cho̍k
 原作	ㆣㄨㄢˊ ㄗㆦㆻ	guân-tsok	goân-chok
+原作者	ㆣㄨㄢˊ ㄗㆦㆻ ㄐㄧㄚˋ	guân-tsok-tsiá	goân-chok-chiá
 原來	ㆣㄨㄢˊ ㄌㄞˊ	guân-lâi	goân-lâi
 原來如此	ㆣㄨㄢˊ ㄌㄞˊ ㄌㄨˊ ㄘㄨˋ	guân-lâi lû-tshú	goân-lâi lû-chhú
 原來如此	ㆣㄨㄢˊ ㄌㄞˊ ㆡㄨˊ ㄘㄨˋ	guân-lâi jû-tshú	goân-lâi jû-chhú
@@ -14631,6 +14681,7 @@
 原稿	ㆣㄨㄢˊ ㄍㄛˋ	guân-kó	goân-kó
 原籍	ㆣㄨㄢˊ ㄐㄧㆻ̇	guân-tsi̍k	goân-che̍k
 原紙	ㆣㄨㄢˊ ㄗㄨㄚˋ	guân-tsuá	goân-chóa
+原罪	ㆣㄨㄢˊ ㄗㄨㆤ˫	guân-tsuē	goân-chōe
 原義	ㆣㄨㄢˊ ㆣㄧ˫	guân-gī	goân-gī
 原舊	ㆣㄨㄢˊ ㄍㄨ˫	guân-kū	goân-kū
 原色	ㆣㄨㄢˊ ㄒㄧㆻ	guân-sik	goân-sek
@@ -15084,6 +15135,7 @@
 叔孫	ㄐㄧㆻ ㄙㄨㄣ	tsik-sun	chek-sun
 叔孫仔	ㄐㄧㆻ ㄙㄨㄣ ㄚˋ	tsik-sun-á	chek-sun-á
 取	ㄘㄨˋ	tshú	chhú
+取中欄	ㄘㄨˋ ㄉㄧㆲ ㄋㄨㄚˊ	tshú-tiong-nuâ	chhú-tiong-nôa
 取中範	ㄘㄨˋ ㄉㄧㆲ ㄅㄢ˫	tshú-tiong-pān	chhú-tiong-pān
 取代	ㄘㄨˋ ㄉㄞ˫	tshú-tāi	chhú-tāi
 取出	ㄘㄨˋ ㄘㄨㆵ	tshú-tshut	chhú-chhut
@@ -15284,6 +15336,7 @@
 古亭區	ㄍㆦˋ ㄉㄧㄥˊ ㄎㄨ	kóo-tîng-khu	kó͘-têng-khu
 古亭國中	ㄍㆦˋ ㄉㄧㄥˊ ㄍㆦㆻ ㄉㄧㆲ	Kóo-tîng-kok-tiong	Kó͘-têng-kok-tiong
 古今	ㄍㆦˋ ㄍㄧㆬ	kóo-kim	kó͘-kim
+古仔紙	ㄍㆦˋ ㄚˋ ㄗㄨㄚˋ	kóo-á-tsuá	kó͘-á-chóa
 古代	ㄍㆦˋ ㄉㄞ˫	kóo-tāi	kó͘-tāi
 古典	ㄍㆦˋ ㄉㄧㄢˋ	kóo-tián	kó͘-tián
 古典主義	ㄍㆦˋ ㄉㄧㄢˋ ㄗㄨˋ ㆣㄧ˫	Kóo-tián Tsú-gī	Kó͘-tián Chú-gī
@@ -15433,7 +15486,8 @@
 叫名	ㄍㄧㄛ˪ ㄇㄧㄚˊ	kiò-miâ	kiò-miâ
 叫喝	ㄍㄧㄛ˪ ㄏㄨㄚㆷ	kiò-huah	kiò-hoah
 叫嘴	ㄍㄧㄛ˪ ㄘㄨㄧ˪	kiò-tshuì	kiò-chhùi
-叫天叫地	ㄍㄧㄛ˪ ㄊㆪ ㄍㄧㄛ˪ ㄉㆤ˫	kiò thinn kiò tē	kiò thiⁿ kiò tē
+叫天叫地	ㄍㄧㄛ˪ ㄊㆪ ㄍㄧㄛ˪ ㄉㄨㆤ˫	kiò-thinn-kiò-tuē	kiò-thiⁿ-kiò-tōe
+叫天叫地	ㄍㄧㄛ˪ ㄊㆪ ㄍㄧㄛ˪ ㄉㆤ˫	kiò-thinn-kiò-tē	kiò-thiⁿ-kiò-tē
 叫天鳥	ㄍㄧㄛ˪ ㄊㆪ ㄐㄧㄠˋ	kiò-thinn-tsiáu	kiò-thiⁿ-chiáu
 叫字	ㄍㄧㄛ˪ ㄌㄧ˫	kiò-lī	kiò-lī
 叫字	ㄍㄧㄛ˪ ㆢㄧ˫	kiò-jī	kiò-jī
@@ -15484,6 +15538,7 @@
 召日仔	ㄉㄧㄠ˪ ㆢㄧㆵ̇ ㄚˋ	tiàu-ji̍t-á	tiàu-ji̍t-á
 召燈	ㄉㄧㄠ˪ ㄉㄧㄥ	tiàu-ting	tiàu-teng
 召見	ㄉㄧㄠ˪ ㄍㄧㄢ˪	tiàu-kiàn	tiàu-kiàn
+召遠	ㄉㄧㄠ˪ ㄨㄢˋ	tiàu-uán	tiàu-oán
 召鏡	ㄉㄧㄠ˪ ㄍㄧㆩ˪	tiàu-kiànn	tiàu-kiàⁿ
 召開	ㄉㄧㄠ˪ ㄎㄞ	tiàu-khai	tiàu-khai
 召開	ㄉㄧㄠ˪ ㄎㄨㄧ	tiàu-khui	tiàu-khui
@@ -16041,6 +16096,7 @@
 吊傀儡	ㄉㄧㄠ˪ ㄍㄚ ㄌㆤˋ	tiàu-ka-lé	tiàu-ka-lé
 吊傷	ㄉㄧㄠ˪ ㄒㄧㆲ	tiàu-siong	tiàu-siong
 吊大筒	ㄉㄧㄠ˪ ㄉㄨㄚ˫ ㄉㄤˊ	tiàu tuā-tâng	tiàu tōa-tâng
+吊大筒射	ㄉㄧㄠ˪ ㄉㄨㄚ˫ ㄉㄤˊ ㄒㄧㄚ˫	tiàu-tuā-tâng-siā	tiàu-tōa-tâng-siā
 吊媠的	ㄉㄧㄠ˪ ㄙㄨㄧˋ ㆤ˙	tiàu-suí--ê	tiàu-súi--ê
 吊帶	ㄉㄧㄠ˪ ㄉㄨㄚ˪	tiàu-tuà	tiàu-tòa
 吊床	ㄉㄧㄠ˪ ㄘㆭˊ	tiàu-tshn̂g	tiàu-chhn̂g
@@ -16097,6 +16153,7 @@
 吊車尾	ㄉㄧㄠ˪ ㄑㄧㄚ ㄌㄧㄢˋ	tiàu-tshia-lián	tiàu-chhia-lián
 吊車尾	ㄉㄧㄠ˪ ㄑㄧㄚ ㆠㄨㆤˋ	tiàu-tshia-bué	tiàu-chhia-bóe
 吊車尾	ㄉㄧㄠ˪ ㄑㄧㄚ ㆠㆤˋ	tiàu-tshia-bé	tiàu-chhia-bé
+吊遠	ㄉㄧㄠ˪ ㄨㄢˋ	tiàu-uán	tiàu-oán
 吊銷	ㄉㄧㄠ˪ ㄒㄧㄠ	tiàu-siau	tiàu-siau
 吊銷執照	ㄉㄧㄠ˪ ㄒㄧㄠ ㄐㄧㆴ ㄐㄧㄠ˪	tiàu-siau-tsip-tsiàu	tiàu-siau-chip-chiàu
 吊鏡	ㄉㄧㄠ˪ ㄍㄧㆩ˪	tiàu-kiànn	tiàu-kiàⁿ
@@ -16621,6 +16678,7 @@
 吵家媌	ㄘㄚˋ ㄍㆤ ㆠㄚˊ	tshá-ke-bâ	chhá-ke-bâ
 吵家抐宅	ㄘㄚˋ ㄍㆤ ㄌㄚ˫ ㄊㆤㆷ̇	tshá-ke-lā-the̍h	chhá-ke-lā-the̍h
 吵家抐計	ㄘㄚˋ ㄍㆤ ㄌㄚ˫ ㄍㆤ˪	tshá-ke-lā-kè	chhá-ke-lā-kè
+吵家鬧宅	ㄘㄚˋ ㄍㆤ ㄋㄠ˫ ㄊㆤㆷ̇	tshá-ke-nāu-the̍h	chhá-ke-nāu-the̍h
 吵抐	ㄘㄚˋ ㄌㄚ˫	tshá-lā	chhá-lā
 吵撈	ㄘㄚˋ ㄌㄚ˫	tshá-lā	chhá-lā
 吵攪	ㄘㄚˋ ㄍㄧㄠˋ	tshá-kiáu	chhá-kiáu
@@ -17344,7 +17402,9 @@
 哩哩落落	ㄌㄧˋ ㄌㄧ ㄌㆦㆻ̇ ㄌㆦㆻ̇	lí-li-lo̍k-lo̍k	lí-li-lo̍k-lo̍k
 哩囉	ㄌㄧ ㄌㄛ	li-lo	li-lo
 哪	ㄋㄚˋ	ná	ná
+哪使	ㄋㄚˋ ㄙㄞˋ	ná-sái	ná-sái
 哪吒	ㄌㄛˊ ㄑㄧㄚ	Lô-tshia	Lô-chhia
+哪愛	ㄋㄚˋ ㄞ˪	ná-ài	ná-ài
 哪會	ㄋㄚˋ ㆤ˫	ná ē	ná ē
 哪會按呢	ㄋㄚˋ ㆤ˫ ㄢˋ ㄋㆤ	Ná ē án-ne	Ná ē án-ne
 哪會按呢	ㄋㄚˋ ㆤ˫ ㄢ˪ ㄋㆤ	ná ē àn-ne	ná ē àn-ne
@@ -17359,6 +17419,7 @@
 哪通	ㄋㄚˋ ㄊㄤ	ná-thang	ná-thang
 哭	ㄎㄠ˪	khàu	khàu
 哭佮啼	ㄎㄠ˪ ㄍㄚㆷ ㄊㄧˊ	khàu-kah-thî	khàu-kah-thî
+哭冤枉	ㄎㄠ˪ ㄨㄢ ㆲˋ	khàu uan-óng	khàu oan-óng
 哭呻	ㄎㄠ˪ ㄘㄢ	khàu-tshan	khàu-chhan
 哭哼	ㄎㄠ˪ ㄏㆪ	khàu-hinn	khàu-hiⁿ
 哭啜	ㄎㄠ˪ ㄘㄨㆤㆷ	khàu-tshueh	khàu-chhoeh
@@ -17459,6 +17520,7 @@
 唉呀	ㄞ ㄧㄚㆷ	ai-iah	ai-iah
 唉呻	ㄞ ㄘㄢ	ai-tshan	ai-chhan
 唉點	ㄏㆮ˫ ㄉㄧㆰˋ	hāinn-tiám	hāiⁿ-tiám
+唊喙	ㄍㄧㄚㆴ̇ ㄘㄨㄧ˪	kia̍p-tshuì	kia̍p-chhùi
 唌	ㄒㄧㆩˊ	siânn	siâⁿ
 唌人	ㄒㄧㆩˊ ㄌㄤ˙	siânn--lâng	siâⁿ--lâng
 唌人睏	ㄒㄧㆩˊ ㄌㄤˊ ㄎㄨㄣ˪	siânn-lâng-khùn	siâⁿ-lâng-khùn
@@ -17565,6 +17627,7 @@
 唸套頭	ㄌㄧㆰ˫ ㄊㄛ˪ ㄊㄠˊ	liām-thò-thâu	liām-thò-thâu
 唸書	ㄌㄧㆰ˫ ㄗㄨ	liām-tsu	liām-chu
 唸歌	ㄌㄧㆰ˫ ㄍㄨㄚ	liām-kua	liām-koa
+唸歌仔	ㄌㄧㆰ˫ ㄍㄨㄚ ㄚˋ	liām-kua-á	liām-koa-á
 唸歌訣	ㄌㄧㆰ˫ ㄍㄛ ㄍㄨㄚㆵ	liām-ko-kuat	liām-ko-koat
 唸歌訣	ㄌㄧㆰ˫ ㄍㄨㄚ ㄍㄨㄚㆵ	liām-kua-kuat	liām-koa-koat
 唸歌詩	ㄌㄧㆰ˫ ㄍㄨㄚ ㄒㄧ	liām kua-si	liām koa-si
@@ -17822,6 +17885,7 @@
 善事	ㄒㄧㄢ˫ ㄙㄨ˫	siān-sū	siān-sū
 善人	ㄒㄧㄢ˫ ㄌㄧㄣˊ	siān-lîn	siān-lîn
 善人	ㄒㄧㄢ˫ ㆢㄧㄣˊ	siān-jîn	siān-jîn
+善信	ㄒㄧㄢ˫ ㄒㄧㄣ˪	siān-sìn	siān-sìn
 善加	ㄒㄧㄢ˫ ㄍㄚ	siān-ka	siān-ka
 善化	ㄒㄧㄢ˫ ㄏㄨㄚ˪	Siān-huà	Siān-hòa
 善化區	ㄒㄧㄢ˫ ㄏㄨㄚ˪ ㄎㄨ	Siān-huà-khu	Siān-hòa-khu
@@ -17895,6 +17959,7 @@
 喊魂	ㄏㄧㆰ˪ ㄏㄨㄣˊ	hiàm-hûn	hiàm-hûn
 喋	ㄊㄧㆷ̇	thi̍h	thi̍h
 喋	ㄙㄚㆷ	sah	sah
+喋喋叫	ㄊㄧㆷ̇ ㄊㄧㆷ̇ ㄍㄧㄛ˪	thi̍h-thi̍h-kiò	thi̍h-thi̍h-kiò
 喋常	ㄊㄧㆷ̇ ㄒㄧㆲˊ	thi̍h-siông	thi̍h-siông
 喋無停	ㄊㄧㆷ̇ ㆠㄛˊ ㄊㄧㄥˊ	thi̍h-bô-thîng	thi̍h-bô-thêng
 喋詳	ㄊㄧㆷ̇ ㄒㄧㆲˊ	thi̍h-siông	thi̍h-siông
@@ -17963,6 +18028,7 @@
 喙爪	ㄘㄨㄧ˪ ㆢㄧㄠˋ	tshuì-jiáu	chhùi-jiáu
 喙琴	ㄘㄨㄧ˪ ㄎㄧㆬˊ	tshuì-khîm	chhùi-khîm
 喙甜心肝烏	ㄘㄨㄧ˪ ㄉㆪ ㄒㄧㆬ ㄍㄨㆩ ㆦ	tshuì-tinn sim-kuann oo	chhùi-tiⁿ sim-koaⁿ o͘
+喙甜舌滑	ㄘㄨㄧ˪ ㄉㆪ ㄐㄧㆷ̇ ㄍㄨㆵ̇	tshuì-tinn-tsi̍h-ku̍t	chhùi-tiⁿ-chi̍h-ku̍t
 喙白	ㄘㄨㄧ˪ ㄅㆤㆷ̇	tshuì-pe̍h	chhùi-pe̍h
 喙目鼻	ㄘㄨㄧ˪ ㆠㄚㆻ̇ ㄆㆪ˫	tshuì-ba̍k-phīnn	chhùi-ba̍k-phīⁿ
 喙真甜	ㄘㄨㄧ˪ ㄐㄧㄣ ㄉㆪ	tshuì tsin tinn	chhùi chin tiⁿ
@@ -18014,6 +18080,7 @@
 喙頭儼硬	ㄘㄨㄧ˪ ㄊㄠˊ ㆣㄧㆰˋ ㄫㆤ˫	tshuì-thâu giám-ngē	chhùi-thâu giám-ngē
 喙食物	ㄘㄨㄧ˪ ㄐㄧㄚㆷ̇ ㄇㄧㆷ̇	tshuì-tsia̍h-mi̍h	chhùi-chia̍h-mi̍h
 喙食物仔	ㄘㄨㄧ˪ ㄐㄧㄚㆷ̇ ㄇㄧㆷ̇ ㄚˋ	tshuì-tsia̍h-mi̍h-á	chhùi-chia̍h-mi̍h-á
+喙饞	ㄘㄨㄧ˪ ㄙㄞˊ	tshuì-sâi	chhùi-sâi
 喙鬚	ㄑㄧ˪ ㄑㄧㄨ	tshì-tshiu	chhì-chhiu
 喙鬚	ㄑㄧㄨ˪ ㄑㄧㄨ	tshiù-tshiu	chhiù-chhiu
 喙鬚	ㄘㄨㄧ˪ ㄑㄧㄨ	tshuì-tshiu	chhùi-chhiu
@@ -18226,7 +18293,7 @@
 單板橋	ㄉㄢ ㄅㄢˋ ㄍㄧㄛˊ	tan-pán-kiô	tan-pán-kiô
 單條	ㄉㄢ ㄉㄧㄠˊ	tan-tiâu	tan-tiâu
 單槍匹馬	ㄉㄢ ㄑㄧㄨ ㄆㄧㆵ ㆠㆤˋ	tan-tshiu-phit-bé	tan-chhiu-phit-bé
-單槍匹馬	ㄉㄢ ㄑㄧㆲ ㄆㄧㆵ ㄇㄚˋ	Tan-tshiong-phit-má	Tan-chhiong-phit-má
+單槍匹馬	ㄉㄢ ㄑㄧㆲ ㄆㄧㆵ ㄇㄚˋ	tan-tshiong-phit-má	tan-chhiong-phit-má
 單槓	ㄉㄢ ㄍㆭ˪	tan-kǹg	tan-kǹg
 單槓	ㄉㄨㆩ ㄍㆭ˪	tuann-kǹg	toaⁿ-kǹg
 單水	ㄉㄨㆩ ㄗㄨㄧˋ	tuann-tsuí	toaⁿ-chúi
@@ -18706,6 +18773,7 @@
 噸數	ㄉㆲ˪ ㄙㆦ˪	tòng-sòo	tòng-sò͘
 噹	ㄉㄤ	tang	tang
 噼	ㄅㄧㄚㆷ	piah	piah
+噼	ㄅㄧㄚㆻ	piak	piak
 嚆	ㄛˊ	ô	ô
 嚇	ㄏㄧㆩㆷ	hiannh	hiaⁿh
 嚇	ㄏㄧㆻ	hik	hek
@@ -18896,7 +18964,7 @@
 四周墘	ㄒㄧ˪ ㄐㄧㄨ ㄍㆪˊ	sì-tsiu-kînn	sì-chiu-kîⁿ
 四四拍	ㄙㄨ˪ ㄙㄨ˪ ㄆㄧㆻ	sù-sù-phik	sù-sù-phek
 四四散散	ㄒㄧ˪ ㄒㄧ˪ ㄙㄨㆩ˪ ㄙㄨㆩ˪	sì-sì-suànn-suànn	sì-sì-sòaⁿ-sòaⁿ
-四圍	ㄒㄧ˪ ㄨㄧˊ	Sì-uî	Sì-ûi
+四圍	ㄒㄧ˪ ㄨㄧˊ	sì-uî	sì-ûi
 四城	ㄒㄧ˪ ㄒㄧㆩˊ	Sì-siânn	Sì-siâⁿ
 四塊厝	ㄒㄧ˪ ㄉㆤ˪ ㄘㄨ˪	sì-tè-tshù	sì-tè-chhù
 四壯	ㄒㄧ˪ ㄗㄤ˪	sì-tsàng	sì-chàng
@@ -19846,6 +19914,8 @@
 土地公廟仔	ㄊㆦˋ ㄉㆤ˫ ㄍㆲ ㆠㄧㄛ˫ ㄚˋ	Thóo-tē-kong biō-á	Thó͘-tē-kong biō-á
 土地公擽跤底	ㄊㆦˋ ㄉㆤ˫ ㄍㆲ ㄫㄧㄠ ㄎㄚ ㄉㆤˋ	Thóo-tē-kong ngiau kha-té	Thó͘-tē-kong ngiau kha-té
 土地公格	ㄊㆦˋ ㄉㄧ˫ ㄍㆲ ㄍㆤㆷ	Thóo-tī-kong-keh	Thó͘-tī-kong-keh
+土地公生	ㄊㆦˋ ㄉㄧ˫ ㄍㆲ ㄒㆪ	Thóo-tī-kong-sinn	Thó͘-tī-kong-siⁿ
+土地公生	ㄊㆦˋ ㄉㄧ˫ ㄍㆲ ㄙㆥ	Thóo-tī-kong-senn	Thó͘-tī-kong-seⁿ
 土地公金	ㄊㆦˋ ㄉㆤ˫ ㄍㆲ ㄍㄧㆬ	thóo-tē-kong-kim	thó͘-tē-kong-kim
 土地公錢	ㄊㆦˋ ㄉㆤ˫ ㄍㆲ ㄐㆪˊ	thóo-tē-kong-tsînn	thó͘-tē-kong-chîⁿ
 土地分割	ㄊㆦˋ ㄉㆤ˫ ㄏㄨㄣ ㄍㄨㄚㆷ	thóo-tē hun-kuah	thó͘-tē hun-koah
@@ -20542,6 +20612,8 @@
 坐	ㄗㄜ˫	tsēr	chēr
 坐	ㄗㆤ˫	tsē	chē
 坐	ㄘㆤ˫	tshē	chhē
+坐	ㄘㆤㆷ	tsheh	chheh
+坐	ㄘㆤㆷ̇	tshe̍h	chhe̍h
 坐下	ㄗㆤ˫ ㄏㄚ˫	tsē-hā	chē-hā
 坐不是	ㄗㆤ˫ ㄅㄨㆵ ㄒㄧ˫	tsē-put-sī	chē-put-sī
 坐不是	ㄘㆤ˫ ㄅㄨㆵ ㄒㄧ˫	tshē-put-sī	chhē-put-sī
@@ -20735,6 +20807,7 @@
 坱埃	ㄧㄥ ㄧㄚ	ing-ia	eng-ia
 坱蓬蓬	ㄧㄥ ㄆㆲ˫ ㄆㆲ˫	ing-phōng-phōng	eng-phōng-phōng
 坳	ㄋㄚㆷ	nah	nah
+坳窩	ㄋㄚㆷ ㄛ	nah-o	nah-o
 坵	ㄎㄨ	khu	khu
 坷	ㄎㄧㄚㆵ̇	khia̍t	khia̍t
 垂	ㄙㄨㄧˊ	suî	sûi
@@ -20829,6 +20902,7 @@
 埋沒	ㆠㄞˊ ㆠㄨㄚㆵ̇	bâi-bua̍t	bâi-boa̍t
 埋沒	ㆠㄞˊ ㆠㄨㆵ̇	bâi-bu̍t	bâi-bu̍t
 埋糞埽場	ㄉㄞˊ ㄅㄨㄣ˪ ㄙㄛ˪ ㄉㄧㆫˊ	tâi-pùn-sò-tiûnn	tâi-pùn-sò-tiûⁿ
+埋葬	ㆠㄞˊ ㄗㆲ˪	bâi-tsòng	bâi-chòng
 埋葬	ㆠㄞˊ ㄗㆲ˫	bâi-tsōng	bâi-chōng
 埋藏	ㆠㄞˊ ㄗㆲˊ	bâi-tsông	bâi-chông
 埋設	ㆠㄞˊ ㄒㄧㄚㆵ	bâi-siat	bâi-siat
@@ -20928,6 +21002,7 @@
 執教	ㄐㄧㆴ ㄍㄠ˪	tsip-kàu	chip-kàu
 執業	ㄐㄧㆴ ㆣㄧㄚㆴ̇	tsip-gia̍p	chip-gia̍p
 執死板	ㄐㄧㆴ ㄒㄧˋ ㄅㄢˋ	tsip-sí-pán	chip-sí-pán
+執死煞	ㄐㄧㆴ ㄒㄧˋ ㄙㄨㄚㆷ	tsip-sí-suah	chip-sí-soah
 執死訣	ㄐㄧㆴ ㄒㄧˋ ㄍㄨㄚㆵ	tsip-sí-kuat	chip-sí-koat
 執法	ㄐㄧㆴ ㄏㄨㄚㆵ	tsip-huat	chip-hoat
 執照	ㄐㄧㆴ ㄐㄧㄠ˪	tsip-tsiàu	chip-chiàu
@@ -21190,6 +21265,7 @@
 場面	ㄉㄧㆧˊ ㆠㄧㄣ˫	tiônn-bīn	tiôⁿ-bīn
 場面	ㄉㄧㆫˊ ㆠㄧㄣ˫	tiûnn-bīn	tiûⁿ-bīn
 場面大	ㄉㄧㆫˊ ㆠㄧㄣ˫ ㄉㄨㄚ˫	tiûnn-bīn-tuā	tiûⁿ-bīn-tōa
+場面話	ㄉㄧㆫˊ ㆠㄧㄣ˫ ㄨㆤ˫	tiûnn-bīn-uē	tiûⁿ-bīn-ōe
 堵	ㄉㆦˋ	tóo	tó͘
 堵住	ㄉㆦˋ ㄗㄨ˫	tóo-tsū	tó͘-chū
 堵方	ㄉㆦˋ ㄏㆲ	tóo-hong	tó͘-hong
@@ -21230,6 +21306,7 @@
 塌績	ㄌㄚㆴ ㄗㆤㆷ	lap-tseh	lap-cheh
 塌缺	ㄊㄚㆴ ㄎㄨㆤㆷ	thap-khueh	thap-khoeh
 塌缺	ㄊㄚㆴ ㄎㆤㆷ	thap-kheh	thap-kheh
+塌肚	ㄌㄚㆴ ㄉㆦˋ	lap-tóo	lap-tó͘
 塌腰	ㄌㄚㆴ ㄧㄛ	lap-io	lap-io
 塌腳	ㄊㄚㆴ ㄎㄚ	thap-kha	thap-kha
 塌落	ㄊㄚㆴ ㄌㄛㆷ̇	thap--lo̍h	thap--lo̍h
@@ -21249,6 +21326,7 @@
 塌額	ㄊㄚㆴ ㆣㄧㄚㆷ̇	thap-gia̍h	thap-gia̍h
 塌鼻仔	ㄌㄚㆴ ㄆㆪ˫ ㄚˋ	lap-phīnn-á	lap-phīⁿ-á
 塍	ㄘㄢˊ	tshân	chhân
+塍塗	ㄘㄢˊ ㄊㆦˊ	tshân-thôo	chhân-thô͘
 塑	ㄙㆦㆻ	sok	sok
 塑像	ㄙㆦㆻ ㄒㄧㆲ˫	sok-siōng	sok-siōng
 塑膠	ㄙㆦㆻ ㄍㄚ	sok-ka	sok-ka
@@ -21342,6 +21420,8 @@
 塗粉仔	ㄊㆦˊ ㄏㄨㄣˋ ㄚˋ	thôo-hún-á	thô͘-hún-á
 塗粉欶仔	ㄊㆦˊ ㄏㄨㄣˋ ㄙㄨㆷ ㄚˋ	thôo-hún-suh-á	thô͘-hún-suh-á
 塗粉蝨	ㄊㆦˊ ㄏㄨㄣˋ ㄙㄚㆵ	thôo-hún-sat	thô͘-hún-sat
+塗糊糜	ㄊㆦˊ ㄍㆦˊ ㄇㄨㆤˊ	thôo-kôo-muê	thô͘-kô͘-môe
+塗糊糜	ㄊㆦˊ ㄍㆦˊ ㆠㆤˊ	thôo-kôo-bê	thô͘-kô͘-bê
 塗糜	ㄊㆦˊ ㄇㄨㄞˊ	thôo-muâi	thô͘-moâi
 塗糜	ㄊㆦˊ ㄇㄨㆤˊ	thôo-muê	thô͘-môe
 塗糜	ㄊㆦˊ ㆠㆤˊ	thôo-bê	thô͘-bê
@@ -21531,6 +21611,7 @@
 墓窟	ㆠㆲ˫ ㄎㄨㆵ	bōng-khut	bōng-khut
 墓紙	ㆠㆦ˫ ㄗㄨㄚˋ	bōo-tsuá	bō͘-chóa
 墓紙	ㆠㆲ˫ ㄗㄨㄚˋ	bōng-tsuá	bōng-chóa
+墓錢	ㆠㆲ˫ ㄐㆪˊ	bōng-tsînn	bōng-chîⁿ
 墓龜	ㆠㆦ˫ ㄍㄨ	bōo-ku	bō͘-ku
 墓龜	ㆠㆲ˫ ㄍㄨ	bōng-ku	bōng-ku
 墘	ㄍㆪˊ	kînn	kîⁿ
@@ -21831,6 +21912,7 @@
 外	ㆣㄨㆤ˫	guē	gōe
 外久	ㆣㄨㄚ˫ ㄍㄨˋ	guā-kú	gōa-kú
 外交	ㆣㄨㄚ˫ ㄍㄠ	guā-kau	gōa-kau
+外交團	ㆣㄨㄚ˫ ㄍㄠ ㄊㄨㄢˊ	guā-kau-thuân	gōa-kau-thoân
 外交官	ㆣㄨㄚ˫ ㄍㄠ ㄍㄨㆩ	guā-kau-kuann	gōa-kau-koaⁿ
 外交界	ㆣㄨㄚ˫ ㄍㄠ ㄍㄞ˪	guā-kau-kài	gōa-kau-kài
 外交縛陣	ㆣㄨㄚ˫ ㄍㄠ ㄅㄚㆻ̇ ㄉㄧㄣ˫	guā-kau pa̍k-tīn	gōa-kau pa̍k-tīn
@@ -21854,6 +21936,7 @@
 外力	ㆣㄨㄚ˫ ㄌㄧㆻ̇	guā-li̍k	gōa-le̍k
 外務	ㆣㄨㄚ˫ ㆠㄨ˫	guā-bū	gōa-bū
 外務員	ㆣㄨㄚ˫ ㆠㄨ˫ ㄨㄢˊ	guā-bū-uân	gōa-bū-oân
+外務員	ㆣㄨㄚ˫ ㆠㄨ˫ ㆣㄨㄢˊ	guā-bū-guân	gōa-bū-goân
 外務省	ㆣㄨㄚ˫ ㆠㄨ˫ ㄒㄧㄥˋ	Guā-bū-síng	Gōa-bū-séng
 外務部	ㆣㄨㄚ˫ ㆠㄨ˫ ㄅㆦ˫	guā-bū-pōo	gōa-bū-pō͘
 外勞	ㆣㄨㄚ˫ ㄌㄛˊ	guā-lô	gōa-lô
@@ -21913,6 +21996,7 @@
 外宿	ㆣㄨㄚ˫ ㄒㄧㆦㆻ	guā-siok	gōa-siok
 外山跤	ㆣㄨㄚ˫ ㄙㄨㆩ ㄎㄚ	Guā-suann-kha	Gōa-soaⁿ-kha
 外島	ㆣㄨㄚ˫ ㄉㄛˋ	guā-tó	gōa-tó
+外島	ㆣㄨㄚ˫ ㄉㆦˋ	guā-tóo	gōa-tó͘
 外幣	ㆣㄨㄚ˫ ㄅㆤ˪	guā-pè	gōa-pè
 外庄	ㆣㄨㄚ˫ ㄗㆭ	guā-tsng	gōa-chng
 外庄頭	ㆣㄨㄚ˫ ㄗㆭ ㄊㄠˊ	guā-tsng-thâu	gōa-chng-thâu
@@ -21998,6 +22082,7 @@
 外號	ㆣㄨㄚ˫ ㄏㄛ˫	guā-hō	gōa-hō
 外行	ㆣㄨㄚ˫ ㄏㄤˊ	guā-hâng	gōa-hâng
 外行人	ㆣㄨㄚ˫ ㄏㄤˊ ㄌㄤˊ	guā-hâng-lâng	gōa-hâng-lâng
+外行的	ㆣㄨㄚ˫ ㄏㄤˊ ㆤ˙	guā-hâng--ê	gōa-hâng--ê
 外衣	ㆣㄨㄚ˫ ㄧ	guā-i	gōa-i
 外表	ㆣㄨㄚ˫ ㄅㄧㄠˋ	guā-piáu	gōa-piáu
 外衫	ㆣㄨㄚ˫ ㄙㆩ	guā-sann	gōa-saⁿ
@@ -22366,7 +22451,7 @@
 大埔林	ㄉㄨㄚ˫ ㄅㆦ ㄋㄚˊ	Tuā-poo-nâ	Tōa-po͘-nâ
 大埔街	ㄉㄨㄚ˫ ㄅㆦ ㄍㄨㆤ	tuā-poo-kue	tōa-po͘-koe
 大埔鄉	ㄉㄨㄚ˫ ㄅㆦ ㄏㄧㆲ	Tuā-poo-hiong	Tōa-po͘-hiong
-大埕	ㄉㄨㄚ˫ ㄉㄧㆩˊ	tuǎ-tiânn	tuǎ-tiâⁿ
+大埕	ㄉㄨㄚ˫ ㄉㄧㆩˊ	tuā-tiânn	tōa-tiâⁿ
 大埠頭	ㄉㄨㄚ˫ ㄅㆦ ㄊㄠˊ	tuā-poo-thâu	tōa-po͘-thâu
 大埤國小	ㄉㄨㄚ˫ ㄅㄧ ㄍㆦㆻ ㄒㄧㄛˋ	Tuā-pi-kok-sió	Tōa-pi-kok-sió
 大埤湖	ㄉㄨㄚ˫ ㄅㄧ ㆦˊ	Tuā-pi-ôo	Tōa-pi-ô͘
@@ -22529,6 +22614,7 @@
 大廣絃	ㄉㄨㄚ˫ ㄍㆲˋ ㄏㄧㄢˊ	tuā-kóng-hiân	tōa-kóng-hiân
 大廳	ㄉㄨㄚ˫ ㄊㄧㆩ	tuā-thiann	tōa-thiaⁿ
 大廳堂	ㄉㄨㄚ˫ ㄊㄧㆩ ㄉㆭˊ	tuā-thiann-tn̂g	tōa-thiaⁿ-tn̂g
+大張	ㄉㄨㄚ˫ ㄉㄧㆫ	tuā-tiunn	tōa-tiuⁿ
 大張的	ㄉㄨㄚ˫ ㄉㄧㆫ ㆤ˙	tuā-tiunn--ê	tōa-tiuⁿ--ê
 大後年	ㄉㄨㄚ˫ ㄠ˫ ㄋㄧˊ	tuā-āu-nî	tōa-āu-nî
 大後年	ㄉㄨㄚ˫ ㄠ˫ ㄋㄧ˙	tuā-āu--nî	tōa-āu--nî
@@ -22713,6 +22799,10 @@
 大母	ㄉㄨㄚ˫ ㆠㄛˋ	tuā-bó	tōa-bó
 大母	ㄉㄨㄚ˫ ㆠㄨˋ	tuā-bú	tōa-bú
 大母人大母種	ㄉㄨㄚ˫ ㆠㄨˋ ㄌㄤˊ ㄉㄨㄚ˫ ㆠㄨˋ ㄐㄧㄥˋ	tuā-bú-lâng-tuā-bú-tsíng	tōa-bú-lâng-tōa-bú-chéng
+大母四公界	ㄉㄨㄚ˫ ㆠㄨˋ ㄒㄧ˪ ㄍㆲ ㄍㄨㆤ˪	tuā-bú-sì-kong-kuè	tōa-bú-sì-kong-kòe
+大母四公界	ㄉㄨㄚ˫ ㆠㄨˋ ㄒㄧ˪ ㄍㆲ ㄍㆤ˪	tuā-bú-sì-kong-kè	tōa-bú-sì-kong-kè
+大母四界	ㄉㄨㄚ˫ ㆠㄨˋ ㄒㄧ˪ ㄍㄨㆤ˪	tuā-bú-sì-kuè	tōa-bú-sì-kòe
+大母四界	ㄉㄨㄚ˫ ㆠㄨˋ ㄒㄧ˪ ㄍㆤ˪	tuā-bú-sì-kè	tōa-bú-sì-kè
 大母漢	ㄉㄨㄚ˫ ㆠㄛˋ ㄏㄢ˪	tuā-bó-hàn	tōa-bó-hàn
 大母漢	ㄉㄨㄚ˫ ㆠㄨˋ ㄏㄢ˪	tuā-bú-hàn	tōa-bú-hàn
 大母聲	ㄉㄨㄚ˫ ㆠㄛˋ ㄒㄧㆩ	tuā-bó-siann	tōa-bó-siaⁿ
@@ -22763,6 +22853,7 @@
 大海摸針	ㄉㄨㄚ˫ ㄏㄞˋ ㆠㆲ ㄐㄧㆰ	tuā-hái bong-tsiam	tōa-hái bong-chiam
 大海毋驚大水	ㄉㄨㄚ˫ ㄏㄞˋ ㆬ˫ ㄍㄧㆩ ㄉㄨㄚ˫ ㄗㄨㄧˋ	tuā-hái m̄-kiann tuā-tsuí	tōa-hái m̄-kiaⁿ tōa-chúi
 大海湧	ㄉㄨㄚ˫ ㄏㄞˋ ㄧㄥˋ	tuā-hái-íng	tōa-hái-éng
+大海漲	ㄉㄨㄚ˫ ㄏㄞˋ ㄉㄧㆲ˪	tuā hái-tiòng	tōa hái-tiòng
 大海賊	ㄉㄨㄚ˫ ㄏㄞˋ ㄘㄚㆵ̇	tuā-hái-tsha̍t	tōa-hái-chha̍t
 大港	ㄉㄨㄚ˫ ㄍㄤˋ	tuā-káng	tōa-káng
 大港你贏矣	ㄉㄨㄚ˫ ㄍㄤˋ ㄌㄧˋ ㄧㆩˊ ㄚㆷ̇	Tuā-káng lí iânn--ah	Tōa-káng lí iâⁿ--ah
@@ -22913,7 +23004,9 @@
 大笨鐘	ㄉㄨㄚ˫ ㄅㄨㄣ˫ ㄐㄧㄥ	Tuā-pūn-tsing	Tōa-pūn-cheng
 大筆	ㄉㄨㄚ˫ ㄅㄧㆵ	tuā-pit	tōa-pit
 大筒	ㄉㄨㄚ˫ ㄉㄤˊ	tuā-tâng	tōa-tâng
+大筒仔	ㄉㄨㄚ˫ ㄉㄤˊ ㄚˋ	tuā-tâng-á	tōa-tâng-á
 大筒仔蜂	ㄉㄨㄚ˫ ㄉㄤˊ ㄚˋ ㄆㄤ	Tuā-tâng-á-phang	Tōa-tâng-á-phang
+大筒射	ㄉㄨㄚ˫ ㄉㄤˊ ㄒㄧㄚ˫	tuā-tâng-siā	tōa-tâng-siā
 大箍	ㄉㄨㄚ˫ ㄎㆦ	tuā-khoo	tōa-kho͘
 大箍丁	ㄉㄨㄚ˫ ㄎㆦ ㄉㄧㄥ	tuā-khoo-ting	tōa-kho͘-teng
 大箍个	ㄉㄨㄚ˫ ㄎㆦ ㆤˊ	tuā-khoo-ê	tōa-kho͘-ê
@@ -22942,6 +23035,7 @@
 大粒株	ㄉㄨㄚ˫ ㄌㄧㄚㆴ̇ ㄌㄨ	tuā-lia̍p-lu	tōa-lia̍p-lu
 大粒汗	ㄉㄨㄚ˫ ㄌㄧㄚㆴ̇ ㄍㄨㆩ˫	tuā-lia̍p-kuānn	tōa-lia̍p-kōaⁿ
 大粒汗細粒汗	ㄉㄨㄚ˫ ㄌㄧㄚㆴ̇ ㄍㄨㆩ˫ ㄙㆤ˪ ㄌㄧㄚㆴ̇ ㄍㄨㆩ˫	tuā-lia̍p-kuānn sè-lia̍p-kuānn	tōa-lia̍p-kōaⁿ sè-lia̍p-kōaⁿ
+大粒番薑	ㄉㄨㄚ˫ ㄌㄧㄚㆴ̇ ㄏㄨㄢ ㄍㄧㆫ	tuā-lia̍p-huan-kiunn	tōa-lia̍p-hoan-kiuⁿ
 大粒番薑仔	ㄉㄨㄚ˫ ㄌㄧㄚㆴ̇ ㄏㄨㄢ ㄍㄧㆫ ㄚˋ	tuā-lia̍p-huan-kiunn-á	tōa-lia̍p-hoan-kiuⁿ-á
 大粒頭	ㄉㄨㄚ˫ ㄌㄧㄚㆴ̇ ㄊㄠˊ	tuā-lia̍p-thâu	tōa-lia̍p-thâu
 大糞	ㄉㄨㄚ˫ ㄅㄨㄣ˪	tuā-pùn	tōa-pùn
@@ -23012,7 +23106,7 @@
 大肚奶仔	ㄉㄨㄚ˫ ㄉㆦ˫ ㄋㄞ ㄚˋ	tuā-tōo nai á	tōa-tō͘ nai á
 大肚山	ㄉㄨㄚ˫ ㄉㆦ˫ ㄙㄨㆩ	Tuā-tōo-suann	Tōa-tō͘-soaⁿ
 大肚胿	ㄉㄨㄚ˫ ㄉㆦ˫ ㄍㄨㄧ	tuā-tōo-kui	tōa-tō͘-kui
-大肚胿仔	ㄉㄨㄚ˫ ㄉㆦ˫ ㄍㄨㄞ ㄚˋ	tuā tōo kuai á	tōa tō͘ koai á
+大肚胿仔	ㄉㄨㄚ˫ ㄉㆦ˫ ㄍㄨㄞ ㄚˋ	tuā-tōo-kuai-á	tōa-tō͘-koai-á
 大肚魚仔	ㄉㄨㄚ˫ ㄉㆦ˫ ㄏㄧˊ ㄚˋ	tuā-tōo-hî-á	tōa-tō͘-hî-á
 大肥	ㄉㄨㄚ˫ ㄅㄨㄧˊ	tuā-puî	tōa-pûi
 大肥相偃	ㄉㄨㄚ˫ ㄅㄨㄧˊ ㄒㄧㄛ ㄧㄢˋ	tuā-puî sio-ián	tōa-pûi sio-ián
@@ -23152,6 +23246,8 @@
 大賊古	ㄉㄨㄚ˫ ㄘㄚㆵ̇ ㄍㆦˋ	tuā-tsha̍t-kóo	tōa-chha̍t-kó͘
 大賣	ㄉㄨㄚ˫ ㆠㄨㆤ˫	tuā-buē	tōa-bōe
 大賣	ㄉㄨㄚ˫ ㆠㆤ˫	tuā-bē	tōa-bē
+大賣價	ㄉㄨㄚ˫ ㆠㄨㆤ˫ ㄍㆤ˪	tuā-buē-kè	tōa-bōe-kè
+大賣價	ㄉㄨㄚ˫ ㆠㆤ˫ ㄍㆤ˪	tuā-bē-kè	tōa-bē-kè
 大賣場	ㄉㄨㄚ˫ ㆠㄨㆤ˫ ㄉㄧㆫˊ	tuā-buē-tiûnn	tōa-bōe-tiûⁿ
 大賣場	ㄉㄨㄚ˫ ㆠㆤ˫ ㄉㄧㆫˊ	tuā-bē-tiûnn	tōa-bē-tiûⁿ
 大贏	ㄉㄨㄚ˫ ㄧㆩˊ	tuā-iânn	tōa-iâⁿ
@@ -23468,6 +23564,7 @@
 天地會	ㄊㆪ ㄉㆤ˫ ㄏㄨㆤ˫	Thinn-tē-huē	Thiⁿ-tē-hōe
 天地炮	ㄊㄧㄢ ㄉㄨㆤ˫ ㄆㄠ˪	thian-tuē-phàu	thian-tōe-phàu
 天地炮	ㄊㄧㄢ ㄉㆤ˫ ㄆㄠ˪	thian-tē-phàu	thian-tē-phàu
+天地無餓死人	ㄊㆪ ㄉㆤ˫ ㆠㄛˊ ㆣㄛ˫ ㄒㄧˋ ㄌㄤˊ	thinn-tē bô gō-sí lâng	thiⁿ-tē bô gō-sí lâng
 天地無餓死人	ㄊㆪ ㄉㆤ˫ ㆠㄛˊ ㆣㄛ˫ ㄒㄧ˙ ㄌㄤˊ	thinn-tē bô gō--sí lâng	thiⁿ-tē bô gō--sí lâng
 天地良心	ㄊㄧㄢ ㄉㄨㆤ˫ ㄌㄧㆲˊ ㄒㄧㆬ	thian-tuē-liông-sim	thian-tōe-liông-sim
 天地良心	ㄊㄧㄢ ㄉㆤ˫ ㄌㄧㄤˊ ㄒㄧㆬ	thian-tē-liâng-sim	thian-tē-liâng-sim
@@ -23527,7 +23624,7 @@
 天才欲光	ㄊㆪ ㄐㄧㄚㆷ ㆠㆤㆷ ㄍㄨㆪ	thinn tsiah-beh kuinn	thiⁿ chiah-beh kuiⁿ
 天拄欲暗	ㄊㆪ ㄉㄨˋ ㆠㆤㆷ ㆰ˪	thinn tú beh àm	thiⁿ tú beh àm
 天拆笚	ㄊㆪ ㄊㄧㄚㆷ ㄏㄚㆷ̇	thinn-thiah-ha̍h	thiⁿ-thiah-ha̍h
-天拆箬	ㄊㆪ ㄊㄧㄚㆷ ㄏㄚㆷ̇	thinn thiah ha̍h	thiⁿ thiah ha̍h
+天拆箬	ㄊㆪ ㄊㄧㄚㆷ ㄏㄚㆷ̇	thinn-thiah-ha̍h	thiⁿ-thiah-ha̍h
 天拋子	ㄊㄧㄢ ㄆㄠ ㄐㄧˋ	thian-phau-tsí	thian-phau-chí
 天拋果	ㄊㄧㄢ ㄆㄠ ㄍㄛˋ	thian-phau-kó	thian-phau-kó
 天拋藤	ㄊㄧㄢ ㄆㄠ ㄉㄧㄣˊ	thian-phau-tîn	thian-phau-tîn
@@ -24225,6 +24322,7 @@
 奔走	ㄆㄨㄣ ㄗㄠˋ	phun-tsáu	phun-cháu
 奔逃	ㄅㄨㄣ ㄉㄛˊ	pun-tô	pun-tô
 奕	ㄧ˫	ī	ī
+奕	ㄧㆻ̇	i̍k	e̍k
 奕包包仔	ㄧ˫ ㄅㄠ ㄅㄠ ㄚˋ	ī-pau-pau-á	ī-pau-pau-á
 奕手	ㄧ˫ ㄑㄧㄨˋ	ī-tshiú	ī-chhiú
 奕棋子	ㄧ˫ ㄍㄧˊ ㄌㄧˋ	ī kî-lí	ī kî-lí
@@ -24676,10 +24774,10 @@
 好家棟	ㄏㆦˋ ㄍㆤ ㄉㄤ˪	hóo-ke-tàng	hó͘-ke-tàng
 好尾	ㄏㄛˋ ㆠㄨㆤˋ	hó-bué	hó-bóe
 好尾	ㄏㄛˋ ㆠㆤˋ	hó-bé	hó-bé
-好尾景	ㄏㄛˋ ㆠㄨㆤˋ ㄍㄧㄥˋ	hó-bué-kíng	hó-bóe-kéng
-好尾景	ㄏㄛˋ ㆠㆤˋ ㄍㄧㄥˋ	hó-bé-kíng	hó-bé-kéng
+好尾景	ㄏㄛˋ ㆠㄨㆤˋ ㄍㄧㄥˋ	hó bué-kíng	hó bóe-kéng
+好尾景	ㄏㄛˋ ㆠㆤˋ ㄍㄧㄥˋ	hó bé-kíng	hó bé-kéng
 好尾梢	ㄏㄛˋ ㆠㄨㆤˋ ㄙㄠ	hó bué-sau	hó bóe-sau
-好尾梢	ㄏㄛˋ ㆠㆤˋ ㄙㄠ	hó-bé-sau	hó-bé-sau
+好尾梢	ㄏㄛˋ ㆠㆤˋ ㄙㄠ	hó bé-sau	hó bé-sau
 好尾結	ㄏㄛˋ ㆠㄨㆤˋ ㄍㄧㄚㆵ	hó-bué-kiat	hó-bóe-kiat
 好尾結	ㄏㄛˋ ㆠㆤˋ ㄍㄧㄚㆵ	hó-bé-kiat	hó-bé-kiat
 好尾路	ㄏㄛˋ ㆠㄨㆤˋ ㄌㆦ˫	hó-bué-lōo	hó-bóe-lō͘
@@ -25033,6 +25131,7 @@
 妙方	ㆠㄧㄠ˫ ㄏㆭ	biāu-hng	biāu-hng
 妙方	ㆠㄧㄠ˫ ㄏㆲ	biāu-hong	biāu-hong
 妙步	ㄇㄧㄠ˫ ㄅㆦ˫	miāu-pōo	miāu-pō͘
+妙用	ㄇㄧㄠ˫ ㄧㆲ˫	miāu-iōng	miāu-iōng
 妙用	ㆠㄧㄠ˫ ㄧㆲ˫	biāu-iōng	biāu-iōng
 妙蛤仔種子	ㄇㄧㄠ˫ ㄍㄚㆴ ㄚˋ ㄐㄧㄥˋ ㄐㄧˋ	Miāu-kap-á-tsíng-tsí	Miāu-kap-á-chéng-chí
 妙蛤仔花	ㄇㄧㄠ˫ ㄍㄚㆴ ㄚˋ ㄏㄨㆤ	Miāu-kap-á-hue	Miāu-kap-á-hoe
@@ -25259,6 +25358,7 @@
 姼仔狗	ㄑㄧㆵ ㄚˋ ㄍㄠˋ	tshit-á-káu	chhit-á-káu
 姼仔癌	ㄑㄧㆵ ㄚˋ ㆣㆰˊ	tshit-á-gâm	chhit-á-gâm
 姼仔詼	ㄑㄧㆵ ㄚˋ ㄎㄨㆤ	tshit-á-khue	chhit-á-khoe
+姼仔詼	ㄑㄧㆵ ㄚˋ ㄎㆤ	tshit-á-khe	chhit-á-khe
 姿	ㄗㄨ	tsu	chu
 姿勢	ㄗㄨ ㄒㄧ˪	tsu-sì	chu-sì
 姿勢	ㄗㄨ ㄙㆤ˪	tsu-sè	chu-sè
@@ -25579,8 +25679,6 @@
 嫦娥	ㄒㄧㄤˊ ㄫㆦˊ	siâng-ngôo	siâng-ngô͘
 嫦娥	ㄒㄧㆲˊ ㄫㆦˊ	Siông-ngôo	Siông-ngô͘
 嫩	ㄌㄨㄣ˫	lūn	lūn
-嫩	ㄐㆪˋ	tsínn	chíⁿ
-嫩鳥仔	ㄐㆪˋ ㄐㄧㄠˋ ㄚˋ	tsínn-tsiáu-á	chíⁿ-chiáu-á
 嫺	ㄍㄢˋ	kán	kán
 嫻	ㄍㄢˋ	kán	kán
 嫻雅	ㄏㄢˊ ㄫㄚˋ	hân-ngá	hân-ngá
@@ -25892,6 +25990,7 @@
 孝	ㄏㄠ˪	hàu	hàu
 孝公媽	ㄏㄠ˪ ㄍㆲ ㄇㄚˋ	hàu kong-má	hàu kong-má
 孝呆	ㄏㄠ˪ ㄉㄞ	hàu-tai	hàu-tai
+孝呆的	ㄏㄠ˪ ㄉㄞ ㆤ˙	hàu-tai--ê	hàu-tai--ê
 孝堂	ㄏㄠ˪ ㄉㆭˊ	hàu-tn̂g	hàu-tn̂g
 孝女	ㄏㄠ˪ ㄌㄧˋ	hàu-lí	hàu-lí
 孝女	ㄏㄠ˪ ㄌㄨˋ	hàu-lú	hàu-lú
@@ -25998,6 +26097,7 @@
 孤毛	ㄍㆦ ㄇㆦˊ	koo-môo	ko͘-mô͘
 孤毛絕種	ㄍㆦ ㄇㆦ ㄗㄜㆷ̇ ㄐㄧㄥˋ	koo-moo-tse̍rh-tsíng	ko͘-mo͘-che̍rh-chéng
 孤毛絕種	ㄍㆦ ㄇㆦ ㄗㆤㆷ̇ ㄐㄧㄥˋ	koo-moo-tse̍h-tsíng	ko͘-mo͘-che̍h-chéng
+孤爿	ㄍㆦ ㄅㄧㄥˊ	koo-pîng	ko͘-pêng
 孤獨	ㄍㆦ ㄉㄚㆻ̇	koo-ta̍k	ko͘-ta̍k
 孤獨	ㄍㆦ ㄉㆦㆻ̇	koo-to̍k	ko͘-to̍k
 孤獨僻	ㄍㆦ ㄉㄚㆻ̇ ㄆㄧㄚㆷ	koo-ta̍k-phiah	ko͘-ta̍k-phiah
@@ -26259,6 +26359,7 @@
 守空房	ㄒㄧㄨˋ ㄎㄤ ㄅㄤˊ	siú-khang-pâng	siú-khang-pâng
 守節	ㄐㄧㄨˋ ㄐㄧㄚㆵ	tsiú-tsiat	chiú-chiat
 守節	ㄒㄧㄨˋ ㄐㄧㄚㆵ	siú-tsiat	siú-chiat
+守約	ㄒㄧㄨˋ ㄧㆦㆻ	siú-iok	siú-iok
 守老	ㄐㄧㄨˋ ㄌㄠ˫	tsiú-lāu	chiú-lāu
 守舊	ㄒㄧㄨˋ ㄍㄨ˫	siú-kū	siú-kū
 守衛	ㄒㄧㄨˋ ㄨㄧ˫	siú-uī	siú-ūi
@@ -26637,7 +26738,7 @@
 客兄	ㄎㆤ˪ ㄏㄧㆩ	khè-hiann	khè-hiaⁿ
 客商	ㄎㆤㆷ ㄒㄧㆲ	kheh-siong	kheh-siong
 客套話	ㄎㆤㆷ ㄊㄛ˪ ㄨㆤ˫	kheh-thò-uē	kheh-thò-ōe
-客家	ㄎㆤㆷ ㄍㄚ	kheh-ka	kheh-ka
+客家	ㄎㆤㆷ ㄍㄚ	Kheh-ka	Kheh-ka
 客家人	ㄎㆤㆷ ㄍㄚ ㄌㄤˊ	Kheh-ka-lâng	Kheh-ka-lâng
 客家文	ㄎㆤㆷ ㄍㄚ ㆠㄨㄣˊ	kheh-ka-bûn	kheh-ka-bûn
 客家歌仔	ㄎㆤㆷ ㄍㄚ ㄍㄨㄚ ㄚˋ	kheh-ka kua-á	kheh-ka koa-á
@@ -26778,6 +26879,7 @@
 家伙底	ㄍㆤ ㄏㆤˋ ㄉㄨㆤˋ	ke-hé-tué	ke-hé-tóe
 家兄	ㄍㄚ ㄏㄧㄥ	ka-hing	ka-heng
 家內	ㄍㆤ ㄌㄞ˫	ke lāi	ke lāi
+家內事	ㄍㄚ ㄌㄞ˫ ㄙㄨ˫	ka-lāi-sū	ka-lāi-sū
 家內事	ㄍㆤ ㄌㄞ˫ ㄙㄨ˫	ke-lāi-sū	ke-lāi-sū
 家內穡	ㄍㆤ ㄌㄞ˫ ㄒㄧㆵ	ke-lāi-sit	ke-lāi-sit
 家具	ㄍㄚ ㄍㄨ˫	ka-kū	ka-kū
@@ -26843,6 +26945,7 @@
 家族	ㄍㄚ ㄗㆦㆻ̇	ka-tso̍k	ka-cho̍k
 家族聚居	ㄍㄚ ㄗㆦㆻ̇ ㄗㄨ˫ ㄍㄧ	ka-tso̍k tsū-ki	ka-cho̍k chū-ki
 家暴	ㄍㄚ ㄅㄛ˫	ka-pō	ka-pō
+家書	ㄍㄚ ㄙㄨ	ka-su	ka-su
 家棟	ㄍㄚ ㄉㄤ˪	ka-tàng	ka-tàng
 家棟	ㄍㆤ ㄉㄤ˪	ke-tàng	ke-tàng
 家業	ㄍㄚ ㆣㄧㄚㆴ̇	ka-gia̍p	ka-gia̍p
@@ -26870,6 +26973,7 @@
 家系	ㄍㆤ ㄏㆤ˫	ke-hē	ke-hē
 家蚤睏	ㄍㄚ ㄗㄠˋ ㄎㄨㄣ˪	ka-tsáu-khùn	ka-cháu-khùn
 家蚤蚊	ㄍㄚ ㄗㄠˋ ㆠㄤˋ	ka-tsáu-báng	ka-cháu-báng
+家規	ㄍㄚ ㄍㄨㄧ	ka-kui	ka-kui
 家計	ㄍㄚ ㄍㆤ˪	ka-kè	ka-kè
 家訓	ㄍㄚ ㄏㄨㄣ˪	ka-hùn	ka-hùn
 家譜	ㄍㄚ ㄆㆦˋ	ka-phóo	ka-phó͘
@@ -26993,6 +27097,7 @@
 寄食	ㄍㄧㄚ˪ ㄐㄧㄚㆷ̇	kià-tsia̍h	kià-chia̍h
 寄養	ㄍㄧ˪ ㄧㄤˋ	kì-iáng	kì-iáng
 寄養	ㄍㄧ˪ ㄧㆲˋ	kì-ióng	kì-ióng
+寄養	ㄍㄧㄚ˪ ㄧㆲˋ	kià-ióng	kià-ióng
 寄養家庭	ㄍㄧ˪ ㄧㄤˋ ㄍㄚ ㄉㄧㄥˊ	kì-iáng ka-tîng	kì-iáng ka-têng
 寄養家庭	ㄍㄧㄚ˪ ㄧㆲˋ ㄍㄚ ㄉㄧㄥˊ	kià-ióng ka-tîng	kià-ióng ka-têng
 寄骹	ㄍㄧㄚ˪ ㄎㄚ	kià-kha	kià-kha
@@ -27928,6 +28033,7 @@
 小學校	ㄒㄧㄛˋ ㄏㄚㆻ̇ ㄏㄠ˫	sió-ha̍k-hāu	sió-ha̍k-hāu
 小學生	ㄒㄧㄛˋ ㄏㄚㆻ̇ ㄒㄧㄥ	sió-ha̍k-sing	sió-ha̍k-seng
 小宗	ㄒㄧㄛˋ ㄗㆲ	sió-tsong	sió-chong
+小定	ㄒㄧㄛˋ ㄉㄧㆩ˫	sió-tiānn	sió-tiāⁿ
 小家事	ㄒㄧㄛˋ ㄍㆤ ㄙㄨ˫	sió-ke-sū	sió-ke-sū
 小家口	ㄒㄧㄛˋ ㄍㄚ ㄎㄠˋ	sió-ka-kháu	sió-ka-kháu
 小家口	ㄒㄧㄛˋ ㄍㆤ ㄎㄠˋ	sió-ke-kháu	sió-ke-kháu
@@ -28354,6 +28460,7 @@
 就任	ㄐㄧㄨ˫ ㆢㄧㆬ˫	tsiū-jīm	chiū-jīm
 就位	ㄐㄧㄨ˫ ㄨㄧ˫	tsiū-uī	chiū-ūi
 就使	ㄐㄧㄨ˫ ㄙㄨˋ	tsiū-sú	chiū-sú
+就便	ㄐㄧㄨ˫ ㄅㄧㄢ˫	tsiū-piān	chiū-piān
 就倚	ㄐㄧㄨ˫ ㄨㄚˋ	tsiū-uá	chiū-óa
 就勢	ㄐㄧㄨ˫ ㄒㄧ˪	tsiū-sì	chiū-sì
 就勢	ㄐㄧㄨ˫ ㄙㆤ˪	tsiū-sè	chiū-sè
@@ -28407,10 +28514,12 @@
 尺骨	ㄑㄧㄛㆷ ㄍㄨㆵ	tshioh-kut	chhioh-kut
 尻	ㄎㄚ	kha	kha
 尻倉後話	ㄎㄚ ㄘㆭ ㄠ˫ ㄨㆤ˫	kha-tshng-āu-uē	kha-chhng-āu-ōe
+尻倉花	ㄎㄚ ㄘㆭ ㄏㄨㆤ	kha-tshng-hue	kha-chhng-hoe
 尻坦覆	ㄍㄚ ㄊㄢˋ ㄆㄚㆻ	ka-thán-phak	ka-thán-phak
 尻川	ㄎㄚ ㄘㄨㆪ	kha-tshuinn	kha-chhuiⁿ
 尻川	ㄎㄚ ㄘㆭ	kha-tshng	kha-chhng
 尻川䫌	ㄎㄚ ㄘㆭ ㄆㄨㆤˋ	kha-tshng-phué	kha-chhng-phóe
+尻川仔花	ㄎㄚ ㄘㆭ ㄚˋ ㄏㄨㆤ	kha-tshng-á-hue	kha-chhng-á-hoe
 尻川口	ㄎㄚ ㄘㄨㆪ ㄎㄠˋ	kha-tshuinn-kháu	kha-chhuiⁿ-kháu
 尻川口	ㄎㄚ ㄘㆭ ㄎㄠˋ	kha-tshng-kháu	kha-chhng-kháu
 尻川啦	ㄎㄚ ㄘㆭ ㄌㄚㆷ̇	kha-tshng--lah	kha-chhng--lah
@@ -28429,6 +28538,7 @@
 尻川癢	ㄎㄚ ㄘㆭ ㄐㄧㆫ˫	kha-tshng tsiūnn	kha-chhng chiūⁿ
 尻川空	ㄎㄚ ㄘㆭ ㄎㄤ	kha-tshng-khang	kha-chhng-khang
 尻川窒	ㄎㄚ ㄘㆭ ㄊㄚㆵ	kha-tshng-that	kha-chhng-that
+尻川花	ㄎㄚ ㄘㆭ ㄏㄨㆤ	kha-tshng-hue	kha-chhng-hoe
 尻川袂牢椅	ㄎㄚ ㄘㆭ ㆠㆤ˫ ㄉㄧㄠˊ ㄧˋ	kha-tshng bē tiâu í	kha-chhng bē tiâu í
 尻川裂到喙	ㄍㄚㆷ ㄘㄨㆪ ㄌㄧㆷ̇ ㄍㄠ˪ ㄘㄨㄧ˪	kah-tshuinn li̍h kàu tshuì	kah-chhuiⁿ li̍h kàu chhùi
 尻川裂到喙	ㄎㄚ ㄘㆭ ㄌㄧㆷ̇ ㄍㄠ˪ ㄘㄨㄧ˪	kha-tshng li̍h kàu tshuì	kha-chhng li̍h kàu chhùi
@@ -28760,6 +28870,7 @@
 屈尺角三角形	ㄎㄨㆵ ㄑㄧㄛㆷ ㄍㄚㆻ ㄙㆩ ㄍㄚㆻ ㄏㄧㄥˊ	khut-tshioh kak-sann-kak-hîng	khut-chhioh kak-saⁿ-kak-hêng
 屈尺角柱	ㄎㄨㆵ ㄑㄧㄛㆷ ㄍㄚㆻ ㄊㄧㄠ˫	khut-tshioh-kak-thiāu	khut-chhioh-kak-thiāu
 屈尺角記號	ㄎㄨㆵ ㄑㄧㄛㆷ ㄍㄚㆻ ㄍㄧ˪ ㄏㄛ˫	khut-tshioh-kak kì-hō	khut-chhioh-kak kì-hō
+屈強	ㄎㄨㆵ ㄍㄧㆲˊ	khut-kiông	khut-kiông
 屈手	ㄎㄨㆵ ㄑㄧㄨˋ	khut-tshiú	khut-chhiú
 屈拗	ㄨㆵ ㄠˋ	ut-áu	ut-áu
 屈曲	ㄎㄨㆵ ㄎㄧㆦㆻ	khut-khiok	khut-khiok
@@ -28806,6 +28917,7 @@
 屎桮齒	ㄙㄞˋ ㄅㄨㆤ ㄎㄧˋ	sái-pue-khí	sái-poe-khí
 屎桮齒	ㄙㄞˋ ㄅㆤ ㄎㄧˋ	sái-pe-khí	sái-pe-khí
 屎桶	ㄙㄞˋ ㄊㄤˋ	sái-tháng	sái-tháng
+屎桶仔	ㄙㄞˋ ㄊㄤˋ ㄚˋ	sái-tháng-á	sái-tháng-á
 屎桶蓋	ㄙㄞˋ ㄊㄤˋ ㄍㄨㄚ˪	sái-tháng-kuà	sái-tháng-kòa
 屎桶觳仔	ㄙㄞˋ ㄊㄤˋ ㄎㆦㆻ ㄚˋ	sái-tháng-khok-á	sái-tháng-khok-á
 屎殼螂	ㄙㄞˋ ㄎㄚㆻ ㄌㆲˊ	sái-khak-lông	sái-khak-lông
@@ -28866,6 +28978,7 @@
 展功勞	ㄉㄧㄢˋ ㄍㆲ ㄌㄛˊ	tián-kong-lô	tián-kong-lô
 展功夫	ㄉㄧㄢˋ ㄍㄤ ㄏㄨ	tián-kang-hu	tián-kang-hu
 展勇	ㄉㄧㄢˋ ㄧㆲˋ	tián-ióng	tián-ióng
+展勥	ㄉㄧㄢˋ ㄎㄧㄤ˪	tián-khiàng	tián-khiàng
 展大	ㄉㄧㄢˋ ㄉㄨㄚ˫	tián-tuā	tián-tōa
 展好額	ㄉㄧㄢˋ ㄏㄛˋ ㆣㄧㄚㆷ̇	tián-hó-gia̍h	tián-hó-gia̍h
 展威	ㄉㄧㄢˋ ㄨㄧ	tián-ui	tián-ui
@@ -28912,6 +29025,7 @@
 展限	ㄊㄧㄢˋ ㄢ˫	thián-ān	thián-ān
 展風神	ㄉㄧㄢˋ ㄏㆲ ㄒㄧㄣˊ	tián-hong-sîn	tián-hong-sîn
 展鱸鰻	ㄉㄧㄢˋ ㄌㆦˊ ㄇㄨㄚˊ	tián lôo-muâ	tián lô͘-môa
+展𠢕	ㄉㄧㄢˋ ㆣㄠˊ	tián-gâu	tián-gâu
 屘	ㆠㄢ	ban	ban
 屘仔	ㆠㄢ ㄚˋ	ban-á	ban-á
 屘仔囝	ㆠㄢ ㄚˋ ㄍㄧㆩˋ	ban-á-kiánn	ban-á-kiáⁿ
@@ -29451,6 +29565,7 @@
 峇微	ㆠㄚˊ ㆠㄨㄧ	bâ-bui	bâ-bui
 峇微甜	ㆠㄚˊ ㆠㄨㄧ ㄉㆪ	bâ-bui tinn	bâ-bui tiⁿ
 峇微笑	ㆠㄚˊ ㆠㄨㄧ ㄑㄧㄛ˪	bâ-bui tshiò	bâ-bui chhiò
+峇文	ㆠㄚˊ ㆠㄨㄣˊ	bâ-bûn	bâ-bûn
 峇斗	ㆠㄚ˫ ㄉㄠˋ	bā-táu	bā-táu
 峇里	ㆠㄚˊ ㄌㄧˋ	Bâ-lí	Bâ-lí
 峇里島	ㆠㄚˊ ㄌㄧˋ ㄉㄛˋ	Bâ-lí-tó	Bâ-lí-tó
@@ -29657,8 +29772,13 @@
 工作人口	ㄍㄤ ㄗㆦㆻ ㄌㄧㄣˊ ㄎㄠˋ	kang-tsok lîn-kháu	kang-chok lîn-kháu
 工作人口	ㄍㄤ ㄗㆦㆻ ㆢㄧㄣˊ ㄎㄠˋ	kang-tsok jîn-kháu	kang-chok jîn-kháu
 工作列	ㄍㄤ ㄗㆦㆻ ㄌㄧㄚㆵ̇	kang-tsok-lia̍t	kang-chok-lia̍t
+工作坊	ㄍㄤ ㄗㆦㆻ ㄏㆭ	kang-tsok-hng	kang-chok-hng
+工作坊	ㄍㄤ ㄗㆦㆻ ㄏㆲ	kang-tsok-hong	kang-chok-hong
 工作室	ㄍㄤ ㄗㆦㆻ ㄒㄧㆻ	kang-tsok-sik	kang-chok-sek
+工作日	ㄍㄤ ㄗㆦㆻ ㄌㄧㆵ̇	kang-tsok-li̍t	kang-chok-li̍t
+工作日	ㄍㄤ ㄗㆦㆻ ㆢㄧㆵ̇	kang-tsok-ji̍t	kang-chok-ji̍t
 工作會	ㄍㄤ ㄗㆦㆻ ㄏㄨㆤ˫	kang-tsok-huē	kang-chok-hōe
+工作服	ㄍㄤ ㄗㆦㆻ ㄏㆦㆻ̇	kang-tsok-ho̍k	kang-chok-ho̍k
 工作證	ㄍㄤ ㄗㆦㆻ ㄐㄧㄥ˪	kang-tsok-tsìng	kang-chok-chèng
 工倍功半	ㄍㄤ ㄅㄨㆤ˫ ㄍㆲ ㄅㄨㆩ˪	kang-puē-kong-puànn	kang-pōe-kong-pòaⁿ
 工儂	ㄍㄤ ㄌㄤˊ	kang-lâng	kang-lâng
@@ -29701,6 +29821,7 @@
 工時	ㄍㄤ ㄒㄧˊ	kang-sî	kang-sî
 工會	ㄍㄤ ㄏㄨㆤ˫	kang-huē	kang-hōe
 工期	ㄍㄤ ㄍㄧˊ	kang-kî	kang-kî
+工本	ㄍㄤ ㄅㄨㄣˋ	kang-pún	kang-pún
 工本費	ㄍㄤ ㄅㄨㄣˋ ㄏㄨㄧ˪	kang-pún-huì	kang-pún-hùi
 工業	ㄍㄤ ㆣㄧㄚㆴ̇	kang-gia̍p	kang-gia̍p
 工業化	ㄍㄤ ㆣㄧㄚㆴ̇ ㄏㄨㄚ˪	kang-gia̍p-huà	kang-gia̍p-hòa
@@ -29738,6 +29859,7 @@
 工課	ㄎㄤ ㄎㆨ˪	khang-khìr	khang-khìr
 工課場	ㄎㄤ ㄎㄨㆤ˪ ㄉㄧㆫˊ	khang-khuè-tiûnn	khang-khòe-tiûⁿ
 工課路	ㄎㄤ ㄎㄨㆤ˪ ㄌㆦ˫	khang-khuè-lōo	khang-khòe-lō͘
+工讀	ㄍㄤ ㄊㆦㆻ̇	kang-tho̍k	kang-tho̍k
 工讀生	ㄍㄤ ㄊㆦㆻ̇ ㄒㄧㄥ	kang-tho̍k-sing	kang-tho̍k-seng
 工資	ㄍㄤ ㄗㄨ	kang-tsu	kang-chu
 工部	ㄍㄤ ㄅㆦ˫	Kang-pōo	Kang-pō͘
@@ -29848,6 +29970,7 @@
 巨額	ㄍㄧ˫ ㆣㄧㄚㆷ̇	kī-gia̍h	kī-gia̍h
 巨額	ㄍㄨ˫ ㆣㄧㄚㆷ̇	kū-gia̍h	kū-gia̍h
 巫	ㆠㄨˊ	Bû	Bû
+巫師	ㆠㄨˊ ㄙㄨ	bû-su	bû-su
 巫醫	ㆠㄨˊ ㄧ	bû-i	bû-i
 差	ㄘㄚ	tsha	chha
 差	ㄘㄞ	tshai	chhai
@@ -29866,6 +29989,7 @@
 差大碼	ㄘㄚ ㄉㄨㄚ˫ ㆠㆤˋ	tsha tuā-bé	chha tōa-bé
 差小可	ㄘㄚ ㄒㄧㄛˋ ㄎㄨㄚˋ	tsha-sió-khuá	chha-sió-khóa
 差役	ㄘㆤ ㄧㄚㆷ̇	tshe-ia̍h	chhe-ia̍h
+差押	ㄘㆤ ㄚㆷ	tshe-ah	chhe-ah
 差教	ㄘㆤ ㄍㄚ˪	tshe-kà	chhe-kà
 差教	ㄘㆤ ㄍㄚㆷ	tshe-kah	chhe-kah
 差旅費	ㄘㆤ ㄌㄧˋ ㄏㄨㄧ˪	tshe-lí-huì	chhe-lí-hùi
@@ -29968,6 +30092,7 @@
 市仔	ㄑㄧ˫ ㄚˋ	tshī-á	chhī-á
 市價	ㄑㄧ˫ ㄍㆤ˪	tshī-kè	chhī-kè
 市內	ㄑㄧ˫ ㄌㄞ˫	tshī-lāi	chhī-lāi
+市內倯	ㄑㄧ˫ ㄌㄞ˫ ㄙㆲˊ	tshī-lāi-sông	chhī-lāi-sông
 市公所	ㄑㄧ˫ ㄍㆲ ㄙㆦˋ	tshī-kong-sóo	chhī-kong-só͘
 市區	ㄑㄧ˫ ㄎㄨ	tshī-khu	chhī-khu
 市地	ㄑㄧ˫ ㄉㄨㆤ˫	tshī-tuē	chhī-tōe
@@ -30031,6 +30156,7 @@
 布搭	ㄅㆦ˪ ㄉㄚㆷ	pòo-tah	pò͘-tah
 布攄仔	ㄅㆦ˪ ㄌㄨ ㄚˋ	pòo-lu-á	pò͘-lu-á
 布料	ㄅㆦ˪ ㄌㄧㄠ˫	pòo-liāu	pò͘-liāu
+布施	ㄅㆦ˪ ㄒㄧ	pòo-si	pò͘-si
 布景	ㄅㆦ˪ ㄍㄧㄥˋ	pòo-kíng	pò͘-kéng
 布朗	ㄅㆦ˪ ㄌㄤ	Pòo-lang	Pò͘-lang
 布朗尼	ㄅㄨ ㄌㄠˋ ㄋㄧㆷ	pu-láu-nih	pu-láu-nih
@@ -30711,6 +30837,8 @@
 年宵柑	ㄌㄧㄢˊ ㄒㄧㄠ ㄍㆰ	liân-siau-kam	liân-siau-kam
 年尾	ㄋㄧˊ ㆠㄨㆤˋ	nî-bué	nî-bóe
 年尾	ㄋㄧˊ ㆠㆤˋ	nî-bé	nî-bé
+年尾兜	ㄋㄧˊ ㆠㄨㆤˋ ㄉㄠ	nî-bué-tau	nî-bóe-tau
+年尾兜	ㄋㄧˊ ㆠㆤˋ ㄉㄠ	nî-bé-tau	nî-bé-tau
 年尾囡仔	ㄋㄧˊ ㆠㄨㆤˋ ㆣㄧㄣˋ ㄚˋ	nî-bué gín-á	nî-bóe gín-á
 年尾囡仔	ㄋㄧˊ ㆠㆤˋ ㆣㄧㄣˋ ㄚˋ	nî-bé gín-á	nî-bé gín-á
 年巡	ㄋㄧˊ ㄙㄨㄣˊ	nî-sûn	nî-sûn
@@ -30769,6 +30897,7 @@
 年輕	ㄋㄧˊ ㄎㄧㄣ	nî-khin	nî-khin
 年輕	ㄌㄧㄢˊ ㄎㄧㄣ	liân-khin	liân-khin
 年輕貌美	ㄋㄧˊ ㄎㄧㄣ ㄇㄠ˫ ㆠㄧˋ	nî-khin-māu-bí	nî-khin-māu-bí
+年輪	ㄋㄧˊ ㄌㄨㄣˊ	nî-lûn	nî-lûn
 年輪	ㄌㄧㄢˊ ㄌㄨㄣˊ	liân-lûn	liân-lûn
 年逢	ㄋㄧˊ ㄏㆲˊ	nî-hông	nî-hông
 年金	ㄋㄧˊ ㄍㄧㆬ	nî-kim	nî-kim
@@ -30962,7 +31091,7 @@
 庄裡傖	ㄗㆭ ㄌㄧˋ ㄙㆲˊ	tsng-lí-sông	chng-lí-sông
 庄跤	ㄗㆭ ㄎㄚ	tsng-kha	chng-kha
 庄跤人	ㄗㆭ ㄎㄚ ㄌㄤˊ	tsng-kha-lâng	chng-kha-lâng
-庄跤倯	ㄗㆭ ㄎㄚ ㄙㆲˊ	tsng-kha sông	chng-kha sông
+庄跤倯	ㄗㆭ ㄎㄚ ㄙㆲˊ	tsng-kha-sông	chng-kha-sông
 庄跤儂	ㄗㆭ ㄎㄚ ㄌㄤˊ	tsng-kha-lâng	chng-kha-lâng
 庄雞	ㄗㆭ ㄍㄨㆤ	tsng-kue	chng-koe
 庄雞	ㄗㆭ ㄍㆤ	tsng-ke	chng-ke
@@ -31136,6 +31265,7 @@
 度性命	ㄉㆦ˫ ㄒㆪ˪ ㄇㄧㄚ˫	tōo sìnn-miā	tō͘ sìⁿ-miā
 度性命	ㄉㆦ˫ ㄙㆥ˪ ㄇㄧㄚ˫	tōo sènn-miā	tō͘ sèⁿ-miā
 度數	ㄉㆦ˫ ㄙㆦ˪	tōo-sòo	tō͘-sò͘
+度日	ㄉㆦ˫ ㄌㄧㆵ̇	tōo-li̍t	tō͘-li̍t
 度日	ㄉㆦ˫ ㆢㄧㆵ̇	tōo-ji̍t	tō͘-ji̍t
 度日如年	ㄉㆦ˫ ㄌㄧㆵ̇ ㄌㄧˊ ㄋㄧˊ	tōo-li̍t-lî-nî	tō͘-li̍t-lî-nî
 度日如年	ㄉㆦ˫ ㄌㄧㆵ̇ ㄌㄨˊ ㄋㄧˊ	tōo-li̍t-lû-nî	tō͘-li̍t-lû-nî
@@ -31147,6 +31277,8 @@
 度晬	ㄉㆦ˫ ㄗㄜ˪	tōo-tsèr	tō͘-chèr
 度晬	ㄉㆦ˫ ㄗㆤ˪	tōo-tsè	tō͘-chè
 度會活	ㄉㆦ˫ ㆤ˫ ㄨㄚㆷ̇	tōo-ē-ua̍h	tō͘-ē-oa̍h
+度會過	ㄉㆦ˫ ㄨㆤ˫ ㄍㆤ˪	tōo uē kè	tō͘ ōe kè
+度會過	ㄉㆦ˫ ㆤ˫ ㄍㄨㆤ˪	tōo ē kuè	tō͘ ē kòe
 度活	ㄉㆦ˫ ㄨㄚㆷ̇	tōo-ua̍h	tō͘-oa̍h
 度生	ㄉㆦ˫ ㄒㆪ	tōo-sinn	tō͘-siⁿ
 度生	ㄉㆦ˫ ㄙㆥ	tōo-senn	tō͘-seⁿ
@@ -31850,8 +31982,10 @@
 彈銃	ㄉㄨㆩ˫ ㄑㄧㄥ˪	tuānn-tshìng	tōaⁿ-chhèng
 彈鋼琴	ㄉㄨㆩˊ ㄍㆭ˪ ㄎㄧㆬˊ	tuânn kǹg-khîm	tôaⁿ kǹg-khîm
 彈頭	ㄉㄨㆩˊ ㄊㄠˊ	tuânn-thâu	tôaⁿ-thâu
+彌	ㄇㄧˊ	mî	mî
 彌	ㄇㄧˋ	mí	mí
 彌	ㄋㄧˊ	nî	nî
+彌	ㆠㄧˊ	bî	bî
 彌勒佛	ㄇㄧˊ ㄌㄧㆻ̇ ㄏㄨㆵ̇	mî-li̍k-hu̍t	mî-le̍k-hu̍t
 彌勒佛	ㆠㄧˊ ㄌㄧㆻ̇ ㄏㄨㆵ̇	bî-li̍k-hu̍t	bî-le̍k-hu̍t
 彌勒爺	ㄇㄧˊ ㄌㄧㆻ̇ ㄧㄚˊ	mî-li̍k-iâ	mî-le̍k-iâ
@@ -32754,6 +32888,7 @@
 微微仔	ㆠㄧˊ ㆠㄧˊ ㄚˋ	bî-bî-á	bî-bî-á
 微微仔光	ㆠㄧˊ ㆠㄧˊ ㄚˋ ㄍㆭ	bî-bî-á-kng	bî-bî-á-kng
 微微仔笑	ㆠㄧˊ ㆠㄧˊ ㄚˋ ㄑㄧㄛ˪	bî-bî-á tshiò	bî-bî-á chhiò
+微微仔風	ㆠㄧˊ ㆠㄧˊ ㄚˋ ㄏㆲ	bî-bî-á-hong	bî-bî-á-hong
 微微風	ㆠㄧˊ ㆠㄧˊ ㄏㆲ	bî-bî-hong	bî-bî-hong
 微波	ㆠㄧˊ ㄆㄛ	bî-pho	bî-pho
 微波爐	ㆠㄧˊ ㄆㄛ ㄌㆦˊ	bî-pho-lôo	bî-pho-lô͘
@@ -33284,6 +33419,7 @@
 怏	ㆭ˪	ǹg	ǹg
 怏忳	ㆭ˪ ㄉㆭ˪	ǹg-tǹg	ǹg-tǹg
 怏頓	ㆭ˪ ㄉㆭ˪	ǹg-tǹg	ǹg-tǹg
+怏頓	ㆭ˪ ㄉㆭ˫	ǹg-tn̄g	ǹg-tn̄g
 怐	ㄎㆦ˪	khòo	khò͘
 怐先	ㄎㆦ˪ ㄒㄧㄢ	khòo-sian	khò͘-sian
 怐怐	ㄎㆦ˪ ㄎㆦ˪	khòo-khòo	khò͘-khò͘
@@ -33848,6 +33984,7 @@
 惡婦	ㆦㆻ ㄏㄨ˫	ok-hū	ok-hū
 惡嬌	ㆦㆻ ㄍㄧㄠ	ok-kiau	ok-kiau
 惡客	ㆦㆻ ㄎㆤㆷ	ok-kheh	ok-kheh
+惡形	ㆦㆻ ㄏㄧㄥˊ	ok-hîng	ok-hêng
 惡心	ㆦㆻ ㄒㄧㆬ	ok-sim	ok-sim
 惡念	ㆦㆻ ㄌㄧㆰ˫	ok-liām	ok-liām
 惡性	ㆦㆻ ㄒㄧㄥ˪	ok-sìng	ok-sèng
@@ -33978,6 +34115,8 @@
 惹來	ㆢㄧㄚˋ ㄌㄞ˙	jiá--lâi	jiá--lâi
 惹出	ㄌㄧㄚˋ ㄘㄨㆵ	liá-tshut	liá-chhut
 惹出	ㆢㄧㄚˋ ㄘㄨㆵ	jiá-tshut	jiá-chhut
+惹是非	ㄌㄧㄚˋ ㄒㄧ˫ ㄏㄨㄧ	liá-sī-hui	liá-sī-hui
+惹是非	ㆢㄧㄚˋ ㄒㄧ˫ ㄏㄨㄧ	jiá-sī-hui	jiá-sī-hui
 惹火	ㄌㄧㄚˋ ㄏㄨㆤˋ	liá-hué	liá-hóe
 惹火	ㄌㄧㄚˋ ㄏㆤˋ	liá-hé	liá-hé
 惹火	ㆢㄧㄚˋ ㄏㄨㆤˋ	jiá-hué	jiá-hóe
@@ -34521,6 +34660,7 @@
 應	ㄧㄥ˪	ìng	èng
 應世	ㄧㄥ˪ ㄙㆤ˪	ìng-sè	èng-sè
 應付	ㄧㄥ˪ ㄏㄨ˪	ìng-hù	èng-hù
+應伨	ㄧㄣ˪ ㄊㄧㄣ˫	ìn-thīn	ìn-thīn
 應信	ㄧㄣ˪ ㄒㄧㄣ˪	ìn-sìn	ìn-sìn
 應允	ㄧㄥ˪ ㄧㄣˋ	ìng-ín	èng-ín
 應允	ㄧㄥ˪ ㄨㄣˋ	ìng-ún	èng-ún
@@ -34685,6 +34825,7 @@
 懸問	ㄏㄧㄢˊ ㆠㄨㄣ˫	hiân-būn	hiân-būn
 懸坎	ㄍㄨㄢˊ ㄎㆰˋ	kuân-khám	koân-khám
 懸壓	ㄍㄨㄢˊ ㄚㆴ	kuân-ap	koân-ap
+懸大	ㄍㄨㄢˊ ㄉㄨㄚ˫	kuân-tuā	koân-tōa
 懸屐	ㄍㄨㄢˊ ㄍㄧㄚㆷ̇	kuân-kia̍h	koân-kia̍h
 懸屐仔	ㄍㄨㄢˊ ㄍㄧㄚㆷ̇ ㄚˋ	kuân-kia̍h-á	koân-kia̍h-á
 懸山	ㄍㄨㄢˊ ㄙㄨㆩ	kuân suann	koân soaⁿ
@@ -34992,9 +35133,9 @@
 我毋捌台語	ㆣㄨㄚˋ ㆬ˫ ㆠㄚㆵ ㄉㄞˊ ㆣㄨˋ	guá m̄ bat tâi-gú	góa m̄ bat tâi-gú
 我毋知	ㆣㄨㄚˋ ㆬ˫ ㄗㄞ	guá m̄ tsai	góa m̄ chai
 我毋知呢	ㆣㄨㄚˋ ㆬ˫ ㄗㄞ ㄋㆤㆷ̇	guá m̄ tsai--neh	góa m̄ chai--neh
-我比你較濟	ㆣㄨㄚˋ ㄅㄧˋ ㄌㄧˋ ㄎㄚㆷ ㄗㆤ˫	guá-pí-lí-khah-tsē	góa-pí-lí-khah-chē
-我比你較濟	ㆣㄨㄚˋ ㄅㄧˋ ㄌㄨˋ ㄎㄚㆷ ㄗㄨㆤ˫	guá-pí-lú-khah-tsuē	góa-pí-lú-khah-chōe
-我比你較濟	ㆣㄨㄚˋ ㄅㄧˋ ㄌㆨˋ ㄎㄚㆷ ㄗㄜㆤ˫	guá-pí-lír-khah-tserē	góa-pí-lír-khah-chēre
+我比你較濟	ㆣㄨㄚˋ ㄅㄧˋ ㄌㄧˋ ㄎㄚㆷ ㄗㆤ˫	guá pí lí khah tsē	góa pí lí khah chē
+我比你較濟	ㆣㄨㄚˋ ㄅㄧˋ ㄌㄨˋ ㄎㄚㆷ ㄗㄨㆤ˫	guá pí lú khah tsuē	góa pí lú khah chōe
+我比你較濟	ㆣㄨㄚˋ ㄅㄧˋ ㄌㆨˋ ㄎㄚㆷ ㄗㄜㆤ˫	guá pí lír khah tserē	góa pí lír khah chēre
 我比你較濟	ㆣㄨㄚˋ ㄅㄧˋ ㄌㆨˋ ㄎㄚㆷ ㄗㄨㆤ˫	guá pí lír khah tsuē	góa pí lír khah chōe
 我沒咧驚	ㆣㄨㄚˋ ㆠㄛˊ ㄌㆤㆷ ㄍㄧㆩ	guá bô leh kiann	góa bô leh kiaⁿ
 我沒錢	ㆣㄨㄚˋ ㆠㄛˊ ㄐㆪˊ	guá bô-tsînn	góa bô-chîⁿ
@@ -35184,6 +35325,7 @@
 戲棚	ㄏㄧ˪ ㄅㆥˊ	hì-pênn	hì-pêⁿ
 戲棚	ㄏㄧ˪ ㄅㆪˊ	hì-pînn	hì-pîⁿ
 戲棚腳	ㄏㄧ˪ ㄅㆥˊ ㄎㄚ	hì-pênn-kha	hì-pêⁿ-kha
+戲法	ㄏㄧ˪ ㄏㄨㄚㆵ	hì-huat	hì-hoat
 戲狀元	ㄏㄧ˪ ㄐㄧㆲ˫ ㆣㄨㄢˊ	hì-tsiōng-guân	hì-chiōng-goân
 戲班	ㄏㄧ˪ ㄅㄢ	hì-pan	hì-pan
 戲班仔	ㄏㄧ˪ ㄅㄢ ㄚˋ	hì-pan-á	hì-pan-á
@@ -35866,6 +36008,7 @@
 扣雷	ㄎㄚ˪ ㄌㄨㄧˊ	khà-luî	khà-lûi
 扣電話	ㄎㄚ˪ ㄉㄧㄢ˫ ㄨㆤ˫	khà-tiān-uē	khà-tiān-ōe
 扦	ㄘㄨㆩ	tshuann	chhoaⁿ
+扦仔	ㄘㄨㆩ ㄚˋ	tshuann-á	chhoaⁿ-á
 扦刺	ㄘㄨㆩ ㄑㄧ˪	tshuann-tshì	chhoaⁿ-chhì
 扭	ㄋㄠˋ	náu	náu
 扭	ㄋㄧㄨˋ	niú	niú
@@ -36177,6 +36320,7 @@
 抐屎	ㄌㄚ˫ ㄙㄞˋ	lā-sái	lā-sái
 抐枝	ㄌㄚ˫ ㄍㄧ	lā-ki	lā-ki
 抐舌	ㄌㄚ˫ ㄐㄧㆷ̇	lā-tsi̍h	lā-chi̍h
+抐話頭	ㄌㄚ˫ ㄨㆤ˫ ㄊㄠˊ	lā-uē-thâu	lā-ōe-thâu
 抐豬屎	ㄌㄚ˫ ㄉㄧ ㄙㄞˋ	lā-ti-sái	lā-ti-sái
 抐豬屎	ㄌㄚ˫ ㄉㄨ ㄙㄞˋ	lā-tu-sái	lā-tu-sái
 抐豬屎	ㄌㄚ˫ ㄉㆨ ㄙㄞˋ	lā-tir-sái	lā-tir-sái
@@ -36590,6 +36734,7 @@
 抾予齊	ㄎㄧㄛㆷ ㄏㆦ˫ ㄗㄨㆤˊ	khioh-hōo-tsuê	khioh-hō͘-chôe
 抾予齊	ㄎㄧㄛㆷ ㄏㆦ˫ ㄗㆤˊ	khioh-hōo-tsê	khioh-hō͘-chê
 抾人个屎尾	ㄎㄧㄛㆷ ㄌㄤˊ ㆤˊ ㄙㄞˋ ㆠㄨㆤˋ	khioh lâng-ê sái-bué	khioh lâng-ê sái-bóe
+抾便的	ㄎㄧㄛㆷ ㄅㄧㄢ˫ ㆤ˙	khioh piān--ê	khioh piān--ê
 抾做伙	ㄎㄧㄛㆷ ㄗㄛ˪ ㄏㄨㆤˋ	khioh tsò-hué	khioh chò-hóe
 抾囝	ㄎㄧㄛㆷ ㄍㄧㆩˋ	khioh-kiánn	khioh-kiáⁿ
 抾囝母	ㄎㄧㄛㆷ ㄍㄧㆩˋ ㆠㄛˋ	khioh-kiánn-bó	khioh-kiáⁿ-bó
@@ -36617,6 +36762,7 @@
 抾确	ㄎㄧㄛㆷ ㄍㄚㆻ̇	khioh-ka̍k	khioh-ka̍k
 抾稅	ㄎㄧㄛㆷ ㄙㄨㆤ˪	khioh-suè	khioh-sòe
 抾稅	ㄎㄧㄛㆷ ㄙㆤ˪	khioh-sè	khioh-sè
+抾空	ㄎㄧㄛㆷ ㄎㄤ	khioh-khang	khioh-khang
 抾箬仔	ㄎㄧㄛㆷ ㄏㄚㆷ̇ ㄚˋ	khioh ha̍h á	khioh ha̍h á
 抾紅點	ㄎㄧㄛㆷ ㄤˊ ㄉㄧㆰˋ	khioh-âng-tiám	khioh-âng-tiám
 抾紅點仔	ㄎㄧㄛㆷ ㄤˊ ㄉㄧㆰˋ ㄚˋ	khioh-âng-tiám-á	khioh-âng-tiám-á
@@ -36625,6 +36771,7 @@
 抾緣錢	ㄎㄧㄛㆷ ㄧㄢˊ ㄐㆪˊ	khioh-iân-tsînn	khioh-iân-chîⁿ
 抾習	ㄎㄧㄛㆷ ㄒㄧㆴ̇	khioh-si̍p	khioh-si̍p
 抾肉幼仔	ㄎㄧㄛㆷ ㆠㄚㆷ ㄧㄨ˪ ㄚˋ	khioh-bah-iù-á	khioh-bah-iù-á
+抾肥肉	ㄎㄧㄛㆷ ㄅㄨㄧˊ ㆠㄚㆷ	khioh-puî-bah	khioh-pûi-bah
 抾菜	ㄎㄧㄛㆷ ㄘㄞ˪	khioh-tshài	khioh-chhài
 抾著	ㄎㄧㄛㆷ ㄉㄧㄛㆷ̇	khioh-tio̍h	khioh-tio̍h
 抾著銃	ㄎㄧㄛㆷ ㄉㄧㄛㆷ̇ ㄑㄧㄥ˪	khioh-tio̍h tshìng	khioh-tio̍h chhèng
@@ -36674,6 +36821,7 @@
 拄欲	ㄉㄨˋ ㆠㆤㆷ	tú beh	tú beh
 拄痀	ㄉㄨㆷ ㄍㄨ	tuh-ku	tuh-ku
 拄著	ㄉㄨˋ ㄉㄧㄛㆷ̇	tú-tio̍h	tú-tio̍h
+拄著仔	ㄉㄨˋ ㄉㄧㄛㆷ̇ ㄚ˙	tú-tio̍h--á	tú-tio̍h--á
 拄賬	ㄉㄨˋ ㄒㄧㄠ˪	tú-siàu	tú-siàu
 拄開始	ㄉㄨˋ ㄎㄞ ㄒㄧˋ	tú-khai-sí	tú-khai-sí
 拄龜	ㄉㄨㆷ ㄍㄨ	tuh-ku	tuh-ku
@@ -36722,6 +36870,7 @@
 拆白講	ㄊㄧㄚㆷ ㄅㆤㆷ̇ ㄍㆲˋ	thiah-pe̍h-kóng	thiah-pe̍h-kóng
 拆破	ㄊㄧㄚㆷ ㄆㄨㄚ˪	thiah-phuà	thiah-phòa
 拆破冊	ㄊㄧㄚㆷ ㄆㄨㄚ˪ ㄘㆤㆷ	thiah-phuà tsheh	thiah-phòa chheh
+拆破面	ㄊㄧㄚㆷ ㄆㄨㄚ˪ ㆠㄧㄣ˫	thiah-phuà-bīn	thiah-phòa-bīn
 拆碎碎	ㄊㄧㄚㆷ ㄘㄨㄧ˪ ㄘㄨㄧ˪	thiah-tshuì-tshuì	thiah-chhùi-chhùi
 拆票	ㄊㄧㄚㆷ ㄆㄧㄛ˪	thiah-phiò	thiah-phiò
 拆笚	ㄊㄧㄚㆷ ㄏㄚㆷ̇	thiah-ha̍h	thiah-ha̍h
@@ -36957,6 +37106,7 @@
 拍拍器	ㄆㄚㆷ ㄆㄧㆻ ㄎㄧ˪	phah-phik-khì	phah-phek-khì
 拍拚	ㄆㄚㆷ ㄅㄧㆩ˪	phah-piànn	phah-piàⁿ
 拍拚做工	ㄆㄚㆷ ㄅㄧㆩ˪ ㄗㄛ˪ ㄍㄤ	phah-piànn tsò-kang	phah-piàⁿ chò-kang
+拍拚藥	ㄆㄚㆷ ㄅㄧㆩ˪ ㄧㄛㆷ̇	phah-piànn-io̍h	phah-piàⁿ-io̍h
 拍拚衝	ㄆㄚㆷ ㄅㄧㆩ˪ ㄑㄧㆲ	phah-piànn-tshiong	phah-piàⁿ-chhiong
 拍招呼	ㄆㄚㆷ ㄐㄧㄛ ㄏㆦ	phah-tsio-hoo	phah-chio-ho͘
 拍拳	ㄆㄚㆷ ㄍㄨㄣˊ	phah-kûn	phah-kûn
@@ -37106,6 +37256,7 @@
 拍通透	ㄆㄚㆷ ㄊㆲ ㄊㄠ˪	phah-thong-thàu	phah-thong-thàu
 拍通關	ㄆㄚㆷ ㄊㆲ ㄍㄨㄢ	phah-thong-kuan	phah-thong-koan
 拍速	ㄆㄚㆷ ㄙㆦㆻ	phah-sok	phah-sok
+拍速車	ㄆㄚㆷ ㄙㆦㆻ ㄑㄧㄚ	phah-sok-tshia	phah-sok-chhia
 拍遨	ㄆㄚㆷ ㆣㄛˊ	phah-gô	phah-gô
 拍還動	ㄆㄚㆷ ㄏㄨㄢˊ ㄉㆲ˫	phah-huân-tōng	phah-hoân-tōng
 拍醒	ㄆㄚㆷ ㄑㆪˋ	phah-tshínn	phah-chhíⁿ
@@ -37135,6 +37286,7 @@
 拍鑼拍鼓	ㄆㄚㆷ ㄌㄛˊ ㄆㄚㆷ ㄍㆦˋ	phah-lô-phah-kóo	phah-lô-phah-kó͘
 拍鑼鼓	ㄆㄚㆷ ㄌㄛˊ ㄍㆦˋ	phah-lô-kóo	phah-lô-kó͘
 拍門	ㄆㄚㆷ ㄇㆭˊ	phah-mn̂g	phah-mn̂g
+拍開	ㄆㄚㆷ ㄎㄨㄧ	phah-khui	phah-khui
 拍雄	ㄆㄚㆷ ㄏㄧㄥˊ	phah-hîng	phah-hêng
 拍雷公	ㄆㄚㆷ ㄌㄨㄧˊ ㄍㆲ	phah luî-kong	phah lûi-kong
 拍電影	ㄆㄚㆷ ㄉㄧㄢ˫ ㄧㆩˋ	phah-tiān-iánn	phah-tiān-iáⁿ
@@ -37330,6 +37482,7 @@
 拗式手機	ㄠˋ ㄒㄧㆻ ㄑㄧㄨˋ ㄍㄧ	áu-sik tshiú-ki	áu-sek chhiú-ki
 拗式跤踏車	ㄠˋ ㄒㄧㆻ ㄎㄚ ㄉㄚㆷ̇ ㄑㄧㄚ	áu-sik kha-ta̍h-tshia	áu-sek kha-ta̍h-chhia
 拗彎	ㄠˋ ㄨㄢ	áu-uan	áu-oan
+拗彎曲	ㄠˋ ㄨㄢ ㄎㄧㄠ	áu uan-khiau	áu oan-khiau
 拗折	ㄠˋ ㄐㄧㆷ̇	áu-tsi̍h	áu-chi̍h
 拗斷	ㄠˋ ㄉㆭ˫	áu-tn̄g	áu-tn̄g
 拗橫	ㄠˋ ㄏㄨㆮˊ	áu-huâinn	áu-hoâiⁿ
@@ -37340,6 +37493,7 @@
 拗疊手機	ㄠˋ ㄊㄧㄚㆴ̇ ㄑㄧㄨˋ ㄍㄧ	áu-thia̍p-tshiú-ki	áu-thia̍p-chhiú-ki
 拗痕	ㄠˋ ㄏㄨㄣˊ	áu-hûn	áu-hûn
 拗癖	ㄠˋ ㄆㄧㄚㆷ	áu-phiah	áu-phiah
+拗直	ㄠˋ ㄉㄧㆵ̇	áu-ti̍t	áu-ti̍t
 拗相公	ㄠˋ ㄒㄧㆲ˪ ㄍㆲ	áu-siòng-kong	áu-siòng-kong
 拗秤頭	ㄠˋ ㄑㄧㄣ˪ ㄊㄠˊ	áu-tshìn-thâu	áu-chhìn-thâu
 拗紙	ㄠˋ ㄗㄨㄚˋ	áu-tsuá	áu-chóa
@@ -37441,6 +37595,7 @@
 拚身死	ㄅㄧㆩ˪ ㄒㄧㄣ ㄒㄧˋ	piànn-sin-sí	piàⁿ-sin-sí
 拚車	ㄆㆤ ㄑㄧㄚ	phe-tshia	phe-chhia
 拚輸贏	ㄅㄧㆩ˪ ㄙㄨ ㄧㆩˊ	piànn-su-iânn	piàⁿ-su-iâⁿ
+拚重汗	ㄅㄧㆩ˪ ㄉㄤ˫ ㄍㄨㆩ˫	piànn-tāng-kuānn	piàⁿ-tāng-kōaⁿ
 拚陣	ㄅㄧㆩ˪ ㄉㄧㄣ˫	piànn-tīn	piàⁿ-tīn
 拚電動	ㄅㄧㆩ˪ ㄉㄧㄢ˫ ㄉㆲ˫	piàⁿ-tiān-tōng	piàⁿ-tiān-tōng
 拚頭前	ㄅㄧㆩ˪ ㄊㄠˊ ㄐㄧㄥˊ	piànn-thâu-tsîng	piàⁿ-thâu-chêng
@@ -37814,7 +37969,7 @@
 指點	ㄐㄧˋ ㄉㄧㆰˋ	tsí-tiám	chí-tiám
 挈	ㄎㄨㆤㆷ̇	khue̍h	khoe̍h
 挈	ㄎㆤㆷ̇	khe̍h	khe̍h
-挈批的	ㄎㆤㆷ̇ ㄆㄨㆤ ㆤ˙	khe̍h phue--ê	khe̍h phoe--ê
+挈批的	ㄎㆤㆷ̇ ㄆㄨㆤ ㆤ˙	khe̍h-phue--ê	khe̍h-phoe--ê
 挈汁	ㄎㄨㆤㆷ ㄐㄧㄚㆴ	khueh-tsiap	khoeh-chiap
 挈物件	ㄎㆤㆷ̇ ㄇㄧㆷ̇ ㄍㄧㆩ˫	khe̍h mi̍h-kiānn	khe̍h mi̍h-kiāⁿ
 挈腳	ㄎㄨㆤㆷ ㄎㄚ	khueh-kha	khoeh-kha
@@ -37948,6 +38103,7 @@
 挔棉被	ㄏㄧㆩㆷ ㄇㄧˊ ㄆㄨㆤ˫	hiannh mî-phuē	hiaⁿh mî-phōe
 挔衫	ㄏㄧㆩㆷ ㄙㆩ	hiannh sann	hiaⁿh saⁿ
 挕	ㄏㆪ˪	hìnn	hìⁿ
+挕㧒捔	ㄏㆪ˪ ㄏㄧㄚㆵ ㄍㄚㆻ̇	hìnn-hiat-ka̍k	hìⁿ-hiat-ka̍k
 挕捒	ㄏㆪ˪ ㄙㄚㆻ	hìnn-sak	hìⁿ-sak
 挕掉	ㄏㆪ˪ ㄉㄧㄠ˫	hìnn-tiāu	hìⁿ-tiāu
 挖	ㄧㄚㆷ	iah	iah
@@ -38094,7 +38250,7 @@
 挵著頭	ㄌㆲ˪ ㄉㄧㄛㆷ̇ ㄊㄠˊ	lòng-tio̍h thâu	lòng-tio̍h thâu
 挵課	ㄌㆲ˪ ㄎㄛ˪	lòng-khò	lòng-khò
 挵鐘	ㄌㆲ˪ ㄐㄧㄥ	lòng tsing	lòng cheng
-挵門	ㄌㆲ˪ ㄇㆭˊ	lòng mn̂g	lòng mn̂g
+挵門	ㄌㆲ˪ ㄇㆭˊ	lòng-mn̂g	lòng-mn̂g
 挵關	ㄌㆲ˪ ㄍㄨㄢ	lòng-kuan	lòng-koan
 挵鼓	ㄌㆲ˪ ㄍㆦˋ	lòng kóo	lòng kó͘
 挹	ㄧㄚㆴ	iap	iap
@@ -38132,6 +38288,7 @@
 挽嘴齒	ㆠㄢˋ ㄘㄨㄧ˪ ㄎㄧˋ	bán tshuì-khí	bán chhùi-khí
 挽回	ㆠㄢˋ ㄏㄨㆤˊ	bán-huê	bán-hôe
 挽回	ㆠㄢˋ ㄏㆤˊ	bán-hê	bán-hê
+挽搣	ㆠㄢˋ ㄇㄧ	bán-mi	bán-mi
 挽搣	ㆠㄢˋ ㄇㆤ	bán-me	bán-me
 挽救	ㆠㄢˋ ㄍㄧㄨ˪	bán-kiù	bán-kiù
 挽柑仔	ㆠㄢˋ ㄍㆰ ㄚˋ	bán kam-á	bán kam-á
@@ -38216,7 +38373,8 @@
 捋頭	ㄌㄨㄚㆷ̇ ㄊㄠˊ	lua̍h-thâu	loa̍h-thâu
 捋頭毛	ㄌㄨㄚㆷ̇ ㄊㄠˊ ㄇㆦ	lua̍h-thâu-moo	loa̍h-thâu-mo͘
 捋頭毛	ㄌㄨㄚㆷ̇ ㄊㄠˊ ㄇㆭˊ	lua̍h thâu-mn̂g	loa̍h thâu-mn̂g
-捋頭鬃	ㄌㄨㄚㆷ̇ ㄊㄠˊ ㄗㄤ	lua̍h-thâu-tsang	loa̍h-thâu-chang
+捋頭鬃	ㄌㄨㄚㆷ̇ ㄊㄠˊ ㄗㄤ	lua̍h thâu-tsang	loa̍h thâu-chang
+捋鹽	ㄌㄨㄚㆷ ㄧㆰˊ	luah-iâm	loah-iâm
 捋齒膏	ㄌㄨㆵ̇ ㄎㄧˋ ㄍㄛ	lu̍t-khí-ko	lu̍t-khí-ko
 捌	ㄅㄚㆵ	pat	pat
 捌	ㆠㄚㆵ	bat	bat
@@ -38299,6 +38457,7 @@
 捐題	ㄧㄢˊ ㄉㄨㆤˊ	iân-tuê	iân-tôe
 捐題	ㄧㄢˊ ㄉㆤˊ	iân-tê	iân-tê
 捒	ㄙㄚㆻ	sak	sak
+捒倒	ㄙㄚㆻ ㄉㄛˋ	sak-tó	sak-tó
 捒做堆	ㄙㄚㆻ ㄗㄛ˪ ㄉㄨㄧ	sak-tsò-tui	sak-chò-tui
 捒做堆	ㄙㄚㆻ ㄗㄨㆤ˪ ㄉㄨㄧ	sak-tsuè-tui	sak-chòe-tui
 捒文	ㄙㄚㆻ ㆠㄨㄣˊ	sak-bûn	sak-bûn
@@ -38374,6 +38533,7 @@
 捲喉	ㄍㆭˋ ㄠˊ	kńg-âu	kńg-âu
 捲心白	ㄍㆭˋ ㄒㄧㆬ ㄅㆤㆷ̇	kńg-sim-pe̍h	kńg-sim-pe̍h
 捲心白仔	ㄍㄨㆪˋ ㄒㄧㆬ ㄅㆤㆷ̇ ㄚˋ	kuínn sim pe̍h á	kúiⁿ sim pe̍h á
+捲心白菜	ㄍㆭˋ ㄒㄧㆬ ㄅㆤㆷ̇ ㄘㄞ˪	kńg-sim-pe̍h-tshài	kńg-sim-pe̍h-chhài
 捲旋	ㄍㆭˋ ㄗㆭ˫	kńg-tsn̄g	kńg-chn̄g
 捲旋流	ㄍㆭˋ ㄗㆭ˫ ㄌㄠˊ	kńg-tsn̄g-lâu	kńg-chn̄g-lâu
 捲枝仔	ㄍㆭˋ ㄍㄧ ㄚˋ	kńg-ki-á	kńg-ki-á
@@ -38748,6 +38908,7 @@
 掛腳	ㄎㄨㆤ˪ ㄎㄚ	khuè-kha	khòe-kha
 掛膭	ㄍㄨㄚ˪ ㄍㄨㄧ˫	kuà-kuī	kòa-kūi
 掛號	ㄍㄨㄚ˪ ㄏㄛ˫	kuà-hō	kòa-hō
+掛號費	ㄍㄨㄚ˪ ㄏㄛ˫ ㄏㄨㄧ˪	kuà-hō-huì	kòa-hō-hùi
 掛衫	ㄍㄨㄧ˪ ㄙㆩ	kuì-sann	kùi-saⁿ
 掛衫間	ㄍㄨㄚ˪ ㄙㆩ ㄍㄧㄥ	kuà-sann-king	kòa-saⁿ-keng
 掛軸	ㄍㄨㄚ˪ ㄉㄧㆻ̇	kuà-ti̍k	kòa-te̍k
@@ -38776,9 +38937,11 @@
 掠包	ㄌㄧㄚㆷ̇ ㄅㄠ	lia̍h-pau	lia̍h-pau
 掠去填海	ㄌㄧㄚㆷ̇ ㄎㄧ˪ ㄊㄧㆰ˫ ㄏㄞˋ	lia̍h-khì-thiām-hái	lia̍h-khì-thiām-hái
 掠去填海	ㄌㄧㄚㆷ̇ ㄎㄨ˪ ㄊㄧㆰ˫ ㄏㄞˋ	lia̍h-khù-thiām-hái	lia̍h-khù-thiām-hái
+掠在外	ㄌㄧㄚㆷ̇ ㄗㄞ˫ ㆣㄨㄚ˫	lia̍h-tsāi-guā	lia̍h-chāi-gōa
 掠坦橫	ㄌㄧㄚㆷ̇ ㄊㄢˋ ㄏㄨㆪˊ	lia̍h-thán-huînn	lia̍h-thán-hûiⁿ
 掠坦橫	ㄌㄧㄚㆷ̇ ㄊㄢˋ ㄏㄨㆮˊ	lia̍h-thán-huâinn	lia̍h-thán-hoâiⁿ
 掠壯丁	ㄌㄧㄚㆷ̇ ㄗㆲ˪ ㄉㄧㄥ	lia̍h-tsòng-ting	lia̍h-chòng-teng
+掠外	ㄌㄧㄚㆷ̇ ㆣㄨㄚ˫	lia̍h-guā	lia̍h-gōa
 掠大誤	ㄌㄧㄚㆷ̇ ㄉㄨㄚ˫ ㆣㆦ˫	lia̍h tuā gōo	lia̍h tōa gō͘
 掠天湳湳	ㄌㄧㄚㆷ̇ ㄊㆪ ㄌㆰ˪ ㄌㆰ˪	lia̍h thinn làm làm	lia̍h thiⁿ làm làm
 掠夯	ㄌㄧㄚㆷ̇ ㆣㄧㄚˊ	lia̍h-giâ	lia̍h-giâ
@@ -39566,6 +39729,8 @@
 揣測	ㄗㄨㆤˋ ㄑㄧㆻ	tsué-tshik	chóe-chhek
 揣無	ㄘㄨㆤ˫ ㆠㄛˊ	tshuē bô	chhōe bô
 揣無路	ㄘㄨㆤ˫ ㆠㄛˊ ㄌㆦ˫	tshuē-bô-lōo	chhōe-bô-lō͘
+揣空縫	ㄘㄨㆤ˫ ㄎㄤ ㄆㄤ˫	tshuē-khang-phāng	chhōe-khang-phāng
+揣空縫	ㄘㆤ˫ ㄎㄤ ㄆㄤ˫	tshē-khang-phāng	chhē-khang-phāng
 揣著	ㄘㄨㆤ˫ ㄉㄧㄛㆷ̇	tshuē-tio̍h	chhōe-tio̍h
 揣袂著	ㄘㄨㆤ˫ ㆠㆤ˫ ㄉㄧㄛㆷ̇	tshuē bē tio̍h	chhōe bē tio̍h
 揣轉來	ㄘㄨㆤ˫ ㄉㆭˋ ㄌㄞ˙	tshuē tńg--lâi	chhōe tńg--lâi
@@ -39706,6 +39871,7 @@
 損胃	ㄙㄨㄣˋ ㄨㄧ˫	sún-uī	sún-ūi
 損胃	ㄙㆭˋ ㄨㄧ˫	sńg-uī	sńg-ūi
 損蕩	ㄙㆭˋ ㄉㆭ˫	sńg-tn̄g	sńg-tn̄g
+損角	ㄙㆭˋ ㄍㄚㆻ	sńg-kak	sńg-kak
 損身	ㄙㄨㄣˋ ㄒㄧㄣ	sún-sin	sún-sin
 搏	ㄆㆦㆻ	phok	phok
 搏動	ㄆㆦㆻ ㄉㆲ˫	phok-tōng	phok-tōng
@@ -39736,7 +39902,7 @@
 搖	ㄧㄠˊ	iâu	iâu
 搖囝菜	ㄧㄛˊ ㄍㄧㆩˋ ㄘㄞ˪	iô-kiánn-tshài	iô-kiáⁿ-chhài
 搖圈仔	ㄧㄛˊ ㄎㆦ ㄚˋ	iô-khoo-á	iô-kho͘-á
-搖尻川花	ㄧㄛˊ ㄎㄚ ㄘㆭ ㄏㄨㆤ	iô kha-tshng hue	iô kha-chhng hoe
+搖尻川花	ㄧㄛˊ ㄎㄚ ㄘㆭ ㄏㄨㆤ	iô kha-tshng-hue	iô kha-chhng-hoe
 搖尾	ㄧㄛˊ ㆠㄨㆤˋ	iô bué	iô bóe
 搖尾	ㄧㄛˊ ㆠㆤˋ	iô bé	iô bé
 搖尾狗	ㄧㄛˊ ㆠㄨㆤˋ ㄍㄠˋ	iô-bué-káu	iô-bóe-káu
@@ -40413,6 +40579,7 @@
 撚	ㄌㄧㄢˋ	lián	lián
 撚仔	ㄌㄧㄢˋ ㄚˋ	lián-á	lián-á
 撚匼笑	ㄌㄧㄢˋ ㄎㄚㆴ ㄑㄧㄛ˪	lián-khap-tshiò	lián-khap-chhiò
+撚十八仔	ㄌㄧㄢˋ ㄒㄧㆴ̇ ㄅㄚㆵ ㄚˋ	lián-si̍p-pat-á	lián-si̍p-pat-á
 撚嘴花	ㄌㄧㄢˋ ㄘㄨㄧ˪ ㄏㄨㆤ	lián-tshuì-hue	lián-chhùi-hoe
 撚寶	ㄌㄧㄢˋ ㄅㄛˋ	lián-pó	lián-pó
 撚寶仁	ㄌㄧㄢˋ ㄅㄛˋ ㄌㄧㄣˊ	Lián-pó-lîn	Lián-pó-lîn
@@ -40772,6 +40939,7 @@
 擘皮	ㄅㆤㆷ ㄆㄨㆤˊ	peh-phuê	peh-phôe
 擘皮	ㄅㆤㆷ ㄆㆤˊ	peh-phê	peh-phê
 擘破	ㄅㆤㆷ ㄆㄨㄚ˪	peh-phuà	peh-phòa
+擘破面	ㄅㆤㆷ ㄆㄨㄚ˪ ㆠㄧㄣ˫	peh-phuà-bīn	peh-phòa-bīn
 擘腹	ㄅㆤㆷ ㄅㄚㆻ	peh-pak	peh-pak
 擘金	ㄅㆤㆷ ㄍㄧㆬ	peh-kim	peh-kim
 擘開	ㄅㆤㆷ ㄎㄨㄧ	peh-khui	peh-khui
@@ -40877,6 +41045,7 @@
 擲掉	ㄉㄢ˪ ㄉㄧㄠ˫	tàn-tiāu	tàn-tiāu
 擲石討玉	ㄉㄢ˪ ㄐㄧㄛㆷ̇ ㄊㄛˋ ㆣㄧㆦㆻ̇	tàn-tsio̍h-thó-gio̍k	tàn-chio̍h-thó-gio̍k
 擲石頭	ㄉㄢ˪ ㄐㄧㄛㆷ̇ ㄊㄠˊ	tàn tsio̍h-thâu	tàn chio̍h-thâu
+擲討捔	ㄉㄢ˪ ㄊㄛˋ ㄍㄚㆻ̇	tàn-thó-ka̍k	tàn-thó-ka̍k
 擴	ㄎㆦㆻ	khok	khok
 擴充	ㄎㆦㆻ ㄑㄧㆲ	khok-tshiong	khok-chhiong
 擴充功能	ㄎㆦㆻ ㄑㄧㆲ ㄍㆲ ㄌㄧㄥˊ	khok-tshiong kong-lîng	khok-chhiong kong-lêng
@@ -41302,6 +41471,7 @@
 改名	ㄍㄞˋ ㄇㄧㄚˊ	kái-miâ	kái-miâ
 改向	ㄍㄞˋ ㄏㄧㆲ˪	kái-hiòng	kái-hiòng
 改善	ㄍㄞˋ ㄒㄧㄢ˫	kái-siān	kái-siān
+改嫁	ㄍㄞˋ ㄍㆤ˪	kái-kè	kái-kè
 改孤裼	ㄍㄞˋ ㄍㆦ ㄊㄨㆤㆷ	kái-koo-thueh	kái-ko͘-thoeh
 改孤體	ㄍㄞˋ ㄍㆦ ㄊㄨㆤˋ	kái-koo-thué	kái-ko͘-thóe
 改寫	ㄍㄞˋ ㄒㄧㄚˋ	kái-siá	kái-siá
@@ -41314,6 +41484,7 @@
 改期	ㄍㄞˋ ㄍㄧˊ	kái-kî	kái-kî
 改正	ㄍㄞˋ ㄐㄧㄥ˪	kái-tsìng	kái-chèng
 改為	ㄍㄞˋ ㄨㄧˊ	kái-uî	kái-ûi
+改版	ㄍㄞˋ ㄅㄢˋ	kái-pán	kái-pán
 改用	ㄍㄞˋ ㄧㄥ˫	kái-īng	kái-ēng
 改用	ㄍㄞˋ ㄧㆲ˫	kái-iōng	kái-iōng
 改移	ㄍㄞˋ ㄧˊ	kái-î	kái-î
@@ -41476,6 +41647,8 @@
 放熱	ㄅㄤ˪ ㄌㄨㄚㆷ̇	pàng-lua̍h	pàng-loa̍h
 放熱	ㄅㄤ˪ ㆡㄨㄚㆷ̇	pàng-jua̍h	pàng-joa̍h
 放熱時	ㄅㄤ˪ ㄌㄨㄚㆷ̇ ㄒㄧˊ	pàng-lua̍h-sî	pàng-loa̍h-sî
+放燄火	ㄅㄤ˪ ㄧㆰ˫ ㄏㄨㆤˋ	pàng-iām-hué	pàng-iām-hóe
+放燄火	ㄅㄤ˪ ㄧㆰ˫ ㄏㆤˋ	pàng-iām-hé	pàng-iām-hé
 放牛	ㄅㄤ˪ ㆣㄨˊ	pàng-gû	pàng-gû
 放牛班	ㄅㄤ˪ ㆣㄨˊ ㄅㄢ	pàng-gû-pan	pàng-gû-pan
 放牧	ㄅㄤ˪ ㆠㆦㆻ̇	pàng-bo̍k	pàng-bo̍k
@@ -41501,6 +41674,8 @@
 放空銃	ㄅㄤ˪ ㄎㄤ ㄑㄧㄥ˪	pàng-khang-tshìng	pàng-khang-chhèng
 放符仔	ㄅㄤ˪ ㄏㄨˊ ㄚˋ	pàng-hû-á	pàng-hû-á
 放筆	ㄅㄤ˪ ㄅㄧㆵ	pàng-pit	pàng-pit
+放筋絡	ㄅㄤ˪ ㄍㄧㄣ ㄌㆤ	pàng-kin-le	pàng-kin-le
+放筋絡	ㄅㄤ˪ ㄍㄨㄣ ㄌㆤ	pàng-kun-le	pàng-kun-le
 放箛	ㄅㄤ˪ ㄍㆦ	pàng-koo	pàng-ko͘
 放箭	ㄅㄤ˪ ㄐㆪ˪	pàng-tsìnn	pàng-chìⁿ
 放粉鳥	ㄅㄤ˪ ㄏㄨㄣˋ ㄐㄧㄠˋ	pàng-hún-tsiáu	pàng-hún-chiáu
@@ -41871,7 +42046,7 @@
 教育界	ㄍㄠ˪ ㄧㆦㆻ̇ ㄍㄞ˪	kàu-io̍k-kài	kàu-io̍k-kài
 教育程度	ㄍㄠ˪ ㄧㆦㆻ̇ ㄊㄧㄥˊ ㄉㆦ˫	kàu-io̍k thîng-tōo	kàu-io̍k thêng-tō͘
 教育系	ㄍㄠ˪ ㄧㆦㆻ̇ ㄏㆤ˫	kàu-io̍k-hē	kàu-io̍k-hē
-教育部	ㄍㄠ˪ ㄧㆦㆻ̇ ㄅㆦ˫	kàu-io̍k-pōo	kàu-io̍k-pō͘
+教育部	ㄍㄠ˪ ㄧㆦㆻ̇ ㄅㆦ˫	Kàu-io̍k-pōo	Kàu-io̍k-pō͘
 教育部長	ㄍㄠ˪ ㄧㆦㆻ̇ ㄅㆦ˫ ㄉㄧㆫˋ	Kàu-io̍k pōo-tiúnn	Kàu-io̍k pō͘-tiúⁿ
 教規	ㄍㄠ˪ ㄍㄨㄧ	kàu-kui	kàu-kui
 教訓	ㄍㄠ˪ ㄏㄨㄣ˪	kàu-hùn	kàu-hùn
@@ -42314,7 +42489,8 @@
 文公尺	ㆠㄨㄣˊ ㄍㆲ ㄑㄧㄛㆷ	bûn-kong-tshioh	bûn-kong-chhioh
 文具	ㆠㄨㄣˊ ㄍㄨ˫	bûn-kū	bûn-kū
 文具	ㆠㄨㄣˊ ㄎㄨ˫	bûn-khū	bûn-khū
-文具店	ㆠㄨㄣˊ ㄍㄨ˫ ㄉㄧㆰ˪	bûn-kū tiàm	bûn-kū tiàm
+文具店	ㆠㄨㄣˊ ㄍㄨ˫ ㄉㄧㆰ˪	bûn-kū-tiàm	bûn-kū-tiàm
+文具店	ㆠㄨㄣˊ ㄎㄨ˫ ㄉㄧㆰ˪	bûn-khū-tiàm	bûn-khū-tiàm
 文創	ㆠㄨㄣˊ ㄘㆲ˪	bûn-tshòng	bûn-chhòng
 文化	ㆠㄨㄣˊ ㄏㄨㄚ˪	bûn-huà	bûn-hòa
 文化中心	ㆠㄨㄣˊ ㄏㄨㄚ˪ ㄉㄧㆲ ㄒㄧㆬ	Bûn-huà Tiong-sim	Bûn-hòa Tiong-sim
@@ -42349,6 +42525,7 @@
 文學體裁	ㆠㄨㄣˊ ㄏㄚㆻ̇ ㄊㆤˋ ㄘㄞˊ	bûn-ha̍k thé-tshâi	bûn-ha̍k thé-chhâi
 文宗	ㆠㄨㄣˊ ㄗㆲ	Bûn-tsong	Bûn-chong
 文官	ㆠㄨㄣˊ ㄍㄨㆩ	bûn-kuann	bûn-koaⁿ
+文定	ㆠㄨㄣˊ ㄉㄧㄥ˫	bûn-tīng	bûn-tēng
 文宣	ㆠㄨㄣˊ ㄙㄨㄢ	bûn-suan	bûn-soan
 文寫稿	ㆠㄨㄣˊ ㄒㄧㄚˋ ㄍㄛˋ	bûn-siá-kó	bûn-siá-kó
 文山	ㆠㄨㄣˊ ㄙㄢ	Bûn-san	Bûn-san
@@ -42429,6 +42606,7 @@
 文讀	ㆠㄨㄣˊ ㄊㆦㆻ̇	bûn-tho̍k	bûn-tho̍k
 文豪	ㆠㄨㄣˊ ㄏㄛˊ	bûn-hô	bûn-hô
 文身	ㆠㄨㄣˊ ㄒㄧㄣ	bûn-sin	bûn-sin
+文車	ㆠㄨㄣˊ ㄑㄧㄚ	bûn-tshia	bûn-chhia
 文辭	ㆠㄨㄣˊ ㄙㄨˊ	bûn-sû	bûn-sû
 文選	ㆠㄨㄣˊ ㄙㄨㄢˋ	bûn-suán	bûn-soán
 文雅	ㆠㄨㄣˊ ㄫㄚˋ	bûn-ngá	bûn-ngá
@@ -42944,6 +43122,7 @@
 斷絕邦交	ㄉㄨㄢ˫ ㄗㄨㄚㆵ̇ ㄅㄤ ㄍㄠ	tuān-tsua̍t-pang-kau	toān-choa̍t-pang-kau
 斷絕關係	ㄉㄨㄢ˫ ㄗㄨㄚㆵ̇ ㄍㄨㄢ ㄏㆤ˫	tuān-tsua̍t-kuan-hē	toān-choa̍t-koan-hē
 斷線綴	ㄉㆭ˫ ㄙㄨㆩ˪ ㄗㄨㆤ˫	tn̄g-suànn-tsuē	tn̄g-sòaⁿ-chōe
+斷線綴	ㄉㆭ˫ ㄙㄨㆩ˪ ㄗㆤ˫	tn̄g-suànn-tsē	tn̄g-sòaⁿ-chē
 斷腦筋	ㄉㄨㆪ˫ ㄋㄠˋ ㄍㄧㄣ	tuīnn-náu-kin	tūiⁿ-náu-kin
 斷腦筋	ㄉㆭ˫ ㄋㄠˋ ㄍㄧㄣ	tn̄g-náu-kin	tn̄g-náu-kin
 斷腦筋	ㄉㆭ˫ ㄋㄠˋ ㄍㄨㄣ	tn̄g-náu-kun	tn̄g-náu-kun
@@ -43069,6 +43248,7 @@
 旅行支票	ㄌㄧˋ ㄏㄧㄥˊ ㄐㄧ ㄆㄧㄛ˪	lí-hîng-tsi-phiò	lí-hêng-chi-phiò
 旅行支票	ㄌㄨˋ ㄏㄧㄥˊ ㄐㄧ ㄆㄧㄛ˪	lú-hîng-tsi-phiò	lú-hêng-chi-phiò
 旅行社	ㄌㄧˋ ㄏㄧㄥˊ ㄒㄧㄚ˫	lí-hîng-siā	lí-hêng-siā
+旅行社	ㄌㄨˋ ㄏㄧㄥˊ ㄒㄧㄚ˫	lú-hîng-siā	lú-hêng-siā
 旅行袋	ㄌㄧˋ ㄏㄧㄥˊ ㄉㆤ˫	lí-hîng-tē	lí-hêng-tē
 旅行袋	ㄌㄨˋ ㄏㄧㄥˊ ㄉㆤ˫	lú-hîng-tē	lú-hêng-tē
 旅行車	ㄌㄧˋ ㄏㄧㄥˊ ㄑㄧㄚ	lí-hîng-tshia	lí-hêng-chhia
@@ -45009,7 +45189,7 @@
 月世界	ㆣㄨㆤㆷ̇ ㄙㆤ˪ ㄍㄞ˪	Gue̍h-sè-kài	Goe̍h-sè-kài
 月中	ㆣㄨㆤㆷ̇ ㄉㄧㆲ	gue̍h-tiong	goe̍h-tiong
 月中	ㆣㆤㆷ̇ ㄉㄧㆲ	ge̍h-tiong	ge̍h-tiong
-月事	ㆣㄨㆤㆷ̇ ㄙㄨ˫	gu̍eh-sū	goe̍h-sū
+月事	ㆣㄨㆤㆷ̇ ㄙㄨ˫	gue̍h-sū	goe̍h-sū
 月事	ㆣㆤㆷ̇ ㄙㄨ˫	ge̍h-sū	ge̍h-sū
 月事文章	ㆣㄨㆤㆷ̇ ㄙㄨ˫ ㆠㄨㄣˊ ㄐㄧㆲ	gue̍h-sū bûn-tsiong	goe̍h-sū bûn-chiong
 月亮	ㆣㄨㆤㆷ̇ ㄌㄧㄤ˫	gue̍h-liāng	goe̍h-liāng
@@ -45267,6 +45447,7 @@
 有夠讚	ㄨ˫ ㄍㄠ˪ ㄗㄢˋ	ū-kàu tsán	ū-kàu chán
 有夠趣味	ㄨ˫ ㄍㄠ˪ ㄘㄨ˪ ㆠㄧ˫	ū-kàu tshù-bī	ū-kàu chhù-bī
 有夠通	ㄨ˫ ㄍㄠ˪ ㄊㄤ	ū-kàu-thang	ū-kàu-thang
+有夠重	ㄨ˫ ㄍㄠ˪ ㄉㄤ˫	ū-kàu-tāng	ū-kàu-tāng
 有天無日頭	ㄨ˫ ㄊㆪ ㆠㄛˊ ㄌㄧㆵ̇ ㄊㄠˊ	ū-thinn bô li̍t-thâu	ū-thiⁿ bô li̍t-thâu
 有天無日頭	ㄨ˫ ㄊㆪ ㆠㄛˊ ㆢㄧㆵ̇ ㄊㄠˊ	ū-thinn bô ji̍t-thâu	ū-thiⁿ bô ji̍t-thâu
 有好	ㄨ˫ ㄏㄛˋ	ū-hó	ū-hó
@@ -45347,6 +45528,7 @@
 有效日期	ㄧㄨˋ ㄏㄠ˫ ㆢㄧㆵ̇ ㄍㄧˊ	iú-hāu-ji̍t-kî	iú-hāu-ji̍t-kî
 有救	ㄨ˫ ㄍㄧㄨ˪	ū-kiù	ū-kiù
 有教無類	ㄧㄨˋ ㄍㄠ˪ ㆠㄨˊ ㄌㄨㄧ˫	iú kàu bû luī	iú kàu bû lūi
+有敢若無	ㄨ˫ ㄍㆩˋ ㄋㄚˋ ㆠㄛˊ	ū kánn-ná bô	ū káⁿ-ná bô
 有時	ㄨ˫ ㄒㄧˊ	ū-sî	ū-sî
 有時仔	ㄨ˫ ㄒㄧˊ ㄚˋ	ū-sî-á	ū-sî-á
 有時有陣	ㄨ˫ ㄒㄧˊ ㄨ˫ ㄗㄨㄣ˫	ū-sî-ū-tsūn	ū-sî-ū-chūn
@@ -45370,6 +45552,7 @@
 有機可乘	ㄧㄨˋ ㄍㄧ ㄎㄛˋ ㄒㄧㄥˊ	iú-ki-khó-sîng	iú-ki-khó-sêng
 有機堆肥	ㄧㄨˋ ㄍㄧ ㄉㄨㄧ ㄅㄨㄧˊ	iú-ki tui-puî	iú-ki tui-pûi
 有機物	ㄧㄨˋ ㄍㄧ ㆠㄨㆵ̇	iú-ki-bu̍t	iú-ki-bu̍t
+有機肥	ㄧㄨˋ ㄍㄧ ㄅㄨㄧˊ	iú-ki-puî	iú-ki-pûi
 有機農業	ㄧㄨˋ ㄍㄧ ㄌㆲˊ ㆣㄧㄚㆴ̇	iú-ki lông-gia̍p	iú-ki lông-gia̍p
 有機農產品	ㄧㄨˋ ㄍㄧ ㄌㆲˊ ㄙㄢˋ ㄆㄧㄣˋ	iú-ki lông-sán-phín	iú-ki lông-sán-phín
 有權	ㄨ˫ ㄍㄨㄢˊ	ū-kuân	ū-koân
@@ -45383,6 +45566,7 @@
 有歲矣	ㄨ˫ ㄏㆤ˪ ㄚ˫	ū-hè-ā	ū-hè-ā
 有歲頭	ㄨ˫ ㄏㄨㆤ˪ ㄊㄠˊ	ū-huè-thâu	ū-hòe-thâu
 有歲頭	ㄨ˫ ㄏㆤ˪ ㄊㄠˊ	ū-hè-thâu	ū-hè-thâu
+有毋著	ㄨ˫ ㆬ˫ ㄉㄧㄛㆷ̇	ū m̄-tio̍h	ū m̄-tio̍h
 有毒	ㄨ˫ ㄉㆦㆻ̇	ū-to̍k	ū-to̍k
 有比並	ㄨ˫ ㄅㄧˋ ㄆㄧㄥ˫	ū-pí-phīng	ū-pí-phēng
 有氣的	ㄨ˫ ㄎㄨㄧ˪ ㆤ˙	ū-khuì--ê	ū-khùi--ê
@@ -45398,6 +45582,7 @@
 有淡薄	ㄨ˫ ㄉㆰ˫ ㄅㄛㆷ̇	ū-tām-po̍h	ū-tām-po̍h
 有淡薄仔	ㄨ˫ ㄉㆰ˫ ㄅㄛㆷ̇ ㄚˋ	ū-tām-po̍h-á	ū-tām-po̍h-á
 有淡薄幫助	ㄨ˫ ㄉㆰ˫ ㄅㄛㆷ̇ ㄅㄤ ㄗㆦ˫	ū-tām-po̍h-pang-tsōo	ū-tām-po̍h-pang-chō͘
+有潲無鼻	ㄨ˫ ㄒㄧㄠˊ ㆠㄛˊ ㄆㆪ˫	ū-siâu-bô-phīnn	ū-siâu-bô-phīⁿ
 有火氣	ㄨ˫ ㄏㄨㆤˋ ㄎㄧ˪	ū-hué-khì	ū-hóe-khì
 有火氣	ㄨ˫ ㄏㆤˋ ㄎㄧ˪	ū-hé-khì	ū-hé-khì
 有為	ㄧㄨˋ ㄨㄧˊ	iú-uî	iú-ûi
@@ -45436,6 +45621,7 @@
 有站節	ㄨ˫ ㄗㆰ˫ ㄗㄚㆵ	ū tsām-tsat	ū chām-chat
 有範	ㄨ˫ ㄅㄢ˫	ū-pān	ū-pān
 有紲	ㄨ˫ ㄙㄨㄚ˪	ū-suà	ū-sòa
+有綏無捾	ㄨ˫ ㄙㄨㄧ ㆠㄛˊ ㄍㄨㆩ˫	ū-sui-bô-kuānn	ū-sui-bô-kōaⁿ
 有線	ㄧㄨˋ ㄙㄨㆩ˪	iú-suànn	iú-sòaⁿ
 有緣	ㄧㄨˋ ㄧㄢˊ	iú-iân	iú-iân
 有緣	ㄨ˫ ㄧㄢˊ	ū-iân	ū-iân
@@ -45492,6 +45678,7 @@
 有身孕	ㄨ˫ ㄒㄧㄣ ㄏㄨㄣ˫	ū-sin-hūn	ū-sin-hūn
 有身孕	ㄨ˫ ㄒㄧㄣ ㄧㄣ˫	ū-sin-īn	ū-sin-īn
 有較媠	ㄨ˫ ㄎㄚㆷ ㄙㄨㄧˋ	ū khah suí	ū khah súi
+有較縒	ㄨ˫ ㄎㄚㆷ ㄗㄨㄚㆷ̇	ū-khah-tsua̍h	ū-khah-choa̍h
 有轉	ㄨ˫ ㄉㆭˋ	ū-tńg	ū-tńg
 有辦法	ㄨ˫ ㄅㄢ˫ ㄏㄨㄚㆵ	ū pān-huat	ū pān-hoat
 有通	ㄨ˫ ㄊㄤ	ū-thang	ū-thang
@@ -45533,6 +45720,7 @@
 有鬥句	ㄨ˫ ㄉㄠ˪ ㄍㄨ˪	ū tàu-kù	ū tàu-kù
 有鬥搭	ㄨ˫ ㄉㄠ˪ ㄉㄚㆷ	ū-tàu-tah	ū-tàu-tah
 有魂無影	ㄨ˫ ㄏㄨㄣˊ ㆠㄛˊ ㄧㆩˋ	ū hûn bô-iánn	ū hûn bô-iáⁿ
+有𦉎無捾	ㄨ˫ ㄙㄨㄧ ㆠㄛˊ ㄍㄨㆩ˫	ū-sui-bô-kuānn	ū-sui-bô-kōaⁿ
 朋	ㄅㄧㄥˊ	pîng	pêng
 朋友	ㄅㄧㄥˊ ㄧㄨˋ	pîng-iú	pêng-iú
 朋友有難	ㄅㄧㄥˊ ㄧㄨˋ ㄧㄨˋ ㄌㄢ˫	pîng-iú iú lān	pêng-iú iú lān
@@ -45690,10 +45878,10 @@
 木字爿	ㆠㆦㆻ̇ ㆢㄧ˫ ㄅㄧㄥˊ	bo̍k jī-pîng	bo̍k jī-pêng
 木屐	ㆠㄚㆻ̇ ㄍㄧㄚ˫	ba̍k-kiā	ba̍k-kiā
 木屐	ㆠㄚㆻ̇ ㄍㄧㄚㆷ̇	ba̍k-kia̍h	ba̍k-kia̍h
-木屐寮	ㆠㄚㆻ̇ ㄍㄧㄚㆷ̇ ㄌㄧㄠˊ	Ba̍k-kia̍h-liâu	Ba̍k-kia̍h-liâu
 木屐搭	ㆠㄚㆻ̇ ㄍㄧㄚㆷ̇ ㄉㄚㆷ	ba̍k-kia̍h-tah	ba̍k-kia̍h-tah
 木屐耳	ㆠㄚㆻ̇ ㄍㄧㄚㆷ̇ ㄏㆪ˫	ba̍k-kia̍h-hīnn	ba̍k-kia̍h-hīⁿ
 木屐蘭	ㆠㄚㆻ̇ ㄍㄧㄚㆷ̇ ㄌㄢˊ	Ba̍k-kia̍h-lân	Ba̍k-kia̍h-lân
+木履寮	ㆠㄚㆻ̇ ㄍㄧㄚㆷ̇ ㄌㄧㄠˊ	Ba̍k-kia̍h-liâu	Ba̍k-kia̍h-liâu
 木工	ㆠㄚㆻ̇ ㄍㄤ	ba̍k-kang	ba̍k-kang
 木工	ㆠㆦㆻ̇ ㄍㄤ	bo̍k-kang	bo̍k-kang
 木師	ㆠㄚㆻ̇ ㄙㄞ	ba̍k-sai	ba̍k-sai
@@ -45799,7 +45987,8 @@
 未免	ㆠㄨㆤ˫ ㆠㄧㄢˋ	buē-bián	bōe-bián
 未免	ㆠㆤ˫ ㆠㄧㄢˋ	bē-bián	bē-bián
 未免得	ㆠㄧ˫ ㆠㄧㄢˋ ㄉㄧㆵ	bī-bián-tit	bī-bián-tit
-未到	ㆠㆤ˫ ㄍㄠ˪	bē-kàu	bē-kàu
+未到	ㆠㄨㆤ˫ ㄍㄠ˪	buē kàu	bōe kàu
+未到	ㆠㆤ˫ ㄍㄠ˪	bē kàu	bē kàu
 未博假博	ㆠㄨㆤ˫ ㄆㆦㆻ ㄍㆤˋ ㄆㆦㆻ	buē-phok-ké-phok	bōe-phok-ké-phok
 未卜先知	ㆠㄧ˫ ㄅㆦㆻ ㄒㄧㄢ ㄉㄧ	bī pok sian-ti	bī pok sian-ti
 未婚	ㆠㄧ˫ ㄏㄨㄣ	bī-hun	bī-hun
@@ -45975,6 +46164,7 @@
 朴仔跤	ㄆㄛㆷ ㄚˋ ㄎㄚ	Phoh-á-kha	Phoh-á-kha
 朴子	ㄆㄛ˪ ㄐㄧˋ	Phò-tsí	Phò-chí
 朴子	ㄆㄛ˪ ㄗㄨˋ	Phò-tsú	Phò-chú
+朴子	ㄆㄛㆷ ㄐㄧˋ	phoh-tsí	phoh-chí
 朴子市	ㄆㄛㆷ ㄗㄨˋ ㄑㄧ˫	Phoh-tsú-tshī	Phoh-chú-chhī
 朴子溪	ㄆㄛㆷ ㄗㄨˋ ㄎㆤ	Phoh-tsú-khe	Phoh-chú-khe
 朴實	ㄆㄛㆷ ㄒㄧㆵ̇	phoh-si̍t	phoh-si̍t
@@ -46591,6 +46781,8 @@
 枴仔	ㄍㄨㄞˋ ㄚˋ	kuái-á	koái-á
 枴仔	ㄍㄨㆮˋ ㄚˋ	kuáinn-á	koáiⁿ-á
 枵	ㄧㄠ	iau	iau
+枵了過飢	ㄧㄠ ㄌㄧㄠˋ ㄍㄨㆤ˪ ㄍㄧ	iau-liáu-kuè-ki	iau-liáu-kòe-ki
+枵了過飢	ㄧㄠ ㄌㄧㄠˋ ㄍㆤ˪ ㄍㄧ	iau-liáu-kè-ki	iau-liáu-kè-ki
 枵囉	ㄧㄠ ㄌㄛㆷ̇	iau--loh	iau--loh
 枵寒餓	ㄧㄠ ㄍㄨㆩˊ ㆣㄛ˫	iau-kuânn-gō	iau-kôaⁿ-gō
 枵死	ㄧㄠ ㄒㄧˋ	iau-sí	iau-sí
@@ -47576,6 +47768,7 @@
 條	ㄉㄧㄠˊ	tiâu	tiâu
 條	ㄌㄧㄠˊ	liâu	liâu
 條不而直	ㄉㄧㄠˊ ㄅㄨㆵ ㄌㄧˊ ㄉㄧㆵ̇	tiâu-put-lî-ti̍t	tiâu-put-lî-ti̍t
+條不而直	ㄉㄧㄠˊ ㄅㄨㆵ ㆢㄧˊ ㄉㄧㆵ̇	tiâu-put-jî-ti̍t	tiâu-put-jî-ti̍t
 條仔	ㄉㄧㄠˊ ㄚˋ	tiâu-á	tiâu-á
 條仔線	ㄉㄧㄠˊ ㄚˋ ㄙㄨㆩ˪	tiâu-á-suànn	tiâu-á-sòaⁿ
 條件	ㄉㄧㄠˊ ㄍㄧㆩ˫	tiâu-kiānn	tiâu-kiāⁿ
@@ -48462,9 +48655,13 @@
 樹奶束仔	ㄑㄧㄨ˫ ㄌㄧㄣ ㄙㆦㆻ ㄚˋ	tshiū-lin-sok-á	chhiū-lin-sok-á
 樹奶束仔	ㄑㄧㄨ˫ ㄌㄧㄥ ㄙㆦㆻ ㄚˋ	tshiū-ling-sok-á	chhiū-leng-sok-á
 樹奶球	ㄑㄧㄨ˫ ㄌㄧㄣ ㄍㄧㄨˊ	tshiū-lin-kiû	chhiū-lin-kiû
+樹奶箍仔	ㄑㄧㄨ˫ ㄋㄧ ㄎㆦ ㄚˋ	tshiū-ni-khoo-á	chhiū-ni-kho͘-á
+樹奶箍仔	ㄑㄧㄨ˫ ㄌㄧㄥ ㄎㆦ ㄚˋ	tshiū-ling-khoo-á	chhiū-leng-kho͘-á
 樹奶糖	ㄑㄧㄨ˫ ㄋㄧ ㄊㆭˊ	tshiū-ni-thn̂g	chhiū-ni-thn̂g
 樹奶糖	ㄑㄧㄨ˫ ㄌㄧㄣ ㄊㆭˊ	tshiū-lin-thn̂g	chhiū-lin-thn̂g
 樹奶糖	ㄑㄧㄨ˫ ㄌㄧㄥ ㄊㆭˊ	tshiū-ling-thn̂g	chhiū-leng-thn̂g
+樹奶索仔	ㄑㄧㄨ˫ ㄋㄧ ㄙㄛㆷ ㄚˋ	tshiū-ni-soh-á	chhiū-ni-soh-á
+樹奶索仔	ㄑㄧㄨ˫ ㄌㄧㄥ ㄙㄛㆷ ㄚˋ	tshiū-ling-soh-á	chhiū-leng-soh-á
 樹奶船	ㄑㄧㄨ˫ ㄋㄧ ㄗㄨㄣˊ	tshiū-ni-tsûn	chhiū-ni-chûn
 樹奶船	ㄑㄧㄨ˫ ㄌㄧㄥ ㄗㄨㄣˊ	tshiū-ling-tsûn	chhiū-leng-chûn
 樹奶鞋	ㄑㄧㄨ˫ ㄌㄧㄥ ㆤˊ	tshiū-ling-ê	chhiū-leng-ê
@@ -48518,7 +48715,7 @@
 樹皮	ㄑㄧㄨ˫ ㄆㆤˊ	tshiū-phê	chhiū-phê
 樹目	ㄑㄧㄨ˫ ㆠㄚㆻ̇	tshiū-ba̍k	chhiū-ba̍k
 樹箍	ㄑㄧㄨ˫ ㄎㆦ	tshiū-khoo	chhiū-kho͘
-樹精	ㄑㄧㄨ˫ ㄐㆪ	tshiū tsinn	chhiū chiⁿ
+樹精	ㄑㄧㄨ˫ ㄐㆪ	tshiū-tsinn	chhiū-chiⁿ
 樹絡	ㄑㄧㄨ˫ ㄌㆤ	tshiū-le	chhiū-le
 樹絲	ㄑㄧㄨ˫ ㄒㄧ	tshiū-si	chhiū-si
 樹脂	ㄑㄧㄨ˫ ㄐㄧ	tshiū-tsi	chhiū-chi
@@ -48772,8 +48969,10 @@
 橫篙	ㄏㄨㆮˊ ㄍㄛ	huâinn-ko	hoâiⁿ-ko
 橫線	ㄏㄨㆮˊ ㄙㄨㆩ˪	huâinn-suànn	hoâiⁿ-sòaⁿ
 橫翱	ㄏㄨㆮˊ ㄍㄛ˫	huâinn-kō	hoâiⁿ-kō
+橫肉生	ㄏㄨㆪˊ ㆠㄚㆷ ㄒㆪ	huînn-bah-sinn	hûiⁿ-bah-siⁿ
 橫肉生	ㄏㄨㆮˊ ㆠㄚㆷ ㄒㆪ	huâinn-bah-sinn	hoâiⁿ-bah-siⁿ
 橫肉生	ㄏㄨㆮˊ ㆠㄚㆷ ㄙㆥ	huâinn-bah-senn	hoâiⁿ-bah-seⁿ
+橫肉面	ㄏㄨㆪˊ ㆠㄚㆷ ㆠㄧㄣ˫	huînn-bah-bīn	hûiⁿ-bah-bīn
 橫肉面	ㄏㄨㆮˊ ㆠㄚㆷ ㆠㄧㄣ˫	huâinn-bah-bīn	hoâiⁿ-bah-bīn
 橫肩	ㄏㄨㆮˊ ㄍㄧㄥ	huâinn-king	hoâiⁿ-keng
 橫腸	ㄏㄨㆪˊ ㄉㆭˊ	huînn-tn̂g	hûiⁿ-tn̂g
@@ -48786,6 +48985,8 @@
 橫變變	ㄏㄨㆮˊ ㄅㆪ˪ ㄅㆪ˪	huâinn-pìnn-pìnn	hoâiⁿ-pìⁿ-pìⁿ
 橫財	ㄏㄨㆪˊ ㄗㄞˊ	huînn-tsâi	hûiⁿ-châi
 橫財	ㄏㄨㆮˊ ㄗㄞˊ	huâinn-tsâi	hoâiⁿ-châi
+橫貫	ㄏㄨㆪˊ ㄍㄨㄢ˪	huînn-kuàn	hûiⁿ-koàn
+橫貫	ㄏㄨㆮˊ ㄍㄨㄢ˪	huâinn-kuàn	hoâiⁿ-koàn
 橫貫公路	ㄏㄧㄥˊ ㄍㄨㄢ˪ ㄊㄧㆷ ㄌㆦ˫	hîng-kuàn thih-lōo	hêng-koàn thih-lō͘
 橫貫公路	ㄏㄨㆮˊ ㄍㄨㄢ˪ ㄍㆲ ㄌㆦ˫	huâinn-kuàn kong-lōo	hoâiⁿ-koàn kong-lō͘
 橫越	ㄏㄨㆮˊ ㄨㄚㆵ̇	huâinn-ua̍t	hoâiⁿ-oa̍t
@@ -48916,6 +49117,7 @@
 櫳仔底	ㄌㆲˊ ㄚˋ ㄉㄨㆤˋ	lông-á-tué	lông-á-tóe
 櫳仔底	ㄌㆲˊ ㄚˋ ㄉㆤˋ	lông-á-té	lông-á-té
 櫳仔車	ㄌㆲˊ ㄚˋ ㄑㄧㄚ	lông-á-tshia	lông-á-chhia
+櫳仔飯	ㄌㆲˊ ㄚˋ ㄅㆭ˫	lông-á-pn̄g	lông-á-pn̄g
 櫳櫳	ㄌㄤ ㄌㄤ	lang-lang	lang-lang
 櫻	ㄧㄥ	ing	eng
 櫻島	ㄧㄥ ㄉㄛˋ	Ing-tó	Eng-tó
@@ -48963,6 +49165,7 @@
 權狀	ㄎㄨㄢˊ ㄗㆭ˫	khuân-tsn̄g	khoân-chn̄g
 權益	ㄍㄨㄢˊ ㄧㆻ	kuân-ik	koân-ek
 權益	ㄎㄨㄢˊ ㄧㆻ	khuân-ik	khoân-ek
+權算	ㄎㄨㄢˊ ㄙㆭ˪	khuân-sǹg	khoân-sǹg
 權衡	ㄍㄨㄢˊ ㄏㄧㄥˊ	kuân-hîng	koân-hêng
 權證	ㄎㄨㄢˊ ㄐㄧㄥ˪	khuân-tsìng	khoân-chèng
 權貴	ㄍㄨㄢˊ ㄍㄨㄧ˪	kuân-kuì	koân-kùi
@@ -49071,6 +49274,7 @@
 欲	ㆠㆤㆷ	beh	beh
 欲上班	ㆠㆤㆷ ㄒㄧㆲ˫ ㄅㄢ	beh siōng-pan	beh siōng-pan
 欲佗揣	ㆠㆤㆷ ㄉㄛˋ ㄘㄨㆤ˫	beh tó tshuē	beh tó chhōe
+欲倚	ㆠㆤㆷ ㄨㄚˋ	beh-uá	beh-óa
 欲假若毋	ㆠㆤㆷ ㄍㆤˋ ㄋㄚˋ ㆬ˫	beh ké ná m̄	beh ké ná m̄
 欲去佗位	ㆠㆤㆷ ㄎㄧ˪ ㄉㄛˋ ㄨㄧ˫	beh khì tó-uī	beh khì tó-ūi
 欲呢	ㆠㄨㆤㆷ ㄋㄧˊ	bueh-nî	boeh-nî
@@ -49103,6 +49307,8 @@
 欲死盪幌	ㆠㆤㆷ ㄒㄧˋ ㄉㆲ˫ ㄏㆮ˪	beh-sí-tōng-hàinn	beh-sí-tōng-hàiⁿ
 欲求	ㄧㆦㆻ ㄍㄧㄨˊ	iok-kiû	iok-kiû
 欲烘啥物	ㆠㆤㆷ ㄏㄤ ㄒㄧㆩˋ ㄇㄧㆷ̇	beh hang siánn-mi̍h	beh hang siáⁿ-mi̍h
+欲無	ㆠㄨㆤㆷ ㆠㄛˊ	bueh-bô	boeh-bô
+欲無	ㆠㆤㆷ ㆠㄛˊ	beh-bô	beh-bô
 欲相拍呢	ㆠㆤㆷ ㄒㄧㄛ ㄆㄚㆷ ㄋㄧㆷ̇	beh sio-phah--nih	beh sio-phah--nih
 欲知	ㆠㄨㆤㆷ ㄗㄞ	bueh-tsai	boeh-chai
 欲知	ㆠㆤㆷ ㄗㄞ	beh-tsai	beh-chai
@@ -49176,8 +49382,10 @@
 款項	ㄎㄨㄢˋ ㄏㄤ˫	khuán-hāng	khoán-hāng
 款額	ㄎㄨㄢˋ ㆣㄧㄚㆷ̇	khuán-gia̍h	khoán-gia̍h
 歁	ㄎㆰˋ	khám	khám
+歁呆	ㄎㆰˋ ㄉㄞ	khám-tai	khám-tai
 歁嗽	ㄎㆰ˫ ㄙㄠ˪	khām-sàu	khām-sàu
 歁囝	ㄎㆰˋ ㄍㄧㆩˋ	khám-kiánn	khám-kiáⁿ
+歁大呆	ㄎㆰˋ ㄉㄨㄚ˫ ㄉㄞ	khám-tuā-tai	khám-tōa-tai
 歁歁	ㄎㆰˋ ㄎㆰˋ	khám-khám	khám-khám
 歁的	ㄎㆰˋ ㆤ˙	khám--ê	khám--ê
 歁笑	ㄎㆰˋ ㄑㄧㄛ˪	khám-tshiò	khám-chhiò
@@ -49256,6 +49464,7 @@
 歌	ㄍㄛ	ko	ko
 歌	ㄍㄨㄚ	kua	koa
 歌仔	ㄍㄨㄚ ㄚˋ	kua-á	koa-á
+歌仔仙	ㄍㄨㄚ ㄚˋ ㄒㄧㄢ	kua-á-sian	koa-á-sian
 歌仔先	ㄍㄨㄚ ㄚˋ ㄒㄧㄢ	kua-á-sian	koa-á-sian
 歌仔冊	ㄍㄨㄚ ㄚˋ ㄘㆤㆷ	kua-á-tsheh	koa-á-chheh
 歌仔戲	ㄍㄨㄚ ㄚˋ ㄏㄧ˪	kua-á-hì	koa-á-hì
@@ -49277,6 +49486,7 @@
 歌聲	ㄍㄨㄚ ㄒㄧㆩ	kua-siann	koa-siaⁿ
 歌舞	ㄍㄨㄚ ㆠㄨˋ	kua-bú	koa-bú
 歌舞團	ㄍㄨㄚ ㆠㄨˋ ㄊㄨㄢˊ	kua-bú-thuân	koa-bú-thoân
+歌藝	ㄍㄨㄚ ㆣㆤ˫	kua-gē	koa-gē
 歌詞	ㄍㄨㄚ ㄙㄨˊ	kua-sû	koa-sû
 歌詩	ㄍㄨㄚ ㄒㄧ	kua-si	koa-si
 歌謠	ㄍㄨㄚ ㄧㄠˊ	kua-iâu	koa-iâu
@@ -49447,6 +49657,7 @@
 正投	ㄐㄧㆩ˪ ㄉㄠˊ	tsiànn-tâu	chiàⁿ-tâu
 正拋	ㄐㄧㆩ˪ ㄆㄚ	tsiànn-pha	chiàⁿ-pha
 正拍	ㄐㄧㆩ˪ ㄆㄚㆷ	tsiànn-phah	chiàⁿ-phah
+正拗	ㄐㄧㆩ˪ ㄠˋ	tsiànn-áu	chiàⁿ-áu
 正拳	ㄐㄧㆩ˪ ㄍㄨㄣˊ	tsiànn-kûn	chiàⁿ-kûn
 正支	ㄐㄧㆩ˪ ㄍㄧ	tsiànn-ki	chiàⁿ-ki
 正文	ㄐㄧㆩ˪ ㆠㄨㄣˊ	tsiànn-bûn	chiàⁿ-bûn
@@ -49611,6 +49822,7 @@
 武器	ㆠㄨˋ ㄎㄧ˪	bú-khì	bú-khì
 武塔	ㆠㄨˋ ㄊㄚㆷ	Bú-thah	Bú-thah
 武士	ㆠㄨˋ ㄙㄨ˫	bú-sū	bú-sū
+武士刀	ㆠㄨˋ ㄙㄨ˫ ㄉㄛ	bú-sū-to	bú-sū-to
 武士林	ㆠㄨˋ ㄙㄨ˫ ㄋㄚˊ	Bú-sū-nâ	Bú-sū-nâ
 武夷山	ㆠㄨˋ ㄧˊ ㄙㄨㆩ	Bú-î-suann	Bú-î-soaⁿ
 武夷茶	ㆠㄨˋ ㄧˊ ㄉㆤˊ	bú-î-tê	bú-î-tê
@@ -49622,6 +49834,7 @@
 武打	ㆠㄨˋ ㄉㆩˋ	bú-tánn	bú-táⁿ
 武斷	ㆠㄨˋ ㄉㄨㄢ˪	bú-tuàn	bú-toàn
 武旁	ㆠㄨˋ ㄅㄧㄥˊ	bú-pîng	bú-pêng
+武旦	ㆠㄨˋ ㄉㄨㆩ˪	bú-tuànn	bú-tòaⁿ
 武昌	ㆠㄨˋ ㄑㄧㆲ	Bú-tshiong	Bú-chhiong
 武朥灣	ㆠㄨˋ ㄌㄠˊ ㄨㄢ	bú-lâu-uan	bú-lâu-oan
 武林	ㆠㄨˋ ㄌㄧㆬˊ	bú-lîm	bú-lîm
@@ -49982,6 +50195,8 @@
 歹慣勢	ㄆㆮˋ ㄍㄨㄢ˪ ㄒㄧ˪	pháinn-kuàn-sì	pháiⁿ-koàn-sì
 歹戲	ㄆㄞˋ ㄏㄧ˪	phái-hì	phái-hì
 歹戲	ㄆㆮˋ ㄏㄧ˪	pháinn-hì	pháiⁿ-hì
+歹戲拖棚	ㄆㄞˋ ㄏㄧ˪ ㄊㄨㄚ ㄅㆪˊ	phái-hì-thua-pînn	phái-hì-thoa-pîⁿ
+歹戲拖棚	ㄆㆮˋ ㄏㄧ˪ ㄊㄨㄚ ㄅㆥˊ	pháinn-hì-thua-pênn	pháiⁿ-hì-thoa-pêⁿ
 歹所行	ㄆㄞˋ ㄙㆦˋ ㄍㄧㆩˊ	phái-sóo-kiânn	phái-só͘-kiâⁿ
 歹所行	ㄆㆮˋ ㄙㆦˋ ㄍㄧㆩˊ	pháinn-sóo-kiânn	pháiⁿ-só͘-kiâⁿ
 歹手勢	ㄆㄞˋ ㄑㄧㄨˋ ㄙㆤ˪	phái-tshiú-sè	phái-chhiú-sè
@@ -50106,6 +50321,7 @@
 歹看相	ㄆㆮˋ ㄎㄨㆩ˪ ㄒㄧㆫ˪	pháinn-khuànn-siùnn	pháiⁿ-khòaⁿ-siùⁿ
 歹看面	ㄆㄞˋ ㄎㄨㆩ˪ ㆠㄧㄣ˫	phái-khuànn-bīn	phái-khòaⁿ-bīn
 歹看面	ㄆㆮˋ ㄎㄨㆩ˪ ㆠㄧㄣ˫	pháinn-khuànn-bīn	pháiⁿ-khòaⁿ-bīn
+歹看頭	ㄆㆮˋ ㄎㄨㆩ˪ ㄊㄠˊ	pháinn-khuànn-thâu	pháiⁿ-khòaⁿ-thâu
 歹睏	ㄆㄞˋ ㄎㄨㄣ˪	phái-khùn	phái-khùn
 歹睏	ㄆㆮˋ ㄎㄨㄣ˪	pháinn-khùn	pháiⁿ-khùn
 歹神氣	ㄆㄞˋ ㄒㄧㄣˊ ㄎㄧ˪	phái-sîn-khì	phái-sîn-khì
@@ -50166,6 +50382,7 @@
 歹蟲	ㄆㆮˋ ㄊㄤˊ	pháinn-thâng	pháiⁿ-thâng
 歹行	ㄆㄞˋ ㄍㄧㆩˊ	phái-kiânn	phái-kiâⁿ
 歹行	ㄆㆮˋ ㄍㄧㆩˊ	pháinn-kiânn	pháiⁿ-kiâⁿ
+歹衝衝	ㄆㄞˋ ㄑㄧㄥ˪ ㄑㄧㄥ˪	phái-tshìng-tshìng	phái-chhèng-chhèng
 歹衝衝	ㄆㆮˋ ㄑㄧㄥ˪ ㄑㄧㄥ˪	pháinn-tshìng-tshìng	pháiⁿ-chhèng-chhèng
 歹規矩	ㄆㄞˋ ㄍㄨㄧ ㄍㄨˋ	phái-kui-kú	phái-kui-kú
 歹規矩	ㄆㆮˋ ㄍㄨㄧ ㄍㄧˋ	pháinn-kui-kí	pháiⁿ-kui-kí
@@ -50300,6 +50517,8 @@
 死囡仔䖙	ㄒㄧˋ ㆣㄧㄣˋ ㄚˋ ㄊㆤ	sí-gín-á-the	sí-gín-á-the
 死囡仔䖙	ㄒㄧˋ ㆣㄧㄣˋ ㄚˋ ㄊㆥ	sí-gín-á-thenn	sí-gín-á-theⁿ
 死囡仔撐	ㄒㄧˋ ㆣㄧㄣˋ ㄚˋ ㄊㆤ	sí-gín-á-the	sí-gín-á-the
+死囡仔災	ㄒㄧˋ ㆣㄧㄣˋ ㄚˋ ㄗㆤ	sí-gín-á-tse	sí-gín-á-che
+死囡仔胎	ㄒㄧˋ ㆣㄧㄣˋ ㄚˋ ㄊㆤ	sí-gín-á-the	sí-gín-á-the
 死囡仔脯	ㄒㄧˋ ㆣㄧㄣˋ ㄚˋ ㄅㆦˋ	sí-gín-á-póo	sí-gín-á-pó͘
 死地	ㄒㄧˋ ㄉㄨㆤ˫	sí-tuē	sí-tōe
 死地	ㄒㄧˋ ㄉㆤ˫	sí-tē	sí-tē
@@ -50350,6 +50569,7 @@
 死灰復燃	ㄒㄧˋ ㄏㆤ ㄏㆦㆻ̇ ㄌㄧㄢˊ	sí-he-ho̍k-liân	sí-he-ho̍k-liân
 死灰復燃	ㄒㄧˋ ㄏㆤ ㄏㆦㆻ̇ ㆢㄧㄢˊ	sí-he-ho̍k-jiân	sí-he-ho̍k-jiân
 死炭	ㄒㄧˋ ㄊㄨㆩ˪	sí-thuànn	sí-thòaⁿ
+死炸	ㄒㄧˋ ㄗㄨㆩ˪	sí-tsuànn	sí-chòaⁿ
 死無人	ㄒㄧˋ ㆠㄛˊ ㄌㄤˊ	sí-bô-lâng	sí-bô-lâng
 死煞	ㄒㄧˋ ㄙㄨㄚㆷ	sí-suah	sí-soah
 死犯	ㄒㄧˋ ㄏㄨㄢ˫	sí-huān	sí-hoān
@@ -50571,6 +50791,7 @@
 毋信聖	ㆬ˫ ㄒㄧㄣ˪ ㄒㄧㆩ˪	m̄ sìn siànn	m̄ sìn siàⁿ
 毋值	ㆬ˫ ㄉㄚㆵ̇	m̄-ta̍t	m̄-ta̍t
 毋值三仙錢	ㆬ˫ ㄉㄚㆵ̇ ㄙㆩ ㄒㄧㄢˋ ㄐㆪˊ	m̄-ta̍t sann-sián tsînn	m̄-ta̍t saⁿ-sián chîⁿ
+毋值著	ㆬ˫ ㄉㄚㆵ̇ ㄉㄧㄛㆷ̇	m̄-ta̍t-tio̍h	m̄-ta̍t-tio̍h
 毋免	ㆬ˫ ㆠㄧㄢˋ	m̄-bián	m̄-bián
 毋免講	ㆬ˫ ㆠㄧㄢˋ ㄍㆲˋ	m̄-bián kóng	m̄-bián kóng
 毋免驚	ㆬ˫ ㆠㄧㄢˋ ㄍㄧㆩ	m̄-bián kiann	m̄-bián kiaⁿ
@@ -50639,7 +50860,7 @@
 毋放煞	ㆬ˫ ㄅㄤ˪ ㄙㄨㄚㆷ	m̄ pàng suah	m̄ pàng soah
 毋敢	ㆬ˫ ㄍㆩˋ	m̄ kánn	m̄ káⁿ
 毋敢數想	ㆬ˫ ㄍㆩˋ ㄒㄧㄠ˪ ㄒㄧㆫ˫	m̄ kánn siàu-siūnn	m̄ káⁿ siàu-siūⁿ
-毋敢當	ㆬ˫ ㄍㆩˋ ㄉㆲ	m̄- kánn-tong	m̄- káⁿ-tong
+毋敢當	ㆬ˫ ㄍㆩˋ ㄉㆲ	m̄-kánn-tong	m̄-káⁿ-tong
 毋是	ㆬ˫ ㄐㄧ˫	m̄ tsī	m̄ chī
 毋是	ㆬ˫ ㄒㄧ˫	m̄ sī	m̄ sī
 毋是勢	ㆬ˫ ㄒㄧ˫ ㄙㆤ˪	m̄-sī-sè	m̄-sī-sè
@@ -50673,7 +50894,7 @@
 毋知好歹	ㆬ˫ ㄗㄞ ㄏㄛˋ ㄆㆮˋ	m̄ tsai hó-pháinn	m̄ chai hó-pháiⁿ
 毋知影	ㆬ˫ ㄗㄞ ㄧㆩˋ	m̄ tsai-iánn	m̄ chai-iáⁿ
 毋知死	ㆬ˫ ㄗㄞ ㄒㄧˋ	m̄-tsai-sí	m̄-chai-sí
-毋知死活	ㆬ˫ ㄗㄞ ㄒㄧˋ ㄨㄚㆷ̇	m̄ tsai sí-ua̍h	m̄ chai sí-oa̍h
+毋知死活	ㆬ˫ ㄗㄞ ㄒㄧˋ ㄨㄚㆷ̇	m̄-tsai-sí-ua̍h	m̄-chai-sí-oa̍h
 毋知民國幾年	ㆬ˫ ㄗㄞ ㆠㄧㄣˊ ㄍㆦㆻ ㄍㄨㄧˋ ㄋㄧˊ	m̄ tsai Bîn-kok kuí-nî	m̄ chai Bîn-kok kúi-nî
 毋知熊抑虎	ㆬ˫ ㄗㄞ ㄏㄧㆬˊ ㄧㄚㆷ̇ ㄏㆦˋ	m̄ tsai hîm ia̍h hóo	m̄ chai hîm ia̍h hó͘
 毋知芳臭	ㆬ˫ ㄗㄞ ㄆㄤ ㄘㄠ˪	m̄ tsai phang-tshàu	m̄ chai phang-chhàu
@@ -50681,7 +50902,7 @@
 毋知講啥	ㆬ˫ ㄗㄞ ㄍㆲˋ ㄒㄧㆩˋ	m̄ tsai kóng siánn	m̄ chai kóng siáⁿ
 毋知變竅	ㆬ˫ ㄗㄞ ㄅㄧㄢ˪ ㄎㄧㄠ˪	m̄ tsai piàn-khiàu	m̄ chai piàn-khiàu
 毋知起倒	ㆬ˫ ㄗㄞ ㄎㄧˋ ㄉㄛˋ	m̄ tsai khí-tó	m̄ chai khí-tó
-毋知輕重	ㆬ˫ ㄗㄞ ㄎㄧㄣ ㄉㄤ˫	m̄ tsai khin-tāng	m̄ chai khin-tāng
+毋知輕重	ㆬ˫ ㄗㄞ ㄎㄧㄣ ㄉㄤ˫	m̄-tsai-khin-tāng	m̄-chai-khin-tāng
 毋知進退	ㆬ˫ ㄗㄞ ㄐㄧㄣ˪ ㄊㆤ˪	m̄ tsai tsìn-thè	m̄ chai chìn-thè
 毋知進退	ㆬㆵ ㄙㄞ ㄐㄧㄣ˪ ㄊㆤ˪	mt-sai tsìn-thè	mt-sai chìn-thè
 毋知頭天	ㆬ˫ ㄗㄞ ㄊㄠˊ ㄊㆪ	m̄ tsai thâu thinn	m̄ chai thâu thiⁿ
@@ -51424,8 +51645,10 @@
 水拹仔	ㄗㄨㄧˋ ㄏㄧㄚㆴ̇ ㄚˋ	tsuí-hia̍p-á	chúi-hia̍p-á
 水按圳行	ㄗㄨㄧˋ ㄢ˪ ㄗㄨㄣ˪ ㄍㄧㆩˊ	tsuí àn tsùn kiânn	chúi àn chùn kiâⁿ
 水挾仔	ㄗㄨㄧˋ ㄏㄧㄚㆴ̇ ㄚˋ	tsuí-hia̍p-á	chúi-hia̍p-á
+水捘	ㄗㄨㄧˋ ㄗㄨㄣ˫	tsuí-tsūn	chúi-chūn
 水捘仔	ㄗㄨㄧˋ ㄗㄨㄣ˫ ㄚˋ	tsuí-tsūn-á	chúi-chūn-á
 水捘仔頭	ㄗㄨㄧˋ ㄗㄨㄣ˫ ㄚˋ ㄊㄠˊ	tsuí-tsūn-á-thâu	chúi-chūn-á-thâu
+水捘頭	ㄗㄨㄧˋ ㄗㄨㄣ˫ ㄊㄠˊ	tsuí-tsūn-thâu	chúi-chūn-thâu
 水捽仔	ㄗㄨㄧˋ ㄗㄨㆵ̇ ㄚˋ	tsuí-tsu̍t-á	chúi-chu̍t-á
 水揬	ㄗㄨㄧˋ ㄉㄨㆷ̇	tsuí-tu̍h	chúi-tu̍h
 水撰頭	ㄗㄨㄧˋ ㄗㄨㄢ˫ ㄊㄠˊ	tsuí-tsuān-thâu	chúi-choān-thâu
@@ -51513,6 +51736,7 @@
 水泱	ㄗㄨㄧˋ ㄧㆩ	tsuí-iann	chúi-iaⁿ
 水洗	ㄗㄨㄧˋ ㄙㆤˋ	tsuí-sé	chúi-sé
 水洘	ㄗㄨㄧˋ ㄎㄛˋ	tsuí-khó	chúi-khó
+水流	ㄗㄨㄧˋ ㄌㄠˊ	tsuí-lâu	chúi-lâu
 水流	ㄗㄨㄧˋ ㄌㄧㄨˊ	tsuí-liû	chúi-liû
 水流屍	ㄗㄨㄧˋ ㄌㄠˊ ㄒㄧ	tsuí-lâu-si	chúi-lâu-si
 水流柯	ㄗㄨㄧˋ ㄌㄠˊ ㄎㄛ	tsuí-lâu-kho	chúi-lâu-kho
@@ -51531,7 +51755,8 @@
 水湧	ㄗㄨㄧˋ ㄧㄥˋ	tsuí-íng	chúi-éng
 水湳	ㄗㄨㄧˋ ㄌㆰ˪	tsuí-làm	chúi-làm
 水源	ㄗㄨㄧˋ ㆣㄨㄢˊ	tsuí-guân	chúi-goân
-水源地	ㄗㄨㄧˋ ㆣㄨㄢˊ ㄉㄨㆤ˫	Tsuí-guân-tuē	Chúi-goân-tōe
+水源地	ㄗㄨㄧˋ ㆣㄨㄢˊ ㄉㄨㆤ˫	tsuí-guân-tuē	chúi-goân-tōe
+水源地	ㄗㄨㄧˋ ㆣㄨㄢˊ ㄉㆤ˫	tsuí-guân-tē	chúi-goân-tē
 水源快速道路	ㄗㄨㄧˋ ㆣㄨㄢˊ ㄎㄨㄞ˪ ㄙㆦㆻ ㄉㄛ˫ ㄌㆦ˫	Tsuí-guân Khuài-sok Tō-lōo	Chúi-goân Khoài-sok Tō-lō͘
 水源街	ㄗㄨㄧˋ ㆣㄨㄢˊ ㄍㆤ	Tsuí-guân-ke	Chúi-goân-ke
 水源路	ㄗㄨㄧˋ ㆣㄨㄢˊ ㄌㆦ˫	Tsuí-guân-lōo	Chúi-goân-lō͘
@@ -51973,6 +52198,7 @@
 汗流屑滴	ㄍㄨㆩ˫ ㄌㄠˊ ㄙㄚㆴ ㄉㄧㆷ	kuānn lâu sap tih	kōaⁿ lâu sap tih
 汗流汁滴	ㄍㄨㆩ˫ ㄌㄠˊ ㄐㄧㄚㆴ ㄉㄧㆷ	kuānn-lâu-tsiap-tih	kōaⁿ-lâu-chiap-tih
 汗流汁滴	ㄍㄨㆩ˫ ㄌㄠˊ ㄗㄚㆴ ㄉㄧㆷ	kuānn-lâu-tsap-tih	kōaⁿ-lâu-chap-tih
+汗流沓滴	ㄍㄨㆩ˫ ㄌㄠˊ ㄉㄚㆴ̇ ㄉㄧㆷ	kuānn-lâu-ta̍p-tih	kōaⁿ-lâu-ta̍p-tih
 汗流浹背	ㄏㄢ˫ ㄌㄧㄨˊ ㄍㄧㄚㆴ ㄅㄨㆤ˫	hān-lîu-kiap-puē	hān-liû-kiap-pōe
 汗液	ㄍㄨㆩ˫ ㄒㄧㄛㆷ̇	kuānn-sio̍h	kōaⁿ-sio̍h
 汗溼	ㄍㄨㆩ˫ ㄒㄧㆴ	kuānn-sip	kōaⁿ-sip
@@ -52077,6 +52303,7 @@
 汰	ㄊㄨㄚ˫	thuā	thōa
 汰去	ㄊㄞ˪ ㄎㄧ˪	thài-khì	thài-khì
 汰去	ㄊㄞ˪ ㄎㄨ˪	thài-khù	thài-khù
+汰喙	ㄊㄨㄚ˫ ㄘㄨㄧ˪	thuā-tshuì	thōa-chhùi
 汰嘴	ㄊㄨㄚ˫ ㄘㄨㄧ˪	thuā-tshuì	thōa-chhùi
 汰歹	ㄊㄨㄚ˫ ㄆㆮˋ	thuā-pháinn	thōa-pháiⁿ
 汰歹去	ㄊㄨㄚ˫ ㄆㆮˋ ㄎㄧ˙	thuā-pháinn--khì	thōa-pháiⁿ--khì
@@ -52288,7 +52515,7 @@
 沙岸	ㄙㄨㄚ ㄏㄨㆩ˫	sua-huānn	soa-hōaⁿ
 沙岸	ㄙㄨㄚ ㆣㄢ˫	sua-gān	soa-gān
 沙崙	ㄙㄨㄚ ㄌㄨㄣ˫	Sua-lūn	Soa-lūn
-沙崙仔	ㄙㄨㄚ ㄌㄨㄣ˫ ㄚˋ	Sua-lūn-á	Soa-lūn-á
+沙崙仔	ㄙㄨㄚ ㄌㄨㄣ˫ ㄚˋ	sua-lūn-á	soa-lūn-á
 沙崙國小	ㄙㄨㄚ ㄌㄨㄣ˫ ㄍㆦㆻ ㄒㄧㄛˋ	Sua-lūn Kok-sió	Soa-lūn Kok-sió
 沙崙線	ㄙㄨㄚ ㄌㄨㄣ˫ ㄙㄨㆩ˪	Sua-lūn-suànn	Soa-lūn-sòaⁿ
 沙崙路	ㄙㄨㄚ ㄌㄨㄣ˫ ㄌㆦ˫	Sua-lūn-lōo	Soa-lūn-lō͘
@@ -52588,6 +52815,7 @@
 治枵	ㄉㄧ˫ ㄧㄠ	tī-iau	tī-iau
 治標	ㄉㄧ˫ ㄆㄧㄠ	tī-phiau	tī-phiau
 治權	ㄉㄧ˫ ㄍㄨㄢˊ	tī-kuân	tī-koân
+治權	ㄉㄧ˫ ㄎㄨㄢˊ	tī-khuân	tī-khoân
 治死	ㄉㄧ˫ ㄒㄧ˙	tī--sí	tī--sí
 治民	ㄉㄧ˫ ㆠㄧㄣˊ	tī-bîn	tī-bîn
 治水	ㄉㄧ˫ ㄗㄨㄧˋ	tī-tsuí	tī-chúi
@@ -53517,6 +53745,7 @@
 浮洲仔	ㄆㄨˊ ㄐㄧㄨ ㄚˋ	Phû-tsiu-á	Phû-chiu-á
 浮洲橋	ㄆㄨˊ ㄐㄧㄨ ㄍㄧㄛˊ	Phû-tsiu-kiô	Phû-chiu-kiô
 浮浪貢	ㄆㄨˊ ㄌㆲ˫ ㄍㆲ˪	phû-lōng-kòng	phû-lōng-kòng
+浮浪貢的	ㄆㄨˊ ㄌㆲ˫ ㄍㆲ˪ ㆤ˙	phû-lōng-kòng--ê	phû-lōng-kòng--ê
 浮浮沖	ㄆㄨˊ ㄆㄨˊ ㄑㄧㄥ˪	phû-phû-tshìng	phû-phû-chhèng
 浮海石	ㄆㄨˊ ㄏㄞˋ ㄐㄧㄛㆷ̇	phû-hái-tsio̍h	phû-hái-chio̍h
 浮游	ㄆㄨˊ ㄧㄨˊ	phû-iû	phû-iû
@@ -53794,6 +54023,7 @@
 海蝕洞	ㄏㄞˋ ㄒㄧㆵ̇ ㄉㆲ˫	hái-si̍t-tōng	hái-si̍t-tōng
 海蝤	ㄏㄞˋ ㄧㄨˊ	hái-iû	hái-iû
 海螵蛸	ㄏㄞˋ ㄆㄧㄠ ㄙㄠ	hái-phiau-sau	hái-phiau-sau
+海螺	ㄏㄞˋ ㄌㆤˊ	hái-lê	hái-lê
 海螺仔風	ㄏㄞˋ ㄌㆤˊ ㄚˋ ㄏㆲ	hái-lê-á-hong	hái-lê-á-hong
 海蟉蠽	ㄏㄞˋ ㄍㄚ ㄗㄨㄚㆷ̇	hái-ka-tsua̍h	hái-ka-choa̍h
 海蟞	ㄏㄞˋ ㄅㄧㄚㆷ	hái-piah	hái-piah
@@ -53880,6 +54110,7 @@
 浸柿	ㄐㄧㆬ˪ ㄎㄧ˫	tsìm-khī	chìm-khī
 浸柿仔	ㄐㄧㆬ˪ ㄎㄧ˫ ㄚˋ	tsìm-khī-á	chìm-khī-á
 浸死	ㄐㄧㆬ˪ ㄒㄧˋ	tsìm-sí	chìm-sí
+浸水	ㄐㄧㆬ˪ ㄗㄨㄧˋ	tsìm-tsuí	chìm-chúi
 浸水式教學	ㄐㄧㆬ˪ ㄗㄨㄧˋ ㄒㄧㆻ ㄍㄠ˪ ㄏㄚㆻ̇	tsìm-tsuí-sik kàu-ha̍k	chìm-chúi-sek kàu-ha̍k
 浸水式教育	ㄐㄧㆬ˪ ㄗㄨㄧˋ ㄒㄧㆻ ㄍㄠ˪ ㄧㆦㆻ̇	tsìm-tsuí-sik kàu-io̍k	chìm-chúi-sek kàu-io̍k
 浸水桶	ㄐㄧㆬ˪ ㄗㄨㄧˋ ㄊㄤˋ	tsìm-tsuí-tháng	chìm-chúi-tháng
@@ -54043,6 +54274,7 @@
 涼台	ㄌㄧㄤˊ ㄉㄞˊ	liâng-tâi	liâng-tâi
 涼帽	ㄌㄧㄤˊ ㆠㄛ˫	liâng-bō	liâng-bō
 涼棚	ㄌㄧㄤˊ ㄅㆥˊ	liâng-pênn	liâng-pêⁿ
+涼椅	ㄌㄧㄤˊ ㄧˋ	liâng-í	liâng-í
 涼水	ㄌㄧㄤˊ ㄗㄨㄧˋ	liâng-tsuí	liâng-chúi
 涼水珠仔	ㄌㄧㄤˊ ㄗㄨㄧˋ ㄗㄨ ㄚˋ	liâng-tsuí-tsu-á	liâng-chúi-chu-á
 涼沙丸	ㄌㄧㄤˊ ㄙㆤ ㄨㄢˊ	liâng-se-uân	liâng-se-oân
@@ -55018,6 +55250,7 @@
 溺	ㄌㄧㆻ̇	li̍k	le̍k
 溺愛	ㄌㄧㆻ̇ ㄞ˪	li̍k-ài	le̍k-ài
 溼	ㄒㄧㆴ	sip	sip
+溼一下	ㄒㄧㆴ ㄐㄧㆵ̇ ㆤ˙	sip--tsi̍t-ê	sip--chi̍t-ê
 溼地	ㄒㄧㆴ ㄉㄨㆤ˫	sip-tuē	sip-tōe
 溼地	ㄒㄧㆴ ㄉㆤ˫	sip-tē	sip-tē
 溼度	ㄒㄧㆴ ㄉㆦ˫	sip-tōo	sip-tō͘
@@ -55032,12 +55265,14 @@
 滄桑	ㄘㆲ ㄙㆲ	tshong-song	chhong-song
 滅	ㆠㄧㄚㆵ̇	bia̍t	bia̍t
 滅亡	ㆠㄧㄚㆵ̇ ㆠㆲˊ	bia̍t-bông	bia̍t-bông
+滅口	ㆠㄧㄚㆵ̇ ㄎㄠˋ	bia̍t-kháu	bia̍t-kháu
 滅口	ㆠㄧㄚㆵ̇ ㄎㄧㄛˋ	bia̍t-khió	bia̍t-khió
 滅火	ㆠㄧㄚㆵ̇ ㄏㄨㆤˋ	bia̍t-hué	bia̍t-hóe
 滅火	ㆠㄧㄚㆵ̇ ㄏㆤˋ	bia̍t-hé	bia̍t-hé
 滅火器	ㆠㄧㄚㆵ̇ ㄏㄨㆤˋ ㄎㄧ˪	bia̍t-hué-khì	bia̍t-hóe-khì
 滅火器	ㆠㄧㄚㆵ̇ ㄏㆤˋ ㄎㄧ˪	bia̍t-hé-khì	bia̍t-hé-khì
 滅無	ㆠㄧㄚㆵ̇ ㆠㄛˊ	bia̍t-bô	bia̍t-bô
+滅種	ㆠㄧㄚㆵ̇ ㄐㄧㄥˋ	bia̍t-tsíng	bia̍t-chéng
 滅絕	ㆠㄧㄚㆵ̇ ㄗㄨㄚㆵ̇	bia̍t-tsua̍t	bia̍t-choa̍t
 滅門血案	ㆠㄧㄚㆵ̇ ㄇㆭˊ ㄏㄧㄚㆵ ㄢ˪	bia̍t-mn̂g-hiat-àn	bia̍t-mn̂g-hiat-àn
 滇	ㄉㄧㄢ	tian	tian
@@ -55191,6 +55426,7 @@
 滾耍笑	ㄍㄨㄣˋ ㄙㆭˋ ㄑㄧㄛ˪	kún-sńg-tshiò	kún-sńg-chhiò
 滾落	ㄍㄨㄣˋ ㄌㄛㆷ̇	kún-lo̍h	kún-lo̍h
 滾藥水	ㄍㄨㄣˋ ㄧㄛㆷ̇ ㄗㄨㄧˋ	kún-io̍h-tsuí	kún-io̍h-chúi
+滾蛟躘	ㄍㄨㄣˋ ㄍㄠ ㄌㄧㆲ˪	kún-kau-liòng	kún-kau-liòng
 滾蛟龍	ㄍㄨㄣˋ ㄍㄚˋ ㄌㄧㆲˊ	kún-ká-liông	kún-ká-liông
 滾蛟龍	ㄍㄨㄣˋ ㄍㄠ ㄌㄧㄥˊ	kún-kau-lîng	kún-kau-lêng
 滾蛟龍	ㄍㄨㄣˋ ㄍㄠ ㄌㄧㆲˊ	Kún-kau-liông	Kún-kau-liông
@@ -55213,6 +55449,7 @@
 滿出來	ㄇㄨㄚˋ ㄘㄨㆵ ㄌㄞˊ	muá-tshut-lâi	móa-chhut-lâi
 滿出來	ㆠㄨㄢˋ ㄘㄨㆵ ㄌㄞˊ	buán-tshut-lâi	boán-chhut-lâi
 滿分	ㄇㄨㄚˋ ㄏㄨㄣ	muá-hun	móa-hun
+滿分	ㆠㄨㄢˋ ㄏㄨㄣ	buán-hun	boán-hun
 滿台	ㆠㄨㄢˋ ㄉㄞˊ	buán-tâi	boán-tâi
 滿員	ㆠㄨㄢˋ ㄨㄢˊ	buán-uân	boán-oân
 滿四山	ㄇㄨㄚˋ ㄒㄧ˪ ㄙㄨㆩ	muá-sì-suann	móa-sì-soaⁿ
@@ -55253,6 +55490,8 @@
 滿月	ㄇㄨㄚˋ ㆣㄨㆤ˫	muá-guē	móa-gōe
 滿月	ㄇㄨㄚˋ ㆣㄨㆤㆷ̇	muá-gue̍h	móa-goe̍h
 滿月	ㄇㄨㄚˋ ㆣㆤㆷ̇	muá-ge̍h	móa-ge̍h
+滿月酒	ㄇㄨㄚˋ ㆣㄨㆤㆷ̇ ㄐㄧㄨˋ	muá-gue̍h-tsiú	móa-goe̍h-chiú
+滿月酒	ㄇㄨㄚˋ ㆣㆤㆷ̇ ㄐㄧㄨˋ	muá-ge̍h-tsiú	móa-ge̍h-chiú
 滿期	ㆠㄨㄢˋ ㄍㄧˊ	buán-kî	boán-kî
 滿洋直蓋	ㄇㄨㄚˋ ㄧㆫˊ ㄉㄧㆵ̇ ㄍㄞ˪	muá-iûnn-ti̍t-kài	móa-iûⁿ-ti̍t-kài
 滿洲	ㆠㄨㄢˋ ㄐㄧㄨ	Buán-tsiu	Boán-chiu
@@ -55367,6 +55606,8 @@
 漉溝糜仔	ㄌㆦㆻ̇ ㄍㆦ ㆠㆤˊ ㄚˋ	lo̍k-koo-bê-á	lo̍k-ko͘-bê-á
 漉漉茶	ㄌㆦㆻ̇ ㄌㆦㆻ̇ ㄉㆤˊ	lo̍k-lo̍k-tê	lo̍k-lo̍k-tê
 漉糊仔糜	ㄌㆦㆻ̇ ㄍㆦˊ ㄚˋ ㄇㄨㄞˊ	lo̍k-kôo-á-muâi	lo̍k-kô͘-á-moâi
+漉糊仔糜	ㄌㆦㆻ̇ ㄍㆦˊ ㄚˋ ㄇㄨㆤˊ	lo̍k-kôo-á-muê	lo̍k-kô͘-á-môe
+漉糊仔糜	ㄌㆦㆻ̇ ㄍㆦˊ ㄚˋ ㆠㆤˊ	lo̍k-kôo-á-bê	lo̍k-kô͘-á-bê
 漉糊糜	ㄌㆦㆻ ㄍㆦˊ ㄇㄨㆤˊ	lok-kôo-muê	lok-kô͘-môe
 漉糊糜	ㄌㆦㆻ̇ ㄍㆦˊ ㄇㄨㄞˊ	lo̍k-kôo-muâi	lo̍k-kô͘-moâi
 漉糊糜	ㄌㆦㆻ̇ ㄍㆦˊ ㄇㄨㆤˊ	lo̍k-kôo-muê	lo̍k-kô͘-môe
@@ -55601,6 +55842,7 @@
 漲停價	ㄉㄧㆫ˪ ㄊㄧㄥˊ ㄍㆤ˪	tiùnn-thîng-kè	tiùⁿ-thêng-kè
 漲停盤	ㄉㄧㆫ˪ ㄊㄧㄥˊ ㄅㄨㆩˊ	tiùnn-thîng-puânn	tiùⁿ-thêng-pôaⁿ
 漲停盤鎖起來	ㄉㄧㆫ˪ ㄊㄧㄥˊ ㄅㄨㆩˊ ㄙㄛˋ ㄎㄧ˙ ㄌㄞ˙	tiùnn-thîng-puânn só--khí-lâi	tiùⁿ-thêng-pôaⁿ só--khí-lâi
+漲價	ㄉㄧㆫ˪ ㄍㆤ˪	tiùnn-kè	tiùⁿ-kè
 漲出來	ㄉㄧㆲ˪ ㄘㄨㆵ̇ ㄌㄞ˙	tiòng--tshut-lâi	tiòng--chhut-lâi
 漲勢	ㄉㄧㆲ˪ ㄒㄧ˪	tiòng-sì	tiòng-sì
 漲勢	ㄉㄧㆲ˪ ㄙㆤ˪	tiòng-sè	tiòng-sè
@@ -55764,6 +56006,7 @@
 澍尿	ㄘㄨ˫ ㆢㄧㄛ˫	tshū jiō	chhū jiō
 澍芳水	ㄘㄨ˫ ㄆㄤ ㄗㄨㄧˋ	tshū phang-tsuí	chhū phang-chúi
 澎	ㄆㆥˊ	phênn	phêⁿ
+澎	ㄆㆪˊ	phînn	phîⁿ
 澎南國中	ㄆㆪˊ ㄌㆰˊ ㄍㆦㆻ ㄉㄧㆲ	Phînn-lâm-kok-tiong	Phîⁿ-lâm-kok-tiong
 澎湃	ㄆㆲ ㄅㄞ˪	phong-pài	phong-pài
 澎湖	ㄆㆥˊ ㆦˊ	Phênn-ôo	Phêⁿ-ô͘
@@ -55879,6 +56122,7 @@
 激死鯪鯉	ㄍㄧㆻ ㄒㄧˋ ㄌㄚˊ ㄌㄧˋ	kik sí-lâ-lí	kek sí-lâ-lí
 激氣	ㄍㄧㆻ ㄎㄧ˪	kik-khì	kek-khì
 激氣	ㄍㄧㆻ ㄎㄨㄧ˪	kik-khuì	kek-khùi
+激氣口	ㄍㄧㆻ ㄎㄨㄧ˪ ㄎㄠˋ	kik-khuì-kháu	kek-khùi-kháu
 激氣口	ㄍㄧㆻ ㄎㄨㄧ˪ ㄎㄠ˪	kik-khuì-khàu	kek-khùi-khàu
 激氣頭	ㄍㄧㆻ ㄎㄨㄧ˪ ㄊㄠˊ	kik-khuì-thâu	kek-khùi-thâu
 激水	ㄍㄧㆻ ㄗㄨㄧˋ	kik-tsuí	kek-chúi
@@ -55904,6 +56148,7 @@
 激空	ㄍㄧㆻ ㄎㄤ	kik-khang	kek-khang
 激空氣	ㄍㄧㆻ ㄎㄤ ㄎㄨㄧ˪	kik-khang-khuì	kek-khang-khùi
 激算	ㄍㄧㆻ ㄙㆭ˪	kik-sǹg	kek-sǹg
+激素	ㄍㄧㆻ ㄙㆦ˪	kik-sòo	kek-sò͘
 激素	ㄎㄧㆻ ㄙㆦ˪	khik-sòo	khek-sò͘
 激肝田	ㄍㄧㆻ ㄍㄢ ㄉㄧㄢˊ	kik-kan-tiân	kek-kan-tiân
 激腦	ㄍㄧㆻ ㄌㄛˋ	kik-ló	kek-ló
@@ -56836,6 +57081,7 @@
 為例	ㄨㄧ˫ ㄌㆤ˫	uī-lē	ūi-lē
 為候仙	ㄨㄧˊ ㄏㆦ˫ ㄒㄧㄢ	uî-hōo-sian	ûi-hō͘-sian
 為公	ㄨㄧ˫ ㄍㆲ	uī-kong	ūi-kong
+為啥物	ㄨㄧ˫ ㄒㄧㆩˋ ㄇㄧㆷ	uī-siánn-mih	ūi-siáⁿ-mih
 為啥物	ㄨㄧ˫ ㄒㄧㆩˋ ㄇㄧㆷ̇	uī-siánn-mi̍h	ūi-siáⁿ-mi̍h
 為學	ㄨㄧˊ ㄏㄚㆻ̇	uî-ha̍k	ûi-ha̍k
 為害	ㄨㄧˊ ㄏㄞ˫	uî-hāi	ûi-hāi
@@ -57564,6 +57810,7 @@
 無依無倚	ㆠㄛˊ ㄧ ㆠㄛˊ ㄨㄚˋ	bô-i-bô-uá	bô-i-bô-óa
 無便	ㆠㄛˊ ㄅㄧㄢ˫	bô-piān	bô-piān
 無俗	ㆠㄛˊ ㄒㄧㄛㆷ̇	bô-sio̍h	bô-sio̍h
+無信用	ㆠㄛˊ ㄒㄧㄣ˪ ㄧㆲ˫	bô sìn-iōng	bô sìn-iōng
 無信篤	ㆠㄛˊ ㄒㄧㄣ˪ ㄉㄠˋ	bô sìn-táu	bô sìn-táu
 無信道	ㆠㄛˊ ㄒㄧㄣ˪ ㄉㄠˋ	bô-sìn-táu	bô-sìn-táu
 無值代	ㆠㄛˊ ㄉㄧ˫ ㄉㄞ˫	bô-tī-tāi	bô-tī-tāi
@@ -57710,6 +57957,7 @@
 無天良	ㆠㄛˊ ㄊㄧㄢ ㄌㄧㄤˊ	bô-thian-liâng	bô-thian-liâng
 無天良	ㆠㄛˊ ㄊㄧㄢ ㄌㄧㆲˊ	bô-thian-liông	bô-thian-liông
 無奇不有	ㆠㄛˊ ㄍㄧˊ ㄅㄨㆵ ㄧㄨˋ	bô-kî-put-iú	bô-kî-put-iú
+無奇不有	ㆠㄨˊ ㄍㄧˊ ㄅㄨㆵ ㄧㄨˋ	bû-kî-put-iú	bû-kî-put-iú
 無奈	ㆠㄛˊ ㄋㄞ˫	bô-nāi	bô-nāi
 無奈何	ㆠㄛˊ ㄉㄚ ㄨㄚˊ	bô-ta-uâ	bô-ta-ôa
 無奈何	ㆠㄛˊ ㄉㄞ˫ ㄨㄚˊ	bô-tāi-uâ	bô-tāi-ôa
@@ -57762,6 +58010,8 @@
 無尾坑	ㆠㄛˊ ㆠㆤˋ ㄎㆪ	Bô-bé-khinn	Bô-bé-khiⁿ
 無尾巷	ㆠㄛˊ ㆠㄨㆤˋ ㄏㄤ˫	bô-bué-hāng	bô-bóe-hāng
 無尾巷	ㆠㄛˊ ㆠㆤˋ ㄏㄤ˫	bô-bé-hāng	bô-bé-hāng
+無尾梢	ㆠㄛˊ ㆠㄨㆤˋ ㄙㄠ	bô bué-sau	bô bóe-sau
+無尾梢	ㆠㄛˊ ㆠㆤˋ ㄙㄠ	bô bé-sau	bô bé-sau
 無尾港	ㆠㄛˊ ㆠㄨㆤˋ ㄍㄤˋ	bô-bué-káng	bô-bóe-káng
 無尾港	ㆠㄛˊ ㆠㆤˋ ㄍㄤˋ	bô-bé-káng	bô-bé-káng
 無尾熊	ㆠㄛˊ ㆠㄨㆤˋ ㄏㄧㆬˊ	bô-bué-hîm	bô-bóe-hîm
@@ -58649,6 +58899,7 @@
 煮食	ㄐㄧˋ ㄐㄧㄚㆷ̇	tsí-tsia̍h	chí-chia̍h
 煮食	ㄗㄨˋ ㄐㄧㄚㆷ̇	tsú-tsia̍h	chú-chia̍h
 煮食師傅	ㄐㄧˋ ㄐㄧㄚㆷ̇ ㄙㄞ ㄏㄨ˫	tsí-tsia̍h-sai-hū	chí-chia̍h-sai-hū
+煮食師傅	ㄗㄨˋ ㄐㄧㄚㆷ̇ ㄙㄞ ㄏㄨ˫	tsú-tsia̍h sai-hū	chú-chia̍h sai-hū
 煮食的	ㄐㄧˋ ㄐㄧㄚㆷ̇ ㆤˊ	tsí-tsia̍h-ê	chí-chia̍h-ê
 煮食的	ㄗㄨˋ ㄐㄧㄚ˫ ㆤ˙	tsú-tsiā--ê	chú-chiā--ê
 煮食裙仔	ㄗㄨˋ ㄐㄧㄚㆷ̇ ㄍㄨㄣˊ ㄚˋ	tsú-tsia̍h-kûn-á	chú-chia̍h-kûn-á
@@ -58661,6 +58912,7 @@
 煮飯的	ㄗㆨˋ ㄅㆭ˫ ㆤ˙	tsír-pn̄g--ê	chír-pn̄g--ê
 煮飯花	ㄐㄧˋ ㄅㆭ˫ ㄏㄨㆤ	tsí-pn̄g-hue	chí-pn̄g-hoe
 煮飯花	ㄗㄨˋ ㄅㆭ˫ ㄏㄨㆤ	tsú-pn̄g-hue	chú-pn̄g-hoe
+煮麵	ㄗㄨˋ ㄇㄧ˫	tsú mī	chú mī
 煴	ㄨㄣˋ	ún	ún
 煽	ㄒㄧㄢ˪	siàn	siàn
 煽動	ㄒㄧㄢ˪ ㄉㆲ˫	siàn-tōng	siàn-tōng
@@ -59158,6 +59410,7 @@
 燒番麥	ㄒㄧㄛ ㄏㄨㄢ ㆠㆤㆷ̇	sio-huan-be̍h	sio-hoan-be̍h
 燒空氣	ㄒㄧㄛ ㄎㆲ ㄎㄧ˪	sio-khong-khì	sio-khong-khì
 燒紙	ㄒㄧㄛ ㄗㄨㄚˋ	sio tsuá	sio chóa
+燒紙錢	ㄒㄧㄛ ㄗㄨㄚˋ ㄐㆪˊ	sio tsuá-tsînn	sio chóa-chîⁿ
 燒絳絳	ㄒㄧㄛ ㄍㆲ˪ ㄍㆲ˪	sio-kòng-kòng	sio-kòng-kòng
 燒罐	ㄒㄧㄛ ㄍㄨㄢ˪	sio-kuàn	sio-koàn
 燒肉	ㄒㄧㄛ ㆠㄚㆷ	sio-bah	sio-bah
@@ -59178,6 +59431,7 @@
 燒跤怪獸	ㄒㄧㄛ ㄎㄚ ㄍㄨㄞ˪ ㄒㄧㄨ˪	sio-kha kuài-siù	sio-kha koài-siù
 燒逝	ㄒㄧㄛ ㄗㄨㄚ˫	sio-tsuā	sio-chōa
 燒酒	ㄒㄧㄛ ㄐㄧㄨˋ	sio-tsiú	sio-chiú
+燒酒仙	ㄒㄧㄛ ㄐㄧㄨˋ ㄒㄧㄢ	sio-tsiú-sian	sio-chiú-sian
 燒酒厝	ㄒㄧㄛ ㄐㄧㄨˋ ㄘㄨ˙	sio-tsiú--tshù	sio-chiú--chhù
 燒酒窟仔	ㄒㄧㄛ ㄐㄧㄨˋ ㄎㄨㆵ ㄚˋ	sio-tsiú-khut-á	sio-chiú-khut-á
 燒酒螺	ㄒㄧㄛ ㄐㄧㄨˋ ㄌㆤˊ	sio-tsiú-lê	sio-chiú-lê
@@ -59185,6 +59439,8 @@
 燒酒雞	ㄒㄧㄛ ㄐㄧㄨˋ ㄍㄨㆤ	sio-tsiú-kue	sio-chiú-koe
 燒酒雞	ㄒㄧㄛ ㄐㄧㄨˋ ㄍㆤ	sio-tsiú-ke	sio-chiú-ke
 燒金	ㄒㄧㄛ ㄍㄧㆬ	sio-kim	sio-kim
+燒銀紙	ㄒㄧㄛ ㆣㄧㄣˊ ㄗㄨㄚˋ	sio gîn-tsuá	sio gîn-chóa
+燒銀紙	ㄒㄧㄛ ㆣㄨㄣˊ ㄗㄨㄚˋ	sio gûn-tsuá	sio gûn-chóa
 燒雞管	ㄒㄧㄛ ㄍㄨㆤ ㄍㆭˋ	sio-kue-kńg	sio-koe-kńg
 燒雞管	ㄒㄧㄛ ㄍㆤ ㄍㆭˋ	sio-ke-kńg	sio-ke-kńg
 燒雞胿	ㄒㄧㄛ ㄍㆤ ㄍㄨㄧ	sio-ke-kui	sio-ke-kui
@@ -59408,6 +59664,7 @@
 爛柱	ㄋㄨㄚ˫ ㄊㄧㄠ˫	nuā-thiāu	nōa-thiāu
 爛橐橐	ㄋㄨㄚ˫ ㄌㆦㆻ ㄌㆦㆻ	nuā-lok-lok	nōa-lok-lok
 爛溝仔糜	ㄋㄠ˫ ㄍㄠ ㄚˋ ㄇㄨㆤˊ	nāu kau-á muê	nāu kau-á môe
+爛溝仔糜	ㄋㄨㄚ˫ ㄍㄠ ㄚˋ ㄇㄨㆤˊ	nuā-kau-á-muê	nōa-kau-á-môe
 爛溝仔糜	ㄋㄨㄚ˫ ㄍㄠ ㄚˋ ㆠㆤˊ	nuā-kau-á-bê	nōa-kau-á-bê
 爛溝仔糜	ㄋㄨㄚ˫ ㄍㆦ ㄚˋ ㆠㄜˊ	nuā-koo-á-bêr	nōa-ko͘-á-bêr
 爛溝仔糜	ㄌㆦ˫ ㄍㄨㄞ ㄚˋ ㄇㄨㄞˊ	lōo-kuai-á-muâi	lō͘-koai-á-moâi
@@ -60037,6 +60294,7 @@
 特級	ㄉㄧㆻ̇ ㄍㄧㆴ	ti̍k-kip	te̍k-kip
 特色	ㄉㄧㆻ̇ ㄒㄧㆻ	ti̍k-sik	te̍k-sek
 特色產業	ㄉㄧㆻ̇ ㄒㄧㆻ ㄙㄢˋ ㆣㄧㄚㆴ̇	ti̍k-sik sán-gia̍p	te̍k-sek sán-gia̍p
+特製	ㄉㄧㆻ̇ ㄗㆤ˪	ti̍k-tsè	te̍k-chè
 特許	ㄉㄧㆻ̇ ㄏㄨˋ	ti̍k-hú	te̍k-hú
 特賣	ㄉㄧㆻ̇ ㆠㄨㆤ˫	ti̍k-buē	te̍k-bōe
 特賣	ㄉㄧㆻ̇ ㆠㆤ˫	ti̍k-bē	te̍k-bē
@@ -60389,6 +60647,7 @@
 狗綴屎	ㄍㄠˋ ㄉㆤ˪ ㄙㄞˋ	káu-tè-sái	káu-tè-sái
 狗綴路	ㄍㄠˋ ㄉㄨㆤ˪ ㄌㆦ˫	káu-tuè-lōo	káu-tòe-lō͘
 狗綴路	ㄍㄠˋ ㄉㆤ˪ ㄌㆦ˫	káu-tè-lōo	káu-tè-lō͘
+狗聲乞食調	ㄍㄠˋ ㄒㄧㆩ ㄎㄧㆵ ㄐㄧㄚㆷ̇ ㄉㄧㄠ˫	káu siann khit-tsia̍h tiāu	káu siaⁿ khit-chia̍h tiāu
 狗肉	ㄍㄠˋ ㆠㄚㆷ	káu-bah	káu-bah
 狗肉忌蔥	ㄍㄠˋ ㆠㄚㆷ ㄍㄧ˫ ㄘㄤ	káu-bah kī tshang	káu-bah kī chhang
 狗肉數	ㄍㄠˋ ㆠㄚㆷ ㄒㄧㄠ˪	káu-bah-siàu	káu-bah-siàu
@@ -60448,6 +60707,8 @@
 狹掙	ㆤㆷ̇ ㄐㆪ	e̍h-tsinn	e̍h-chiⁿ
 狹掙掙	ㄨㆤㆷ̇ ㄐㆪ ㄐㆪ	ue̍h-tsinn-tsinn	oe̍h-chiⁿ-chiⁿ
 狹掙掙	ㆤㆷ̇ ㄐㆪ ㄐㆪ	e̍h-tsinn-tsinn	e̍h-chiⁿ-chiⁿ
+狹楔	ㄨㆤㆷ̇ ㄙㄨㆤㆷ	ue̍h-sueh	oe̍h-soeh
+狹楔	ㆤㆷ̇ ㄙㆤㆷ	e̍h-seh	e̍h-seh
 狹櫼櫼	ㄨㆤㆷ̇ ㄐㆪ ㄐㆪ	ue̍h-tsinn-tsinn	oe̍h-chiⁿ-chiⁿ
 狹櫼櫼	ㆤㆷ̇ ㄐㆪ ㄐㆪ	e̍h-tsinn-tsinn	e̍h-chiⁿ-chiⁿ
 狹細	ㄨㆤㆷ̇ ㄙㄨㆤ˪	ue̍h-suè	oe̍h-sòe
@@ -60457,6 +60718,8 @@
 狹迭	ㆤㆷ̇ ㄉㄨㆤㆷ̇	e̍h-tue̍h	e̍h-toe̍h
 狹長	ㄨㆤㆷ̇ ㄉㆭˊ	ue̍h-tn̂g	oe̍h-tn̂g
 狹長	ㆤㆷ̇ ㄉㆭˊ	e̍h-tn̂g	e̍h-tn̂g
+狹𤲍	ㄨㆤㆷ̇ ㄎㄨㆤㆷ	ue̍h-khueh	oe̍h-khoeh
+狹𤲍	ㆤㆷ̇ ㄎㆤㆷ	e̍h-kheh	e̍h-kheh
 狺噭	ㄫㄧㄠㆷ ㄍㄧㄠㆷ	ngiauh-kiauh	ngiauh-kiauh
 狼	ㄌㄧㆲˊ	liông	liông
 狼	ㄌㆲˊ	lông	lông
@@ -61510,7 +61773,6 @@
 瓦斯彈	ㆣㄚˋ ㄙㄨㆷ ㄉㄢˊ	gá-suh-tân	gá-suh-tân
 瓦斯彈	ㆣㄚˋ ㄙㄨㆷ ㄉㄨㆩˊ	gá-suh-tuânn	gá-suh-tôaⁿ
 瓦斯爐	ㆣㄚˋ ㄙㄨ ㄌㆦˊ	gá-su-lôo	gá-su-lô͘
-瓦斯爐	ㆣㄚˋ ㄙㄨㆷ ㄌㆦˊ	gá-suh-lôo	gá-suh-lô͘
 瓦斯球	ㆣㄚˋ ㄙㄨㆷ ㄍㄧㄨˊ	Gá-suh-kiû	Gá-suh-kiû
 瓦杮	ㄏㄧㄚ˫ ㄆㄨㆤ˪	hiā-phuè	hiā-phòe
 瓦杮	ㄏㄧㄚ˫ ㄆㆤ˪	hiā-phè	hiā-phè
@@ -61586,6 +61848,7 @@
 甘心	ㄍㆰ ㄒㄧㆬ	kam-sim	kam-sim
 甘心情願	ㄍㆰ ㄒㄧㆬ ㄐㄧㄥˊ ㆣㄨㄢ˫	kam-sim tsîng-guān	kam-sim chêng-goān
 甘杞	ㄍㆰ ㄍㄧˋ	kam-kí	kam-kí
+甘樹子	ㄍㆰ ㄑㄧㄨ˫ ㄐㄧˋ	kam-tshiū-tsí	kam-chhiū-chí
 甘油	ㄍㆰ ㄧㄨˊ	kam-iû	kam-iû
 甘煞	ㄍㆰ ㄙㄨㄚㆷ	kam-suah	kam-soah
 甘甜	ㄍㆰ ㄉㆪ	kam-tinn	kam-tiⁿ
@@ -61606,6 +61869,8 @@
 甘蔗粕	ㄍㆰ ㄐㄧㄚ˪ ㄆㄛㆷ	kam-tsià-phoh	kam-chià-phoh
 甘蔗雙頭甜	ㄍㆰ ㄐㄧㄚ˪ ㄒㄧㄤ ㄊㄠˊ ㄉㆪ	kam-tsià siang-thâu tinn	kam-chià siang-thâu tiⁿ
 甘蕉	ㄍㆰ ㄐㄧㄛ	kam-tsio	kam-chio
+甘言蜜語	ㄍㆰ ㆣㄧㄢˊ ㆠㄧㆵ̇ ㆣㄧˋ	kam-giân-bi̍t-gí	kam-giân-bi̍t-gí
+甘言蜜語	ㄍㆰ ㆣㄧㄢˊ ㆠㄧㆵ̇ ㆣㄨˋ	kam-giân-bi̍t-gú	kam-giân-bi̍t-gú
 甘谷街	ㄍㆰ ㄍㆦㆻ ㄍㆤ	Kam-kok-ke	Kam-kok-ke
 甘迺迪	ㄍㆰ ㄋㄞˋ ㄉㄧㆻ̇	Kam-nái-ti̍k	Kam-nái-te̍k
 甘霖	ㄍㆰ ㄌㄧㆬˊ	kam-lîm	kam-lîm
@@ -62070,6 +62335,10 @@
 生茶	ㄘㆥ ㄉㆤˊ	tshenn-tê	chheⁿ-tê
 生菇	ㄒㆪ ㄍㆦ	sinn-koo	siⁿ-ko͘
 生菇	ㄙㆥ ㄍㆦ	senn-koo	seⁿ-ko͘
+生菇凹殕	ㄒㆪ ㄍㆦ ㄋㄚㆷ ㄆㄨˋ	sinn-koo-nah-phú	siⁿ-ko͘-nah-phú
+生菇凹殕	ㄙㆥ ㄍㆦ ㄋㄚㆷ ㄆㄨˋ	senn-koo-nah-phú	seⁿ-ko͘-nah-phú
+生菇閬殕	ㄒㆪ ㄍㆦ ㄌㄤ˪ ㄆㄨˋ	sinn-koo-làng-phú	siⁿ-ko͘-làng-phú
+生菇閬殕	ㄙㆥ ㄍㆦ ㄌㄤ˪ ㄆㄨˋ	senn-koo-làng-phú	seⁿ-ko͘-làng-phú
 生菜	ㄑㆪ ㄘㄞ˪	tshinn-tshài	chhiⁿ-chhài
 生菜	ㄘㆥ ㄘㄞ˪	tshenn-tshài	chheⁿ-chhài
 生菜餐	ㄘㆥ ㄘㄞ˪ ㄘㄢ	tshenn-tshài-tshan	chheⁿ-chhài-chhan
@@ -62282,6 +62551,7 @@
 甪手	ㄌㄨㆵ ㄑㄧㄨˋ	lut-tshiú	lut-chhiú
 甪捒	ㄌㄨㆵ ㄙㄚㆻ	lut-sak	lut-sak
 甪毛	ㄌㄨㆵ ㄇㆭˊ	lut-mn̂g	lut-mn̂g
+甪米仔	ㄌㄨㆵ ㆠㄧˋ ㄚˋ	lut-bí-á	lut-bí-á
 甪職	ㄌㄨㆵ ㄐㄧㆵ	lut-tsit	lut-chit
 甪臼	ㄌㄨㆵ ㄎㄨ˫	lut-khū	lut-khū
 甪落	ㄌㄨㆵ ㄌㄛㆷ̇	lut-lo̍h	lut-lo̍h
@@ -62306,6 +62576,7 @@
 田土	ㄘㄢˊ ㄊㆦˊ	tshân-thôo	chhân-thô͘
 田地	ㄘㄢˊ ㄉㄨㆤ˫	tshân-tuē	chhân-tōe
 田地	ㄘㄢˊ ㄉㆤ˫	tshân-tē	chhân-tē
+田塗	ㄘㄢˊ ㄊㆦˊ	tshân-thôo	chhân-thô͘
 田墘	ㄘㄢˊ ㄍㆪˊ	tshân-kînn	chhân-kîⁿ
 田契	ㄘㄢˊ ㄎㄨㆤ˪	tshân-khuè	chhân-khòe
 田契	ㄘㄢˊ ㄎㆤ˪	tshân-khè	chhân-khè
@@ -62842,7 +63113,6 @@
 畫報	ㄨㆤ˫ ㄅㄛ˪	uē-pò	ōe-pò
 畫士	ㄨㆤ˫ ㄙㄨ˫	uē-sū	ōe-sū
 畫妝	ㄨㆤ˫ ㄗㆭ	uē-tsng	ōe-chng
-畫妝	ㄨㆤ˫ ㄗㆲ	uē-tsong	ōe-chong
 畫妝品	ㄨㆤㆷ̇ ㄗㆲ ㄆㄧㄣˋ	ue̍h-tsong-phín	oe̍h-chong-phín
 畫室	ㄨㆤ˫ ㄒㄧㆻ	uē-sik	ōe-sek
 畫家	ㄨㆤ˫ ㄍㄚ	uē-ka	ōe-ka
@@ -62965,6 +63235,8 @@
 當值	ㄉㆲ ㄉㄧㆵ̇	tong-ti̍t	tong-ti̍t
 當做	ㄉㆲ˪ ㄗㄛ˪	tòng-tsò	tòng-chò
 當做	ㄉㆲ˪ ㄗㄨㆤ˪	tòng-tsuè	tòng-chòe
+當做講	ㄉㆲ˪ ㄗㄛ˪ ㄍㆲˋ	tòng-tsò-kóng	tòng-chò-kóng
+當做講	ㄉㆲ˪ ㄗㄨㆤ˪ ㄍㆲˋ	tòng-tsuè-kóng	tòng-chòe-kóng
 當其時	ㄉㆲ ㄍㄧˊ ㄒㄧˊ	tong-kî-sî	tong-kî-sî
 當初	ㄉㆭ ㄘㄨㆤ	tng-tshue	tng-chhoe
 當初	ㄉㆭ ㄘㆤ	tng-tshe	tng-chhe
@@ -63397,6 +63669,9 @@
 痚	ㄏㆤ	he	he
 痚呴	ㄏㆤ ㄍㄨ	he-ku	he-ku
 痚呴嗽	ㄏㆤ ㄍㄨ ㄙㄠ˪	he-ku-sàu	he-ku-sàu
+痚呴注	ㄏㆤ ㄍㄨ ㄗㄨ˪	he-ku-tsù	he-ku-chù
+痚呴病	ㄏㆤ ㄍㄨ ㄅㆥ˫	he-ku-pēnn	he-ku-pēⁿ
+痚呴病	ㄏㆤ ㄍㄨ ㄅㆪ˫	he-ku-pīnn	he-ku-pīⁿ
 痚呴聲	ㄏㆤ ㄍㄨ ㄒㄧㆩ	he-ku siann	he-ku siaⁿ
 痚痀	ㄏㆤ ㄍㄨ	he-ku	he-ku
 痚痀注	ㄏㆤ ㄍㄨ ㄉㄨ˫	he-ku-tū	he-ku-tū
@@ -63664,6 +63939,7 @@
 癮	ㆣㄧㄢ˪	giàn	giàn
 癮仙哥	ㆣㄧㄢ˪ ㄒㄧㄢ ㄍㄛ	giàn-sian-ko	giàn-sian-ko
 癮仙膏	ㆣㄧㄢ˪ ㄒㄧㄢ ㄍㄛ	giàn-sian-ko	giàn-sian-ko
+癮兄哥	ㆣㄧㄢ˪ ㄏㄧㆩ ㄍㄛ	giàn-hiann-ko	giàn-hiaⁿ-ko
 癮君子	ㆣㄧㄢ˪ ㄍㄨㄣ ㄗㄨˋ	giàn-kun-tsú	giàn-kun-chú
 癮哭	ㆣㄧㄢ˪ ㄎㄠ˪	giàn-khàu	giàn-khàu
 癮巴巴	ㆣㄧㄢ˪ ㄅㄚ ㄅㄚ	giàn-pa-pa	giàn-pa-pa
@@ -63785,6 +64061,7 @@
 發條	ㄏㄨㄚㆵ ㄉㄧㄠˊ	huat-tiâu	hoat-tiâu
 發樣	ㄏㄨㄚㆵ ㄧㆫ˫	huat-iūnn	hoat-iūⁿ
 發毒	ㄏㄨㄚㆵ ㄉㆦㆻ̇	huat-to̍k	hoat-to̍k
+發毛	ㄏㄨㄚㆵ ㄇㆭˊ	huat-mn̂g	hoat-mn̂g
 發毛水	ㄏㄨㄚㆵ̇ ㄇㆦˊ ㄗㄨㄧˋ	hua̍t-môo-tsuí	hoa̍t-mô͘-chúi
 發水	ㄏㄨㄚㆵ ㄗㄨㄧˋ	huat-tsuí	hoat-chúi
 發水泱	ㄅㄨㆷ ㄗㄨㄧˋ ㄧㆩ	puh tsuí-iann	puh chúi-iaⁿ
@@ -64985,7 +65262,7 @@
 目睭金	ㆠㄚㆻ̇ ㄐㄧㄨ ㄍㄧㆬ	ba̍k-tsiu-kim	ba̍k-chiu-kim
 目睭鈍	ㆠㄚㆻ̇ ㄐㄧㄨ ㄉㄨㄣ	ba̍k-tsiu-tun	ba̍k-chiu-tun
 目睭鈍	ㆠㄚㆻ̇ ㄐㄧㄨ ㄉㄨㄣ˫	ba̍k-tsiu-tūn	ba̍k-chiu-tūn
-目睭雺霧	ㆠㄚㆻ̇ ㄐㄧㄨ ㆠㆲˊ ㆠㄨ˫	ba̍k-tsiu-bông-bū	ba̍k-chiu-bông-bū
+目睭雺霧	ㆠㄚㆻ̇ ㄐㄧㄨ ㆠㆲˊ ㆠㄨ˫	ba̍k-tsiu bông-bū	ba̍k-chiu bông-bū
 目睭霧	ㆠㄚㆻ̇ ㄐㄧㄨ ㆠㄨ˫	ba̍k-tsiu-bū	ba̍k-chiu-bū
 目睭頭	ㆠㄚㆻ̇ ㄐㄧㄨ ㄊㄠˊ	ba̍k-tsiu-thâu	ba̍k-chiu-thâu
 目睭𥍉一下	ㆠㄚㆻ̇ ㄐㄧㄨ ㄌㄧㄚㆴ ㄐㄧㆵ̇ ㆤ˙	ba̍k-tsiu liap--tsi̍t-ē	ba̍k-chiu liap--chi̍t-ē
@@ -65126,6 +65403,7 @@
 直潭	ㄉㄧㆵ̇ ㄊㆰˊ	Ti̍t-thâm	Ti̍t-thâm
 直照	ㄉㄧㆵ̇ ㄐㄧㄛ˪	ti̍t-tsiò	ti̍t-chiò
 直球	ㄉㄧㆵ̇ ㄍㄧㄨˊ	ti̍t-kiû	ti̍t-kiû
+直理直路	ㄉㄧㆵ̇ ㄌㄧˋ ㄉㄧㆵ̇ ㄌㆦ˫	ti̍t-lí-ti̍t-lōo	ti̍t-lí-ti̍t-lō͘
 直的	ㄉㄧㆵ̇ ㆤ˙	ti̍t--ê	ti̍t--ê
 直目	ㄉㄧㆵ̇ ㆠㄚㆻ̇	ti̍t-ba̍k	ti̍t-ba̍k
 直直	ㄉㄧㆵ̇ ㄉㄧㆵ̇	ti̍t-ti̍t	ti̍t-ti̍t
@@ -65272,6 +65550,7 @@
 相命	ㄒㄧㆲ˪ ㄇㄧㄚ˫	siòng-miā	siòng-miā
 相命仙	ㄒㄧㆲ˪ ㄇㄧㄚ˫ ㄒㄧㄢ	siòng-miā-sian	siòng-miā-sian
 相命先	ㄒㄧㆲ˪ ㄇㄧㄚ˫ ㄒㄧㄢ	siòng-miā-sian	siòng-miā-sian
+相命的	ㄒㄧㆲ˪ ㄇㄧㄚ˫ ㆤ˙	siòng-miā--ê	siòng-miā--ê
 相和	ㄙㆩ ㄏㄛˊ	sann-hô	saⁿ-hô
 相咬尾	ㄒㄧㄛ ㄍㄚ˫ ㆠㆤˋ	sio-kā-bé	sio-kā-bé
 相咬尾	ㄙㆩ ㄍㄚ˫ ㆠㄨㆤˋ	sann-kā-bué	saⁿ-kā-bóe
@@ -65356,6 +65635,7 @@
 相找坐	ㄒㄧㄛ ㄘㆤ˫ ㄗㆤ˫	sio-tshē-tsē	sio-chhē-chē
 相把會	ㄒㄧㄛ ㄅㆤˋ ㄏㄨㆤ˫	sio-pé-huē	sio-pé-hōe
 相抱	ㄒㄧㄛ ㄆㄛ˫	sio-phō	sio-phō
+相抵	ㄒㄧㄛ ㄉㄧˋ	sio-tí	sio-tí
 相抵	ㄒㄧㄛ ㄉㄨˋ	sio-tú	sio-tú
 相抵嘴	ㄙㆩ ㄉㄨˋ ㄘㄨㄧ˪	sann-tú-tshuì	saⁿ-tú-chhùi
 相抵頭	ㄒㄧㄛ ㄉㄨˋ ㄊㄠˊ	sio-tú-thâu	sio-tú-thâu
@@ -65395,6 +65675,8 @@
 相捌	ㄒㄧㄛ ㆠㄚㆵ	sio-bat	sio-bat
 相捏尻川	ㄒㄧㄛ ㄉㆥ˫ ㄎㄚ ㄘㄨㆪ	sio-tēnn kha-tshuinn	sio-tēⁿ kha-chhuiⁿ
 相捻手	ㄒㄧㄛ ㄌㄧㆰ˪ ㄑㄧㄨˋ	sio-liàm-tshiú	sio-liàm-chhiú
+相捽路	ㄒㄧㄛ ㄙㄨㆵ ㄌㆦ˫	sio-sut-lōo	sio-sut-lō͘
+相捽路	ㄙㆩ ㄙㄨㆵ ㄌㆦ˫	sann-sut-lōo	saⁿ-sut-lō͘
 相探頭	ㄒㄧㄛ ㄊㆰ˪ ㄊㄠˊ	sio-thàm-thâu	sio-thàm-thâu
 相接	ㄒㄧㄛ ㄐㄧㄚㆴ	sio-tsiap	sio-chiap
 相接	ㄙㆩ ㄐㄧㄚㆴ	sann-tsiap	saⁿ-chiap
@@ -65721,6 +66003,7 @@
 看人有	ㄎㄨㆩ˪ ㄌㄤˊ ㄨ˫	khuànn-lâng-ū	khòaⁿ-lâng-ū
 看人殕殕	ㄎㄨㆩ˪ ㄌㄤˊ ㄆㄨˋ ㄆㄨˋ	khuànn lâng phú-phú	khòaⁿ lâng phú-phú
 看人無	ㄎㄨㆩ˪ ㄌㄤˊ ㆠㄛˊ	khuànn-lâng-bô	khòaⁿ-lâng-bô
+看人無點	ㄎㄨㆩ˪ ㄌㄤˊ ㆠㄛˊ ㄉㄧㆰˋ	khuànn-lâng-bô-tiám	khòaⁿ-lâng-bô-tiám
 看仿	ㄎㄨㆩ˪ ㄏㆲˋ	khuànn-hóng	khòaⁿ-hóng
 看作	ㄎㄨㆩ˪ ㄗㄛㆷ	khuànn-tsoh	khòaⁿ-choh
 看來	ㄎㄨㆩ˪ ㄌㄞ˙	khuànn--lâi	khòaⁿ--lâi
@@ -66726,6 +67009,7 @@
 石青仔	ㄐㄧㄛㆷ̇ ㄘㆥ ㄚˋ	tsio̍h-tshenn-á	chio̍h-chheⁿ-á
 石頭	ㄐㄧㄛㆷ̇ ㄊㄠˊ	tsio̍h-thâu	chio̍h-thâu
 石頭仔	ㄐㄧㄛㆷ̇ ㄊㄠˊ ㄚˋ	tsio̍h-thâu-á	chio̍h-thâu-á
+石頭倚	ㄐㄧㄛㆷ̇ ㄊㄠˊ ㄨㄚˋ	tsio̍h-thâu-uá	chio̍h-thâu-óa
 石頭公	ㄐㄧㄛㆷ̇ ㄊㄠˊ ㄍㆲ	Tsio̍h-thâu-kong	Chio̍h-thâu-kong
 石頭厝	ㄐㄧㄛㆷ̇ ㄊㄠˊ ㄘㄨ˪	Tsio̍h-thâu-tshù	Chio̍h-thâu-chhù
 石頭城	ㄐㄧㄛㆷ̇ ㄊㄠˊ ㄒㄧㆩˊ	tsio̍h-thâu-siânn	chio̍h-thâu-siâⁿ
@@ -68199,6 +68483,7 @@
 禮拜一	ㄌㆤˋ ㄅㄞ˪ ㄧㆵ	lé-pài-it	lé-pài-it
 禮拜二	ㄌㆤˋ ㄅㄞ˪ ㄌㄧ˫	lé-pài-lī	lé-pài-lī
 禮拜二	ㄌㆤˋ ㄅㄞ˪ ㆢㄧ˫	lé-pài-jī	lé-pài-jī
+禮拜六	ㄌㆤˋ ㄅㄞ˪ ㄌㄚㆻ̇	lé-pài-la̍k	lé-pài-la̍k
 禮拜制	ㄌㆤˋ ㄅㄞ˪ ㄗㆤ˪	lé-pài-tsè	lé-pài-chè
 禮拜堂	ㄌㆤˋ ㄅㄞ˪ ㄉㆭˊ	lé-pài-tn̂g	lé-pài-tn̂g
 禮拜日	ㄌㆤˋ ㄅㄞ˪ ㄌㄧㆵ̇	lé-pài-li̍t	lé-pài-li̍t
@@ -68904,6 +69189,7 @@
 空地	ㄎㄤ ㄉㆤ˫	khang-tē	khang-tē
 空地	ㄎㄤ˪ ㄉㄨㆤ˫	khàng-tuē	khàng-tōe
 空地	ㄎㄤ˪ ㄉㆤ˫	khàng-tē	khàng-tē
+空城	ㄎㄤ ㄒㄧㆩˊ	khang-siânn	khang-siâⁿ
 空城計	ㄎㄤ ㄒㄧㆩˊ ㄍㆤ˪	khang-siânn-kè	khang-siâⁿ-kè
 空埔	ㄎㄤ˪ ㄅㆦ	khàng-poo	khàng-po͘
 空墓	ㄎㄤ ㆠㆦ˫	khang-bōo	khang-bō͘
@@ -69185,6 +69471,8 @@
 窮究	ㄎㄧㄥˊ ㄍㄧㄨ˪	khîng-kiù	khêng-kiù
 窮算	ㄎㄧㄥˊ ㄙㆭ˪	khîng-sǹg	khêng-sǹg
 窮菜尾	ㄎㄧㄥˊ ㄘㄞ˪ ㆠㄨㆤˋ	khîng tshài-bué	khêng chhài-bóe
+窮貨底	ㄎㄧㄥˊ ㄏㄨㆤ˪ ㄉㆤˋ	khîng-huè-té	khêng-hòe-té
+窮貨底	ㄎㄧㄥˊ ㄏㆤ˪ ㄉㄨㆤˋ	khîng-hè-tué	khêng-hè-tóe
 窮赤	ㄍㄧㄥˊ ㄑㄧㄚㆷ	kîng-tshiah	kêng-chhiah
 窮赤人	ㄍㄧㄥˊ ㄑㄧㄚㆷ ㄌㄤˊ	kîng-tshiah-lâng	kêng-chhiah-lâng
 窮赤赤	ㄍㄧㄥˊ ㄑㄧㄚㆷ ㄑㄧㄚㆷ	kîng-tshiah-tshiah	kêng-chhiah-chhiah
@@ -69251,6 +69539,7 @@
 立德	ㄌㄧㆴ̇ ㄉㄧㆻ	li̍p-tik	li̍p-tek
 立志	ㄌㄧㆴ̇ ㄐㄧ˪	li̍p-tsì	li̍p-chì
 立意	ㄌㄧㆴ̇ ㄧ˪	li̍p-ì	li̍p-ì
+立憲	ㄌㄧㆴ̇ ㄏㄧㄢ˪	li̍p-hiàn	li̍p-hiàn
 立捷	ㄌㄧㄚㆴ̇ ㄐㄧㄚㆴ̇	lia̍p-tsia̍p	lia̍p-chia̍p
 立方	ㄌㄧㆴ̇ ㄏㆲ	li̍p-hong	li̍p-hong
 立方公分	ㄌㄧㆴ̇ ㄏㆲ ㄍㆲ ㄏㄨㄣ	li̍p-hong kong-hun	li̍p-hong kong-hun
@@ -69419,7 +69708,7 @@
 竹南	ㄉㄧㆻ ㄌㆰˊ	Tik-lâm	Tek-lâm
 竹南科學園區	ㄉㄧㆻ ㄌㆰˊ ㄎㄛ ㄏㄚㆻ̇ ㄏㆭˊ ㄎㄨ	Tik-lâm Kho-ha̍k Hn̂g-khu	Tek-lâm Kho-ha̍k Hn̂g-khu
 竹南鎮	ㄉㄧㆻ ㄌㆰˊ ㄉㄧㄣ˪	Tik-lâm-tìn	Tek-lâm-tìn
-竹圍	ㄉㄧㆻ ㄨㄧˊ	Tik-uî	Tek-ûi
+竹圍	ㄉㄧㆻ ㄨㄧˊ	tik-uî	tek-ûi
 竹圍仔	ㄉㄧㆻ ㄨㄧˊ ㄚˋ	Tik-uî-á	Tek-ûi-á
 竹坑口	ㄉㄧㆻ ㄎㆪ ㄎㄠˋ	Tik-khinn-kháu	Tek-khiⁿ-kháu
 竹埒	ㄉㄧㆻ ㄌㄨㄚㆷ̇	tik-lua̍h	tek-loa̍h
@@ -70001,6 +70290,7 @@
 算做	ㄙㆭ˪ ㄗㄨㆤ˪	sǹg-tsuè	sǹg-chòe
 算出	ㄙㆭ˪ ㄘㄨㆵ	sǹg-tshut	sǹg-chhut
 算命	ㄙㆭ˪ ㄇㄧㄚ˫	sǹg-miā	sǹg-miā
+算命仙	ㄙㆭ˪ ㄇㄧㄚ˫ ㄒㄧㄢ	sǹg-miā-sian	sǹg-miā-sian
 算命先	ㄙㆭ˪ ㄇㄧㄚ˫ ㄒㄧㄢ	sǹg-miā-sian	sǹg-miā-sian
 算在內	ㄙㆭ˪ ㄗㄞ˫ ㄌㄞ˫	sǹg-tsāi-lāi	sǹg-chāi-lāi
 算數	ㄙㆭ˪ ㄒㄧㄠ˪	sǹg-siàu	sǹg-siàu
@@ -70074,6 +70364,7 @@
 管理	ㄍㄨㄢˋ ㄌㄧˋ	kuán-lí	koán-lí
 管理人	ㄍㄨㄢˋ ㄌㄧˋ ㄌㄤˊ	kuán-lí-lâng	koán-lí-lâng
 管理員	ㄍㄨㄢˋ ㄌㄧˋ ㄨㄢˊ	kuán-lí-uân	koán-lí-oân
+管理員	ㄍㄨㄢˋ ㄌㄧˋ ㆣㄨㄢˊ	kuán-lí-guân	koán-lí-goân
 管理師	ㄍㄨㄢˋ ㄌㄧˋ ㄙㄨ	kuán-lí-su	koán-lí-su
 管理權	ㄍㄨㄢˋ ㄌㄧˋ ㄍㄨㄢˊ	kuán-lí-kuân	koán-lí-koân
 管理站	ㄍㄨㄢˋ ㄌㄧˋ ㄗㆰ˫	kuán-lí-tsām	koán-lí-chām
@@ -70221,6 +70512,7 @@
 篋仔	ㄎㆤㆷ ㄚˋ	kheh-á	kheh-á
 篙	ㄍㄛ	ko	ko
 篙尺	ㄍㄛ ㄑㄧㄛㆷ	ko-tshioh	ko-chhioh
+篠	ㄒㄧㄠ	siau	siau
 篠	ㄒㄧㄠˋ	siáu	siáu
 篠	ㄒㄧㄠ˫	siāu	siāu
 篡	ㄘㄨㄢ˪	tshuàn	chhoàn
@@ -70470,6 +70762,7 @@
 米奶	ㆠㄧˋ ㄌㄧㄣ	bí-lin	bí-lin
 米奶	ㆠㄧˋ ㄌㄧㄥ	bí-ling	bí-leng
 米店	ㆠㄧˋ ㄉㄧㆰ˪	bí-tiàm	bí-tiàm
+米心	ㆠㄧˋ ㄒㄧㆬ	bí-sim	bí-sim
 米攕	ㆠㄧˋ ㄑㄧㆰˋ	bí-tshiám	bí-chhiám
 米斗	ㆠㄧˋ ㄉㄠˋ	bí-táu	bí-táu
 米本	ㆠㄧˋ ㄅㄨㄣˋ	bí-pún	bí-pún
@@ -70601,6 +70894,7 @@
 粉蟯仔	ㄏㄨㄣˋ ㆣㄧㄛˊ ㄚˋ	hún-giôr-á	hún-giôr-á
 粉蟳	ㄏㄨㄣˋ ㄐㄧㆬˊ	hún-tsîm	hún-chîm
 粉蠟筆	ㄏㄨㄣˋ ㄌㄚㆷ̇ ㄅㄧㆵ	hún-la̍h-pit	hún-la̍h-pit
+粉豆	ㄏㄨㄣˋ ㄉㄠ˫	hún-tāu	hún-tāu
 粉鏡盒	ㄏㄨㄣˋ ㄍㄧㆩ˪ ㄚㆴ̇	hún-kiànn-a̍p	hún-kiàⁿ-a̍p
 粉間	ㄏㄨㄣˋ ㄍㄧㄥ	hún-king	hún-keng
 粉雞胿	ㄏㄨㄣˋ ㄍㆤ ㄍㄨㄧ	Hún-ke-kui	Hún-ke-kui
@@ -70680,6 +70974,7 @@
 粗桶	ㄘㆦ ㄊㄤˋ	tshoo-tháng	chho͘-tháng
 粗桸	ㄘㆦ ㄏㄧㄚ	tshoo-hia	chho͘-hia
 粗殘	ㄘㆦ ㄘㄢˊ	tshoo-tshân	chho͘-chhân
+粗氣	ㄘㆦ ㄎㄧ˪	tshoo-khì	chho͘-khì
 粗淺	ㄘㆦ ㄑㄧㄢˋ	tshoo-tshián	chho͘-chhián
 粗澀	ㄘㆦ ㄒㄧㄚㆴ	tshoo-siap	chho͘-siap
 粗煏煏	ㄘㆦ ㄅㄧㄚㆻ ㄅㄧㄚㆻ	tshoo-piak-piak	chho͘-piak-piak
@@ -70782,6 +71077,7 @@
 精	ㄐㄧㄥ	tsing	cheng
 精	ㄐㄧㆩ	tsiann	chiaⁿ
 精	ㄐㆪ	tsinn	chiⁿ
+精傱	ㄐㄧㄥ ㄗㆲˊ	tsing-tsông	cheng-chông
 精光	ㄐㄧㄥ ㄍㆲ	tsing-kong	cheng-kong
 精兵	ㄐㄧㄥ ㄅㄧㄥ	tsing-ping	cheng-peng
 精力	ㄐㄧㄥ ㄌㄧㆻ̇	tsing-li̍k	cheng-le̍k
@@ -71251,6 +71547,7 @@
 紅尾冬	ㄤˊ ㆠㆤˋ ㄉㄤ	âng-bé-tang	âng-bé-tang
 紅尾蝶花	ㄤˊ ㆠㆤˋ ㄧㄚㆷ̇ ㄏㄨㆤ	âng-bé-ia̍h-hue	âng-bé-ia̍h-hoe
 紅巡	ㄤˊ ㄙㄨㄣˊ	âng-sûn	âng-sûn
+紅帕帕	ㄤˊ ㄆㆤ˪ ㄆㆤ˪	âng-phè-phè	âng-phè-phè
 紅帖	ㄤˊ ㄊㄧㄚㆴ	âng-thiap	âng-thiap
 紅帖仔	ㄤˊ ㄊㄧㄚㆴ ㄚˋ	âng-thiap-á	âng-thiap-á
 紅帽仔	ㄤˊ ㆠㄛ˫ ㄚˋ	âng-bō-á	âng-bō-á
@@ -71421,6 +71718,7 @@
 紅耳仔蜜	ㄤˊ ㄏㄧ˫ ㄚˋ ㆠㄧㆵ̇	âng-hī-á-bi̍t	âng-hī-á-bi̍t
 紅肉	ㄤˊ ㆠㄚㆷ	âng-bah	âng-bah
 紅肉仔	ㄤˊ ㆠㄚㆷ ㄚˋ	âng-bah-á	âng-bah-á
+紅肉內李	ㄤˊ ㆠㄚㆷ ㄌㄞ˫ ㄌㄧˋ	âng-bah-lāi-lí	âng-bah-lāi-lí
 紅肉李	ㄤˊ ㆠㄚㆷ ㄌㄧˋ	âng-bah-lí	âng-bah-lí
 紅肉杜	ㄤˊ ㆠㄚㆷ ㄉㆦ˫	âng-bah-tōo	âng-bah-tō͘
 紅肉榕	ㄤˊ ㆠㄚㆷ ㄑㄧㄥˊ	âng-bah-tshîng	âng-bah-chhêng
@@ -71927,6 +72225,7 @@
 細力仔	ㄙㆤ˪ ㄌㄚㆵ̇ ㄚˋ	sè-la̍t-á	sè-la̍t-á
 細叔	ㄙㄨㆤ˪ ㄐㄧㆻ	suè-tsik	sòe-chek
 細叔	ㄙㆤ˪ ㄐㄧㆻ	sè-tsik	sè-chek
+細叔仔	ㄙㄨㆤ˪ ㄐㄧㆻ ㄚˋ	suè-tsik-á	sòe-chek-á
 細叔仔	ㄙㆤ˪ ㄐㄧㆻ ㄚˋ	sè-tsik-á	sè-chek-á
 細叢	ㄙㄨㆤ˪ ㄗㄤˊ	suè-tsâng	sòe-châng
 細叢	ㄙㆤ˪ ㄗㄤˊ	sè-tsâng	sè-châng
@@ -72010,6 +72309,8 @@
 細漢个時	ㄙㆤ˪ ㄏㄢ˪ ㆤˊ ㄒㄧˊ	sè-hàn ê sî	sè-hàn ê sî
 細漢人	ㄙㄨㆤ˪ ㄏㄢ˪ ㄌㄤˊ	suè-hàn-lâng	sòe-hàn-lâng
 細漢人	ㄙㆤ˪ ㄏㄢ˪ ㄌㄤˊ	sè-hàn-lâng	sè-hàn-lâng
+細漢叔仔	ㄙㄨㆤ˪ ㄏㄢ˪ ㄐㄧㆻ ㄚˋ	suè-hàn tsik-á	sòe-hàn chek-á
+細漢叔仔	ㄙㆤ˪ ㄏㄢ˪ ㄐㄧㆻ ㄚˋ	sè-hàn tsik-á	sè-hàn chek-á
 細漢囝	ㄙㄨㆤ˪ ㄏㄢ˪ ㄍㄧㆩˋ	suè-hàn-kiánn	sòe-hàn-kiáⁿ
 細漢囝	ㄙㆤ˪ ㄏㄢ˪ ㄍㄧㆩˋ	sè-hàn-kiánn	sè-hàn-kiáⁿ
 細漢囡仔	ㄙㆤ˪ ㄏㄢ˪ ㆣㄧㄣˋ ㄚˋ	sè-hàn gín-á	sè-hàn gín-á
@@ -72148,6 +72449,7 @@
 紲落去	ㄙㄨㄚ˪ ㄌㄛㆷ̇ ㄎㄨ˪	suà-lo̍h-khù	sòa-lo̍h-khù
 紲落去	ㄙㄨㄚ˪ ㄌㄨㆤ˙ ㄎㄧ˙	suà--luè-khì	sòa--lòe-khì
 紲話	ㄙㄨㄚ˪ ㄨㆤ˫	suà-uē	sòa-ōe
+紲連	ㄙㄨㄚ˪ ㄌㄧㄢˊ	suà-liân	sòa-liân
 紲鬃	ㄙㄨㄚ˪ ㄗㄤ	suà-tsang	sòa-chang
 紳	ㄒㄧㄣ	sin	sin
 紳士	ㄒㄧㄣ ㄙㄨ˫	sin-sū	sin-sū
@@ -72249,6 +72551,7 @@
 結怨	ㄍㄧㄚㆵ ㄨㄢ˪	kiat-uàn	kiat-oàn
 結成	ㄍㄧㄚㆵ ㄒㄧㄥˊ	kiat-sîng	kiat-sêng
 結拜	ㄍㄧㄚㆵ ㄅㄞ˪	kiat-pài	kiat-pài
+結拜的	ㄍㄧㄚㆵ ㄅㄞ˪ ㆤ˙	kiat-pài--ê	kiat-pài--ê
 結數	ㄍㄧㄚㆵ ㄒㄧㄠ˪	kiat-siàu	kiat-siàu
 結晶	ㄍㄧㄚㆵ ㄐㄧㄥ	kiat-tsing	kiat-cheng
 結晶	ㄍㄧㄚㆵ ㄐㆪ	kiat-tsinn	kiat-chiⁿ
@@ -72803,6 +73106,7 @@
 綴進	ㄉㄨㆤ˪ ㄐㄧㄣ˪	tuè-tsìn	tòe-chìn
 綵	ㄘㄞˋ	tshái	chhái
 綵帛店	ㄘㄞˋ ㄅㆤㆷ̇ ㄉㄧㆰ˪	tshái-pe̍h-tiàm	chhái-pe̍h-tiàm
+綵轎	ㄘㄞˋ ㄍㄧㄛ˫	tshái-kiō	chhái-kiō
 綸	ㄌㄨㄣˊ	lûn	lûn
 綸	ㄍㄨㄢ	kuan	koan
 綹	ㄌㄧㄨˋ	liú	liú
@@ -73212,6 +73516,7 @@
 縱然	ㄑㄧㆲ˪ ㄌㄧㄢˊ	tshiòng-liân	chhiòng-liân
 縱然	ㄑㄧㆲ˪ ㆢㄧㄢˊ	tshiòng-jiân	chhiòng-jiân
 縱禍	ㄑㄧㆲ˪ ㆤ˫	tshiòng-ē	chhiòng-ē
+縱貫	ㄑㄧㆲ ㄍㄨㄢ˪	tshiong-kuàn	chhiong-koàn
 縱貫	ㄑㄧㆲ˪ ㄍㄨㄢ˪	tshiòng-kuàn	chhiòng-koàn
 縱貫公路	ㄑㄧㆲ ㄍㄨㄢ˪ ㄍㆲ ㄌㆦ˫	tshiong-kuàn kong-lōo	chhiong-koàn kong-lō͘
 縱貫線	ㄑㄧㆲ ㄍㄨㄢ˪ ㄙㄨㆩ˪	tshiong-kuàn-suànn	chhiong-koàn-sòaⁿ
@@ -73578,6 +73883,9 @@
 罕客	ㄏㄢˋ ㄎㆤㆷ	hán-kheh	hán-kheh
 罕得	ㄏㄢˋ ㄉㄧㆵ	hán-tit	hán-tit
 罕得	ㄏㄢˋ ㄉㄧㆵ̇	hán--tit	hán--tit
+罕得幾時	ㄏㄢˋ ㄉㄧㆵ ㄍㄨㄧˋ ㄒㄧˊ	hán-tit-kuí-sî	hán-tit-kúi-sî
+罕得幾時	ㄏㄢˋ ㄌㄧㆵ ㄍㄨㄧˋ ㄒㄧˊ	hán-lit-kuí-sî	hán-lit-kúi-sî
+罕得底時	ㄏㄢˋ ㄉㄧㆵ ㄉㄧ˫ ㄒㄧˊ	hán-tit-tī-sî	hán-tit-tī-sî
 罕得有	ㄏㄢˋ ㄉㄧㆵ ㄨ˫	hán-tit-ū	hán-tit-ū
 罕得用	ㄏㄢˋ ㄉㄧㆵ ㄧㆲ˫	hán-tit-iōng	hán-tit-iōng
 罕得看見	ㄏㄢˋ ㄉㄧㆵ ㄎㄨㆩ˪ ㄍㆪ˪	hán-tit-khuànn-kìnn	hán-tit-khòaⁿ-kìⁿ
@@ -73821,6 +74129,8 @@
 美人痣	ㆠㄧˋ ㆢㄧㄣˊ ㄍㄧ˪	bí-jîn-kì	bí-jîn-kì
 美人蕉	ㆠㄧˋ ㄌㄧㄣˊ ㄐㄧㄛ	bí-lîn-tsio	bí-lîn-chio
 美人蕉	ㆠㄧˋ ㆢㄧㄣˊ ㄐㄧㄛ	bí-jîn-tsio	bí-jîn-chio
+美人計	ㆠㄧˋ ㄌㄧㄣˊ ㄍㆤ˪	bí-lîn-kè	bí-lîn-kè
+美人計	ㆠㄧˋ ㆢㄧㄣˊ ㄍㆤ˪	bí-jîn-kè	bí-jîn-kè
 美人豆	ㆠㄧˋ ㄌㄧㄣˊ ㄉㄠ˫	bí-lîn-tāu	bí-lîn-tāu
 美人豆	ㆠㄧˋ ㆢㄧㄣˊ ㄉㄠ˫	bí-jîn-tāu	bí-jîn-tāu
 美人關	ㆠㄧˋ ㄌㄧㄣˊ ㄍㄨㄢ	bí-lîn-kuan	bí-lîn-koan
@@ -74024,6 +74334,7 @@
 翁仔某仝心	ㄤ ㄚˋ ㆠㆦˋ ㄍㄤ˫ ㄒㄧㆬ	ang-á-bóo kāng sim	ang-á-bó͘ kāng sim
 翁仔某面	ㄤ ㄚˋ ㆠㆦˋ ㆠㄧㄣ˫	ang-á-bóo bīn	ang-á-bó͘ bīn
 翁仔某頭喙	ㄤ ㄚˋ ㆠㆦˋ ㄊㄠˊ ㄘㄨㄧ˪	ang-á-bóo thâu-tshuì	ang-á-bó͘ thâu-chhùi
+翁姐	ㄤ ㄐㄧㄚˋ	ang-tsiá	ang-chiá
 翁姐仔	ㄤ ㄐㄧㄚˋ ㄚˋ	ang-tsiá-á	ang-chiá-á
 翁婆	ㄤ ㄅㄛˊ	ang-pô	ang-pô
 翁婿	ㄤ ㄙㄞ˪	ang-sài	ang-sài
@@ -74213,6 +74524,7 @@
 老人羶	ㄌㄠ˫ ㄌㄤˊ ㄏㄧㄢ˪	lāu-lâng-hiàn	lāu-lâng-hiàn
 老人老步定	ㄌㄠ˫ ㄌㄤˊ ㄌㄠ˫ ㄅㆦ˫ ㄉㄧㆩ˫	lāu-lâng lāu-pōo-tiānn	lāu-lâng lāu-pō͘-tiāⁿ
 老人鏡	ㄌㄠ˫ ㄌㄤˊ ㄍㄧㆩ˪	lāu-lâng-kiànn	lāu-lâng-kiàⁿ
+老人院	ㄌㄠ˫ ㄌㄤˊ ㆪ˫	lāu-lâng-īnn	lāu-lâng-īⁿ
 老仔	ㄌㄠˋ ㄚˋ	láu-á	láu-á
 老仔	ㄌㄠ˫ ㄚˋ	lāu-á	lāu-á
 老仔步	ㄌㄠˋ ㄚˋ ㄅㆦ˫	láu-á-pōo	láu-á-pō͘
@@ -74869,6 +75181,7 @@
 聞訊	ㆠㄨㄣˊ ㄒㄧㄣ˪	bûn-sìn	bûn-sìn
 聞風	ㆠㄨㄣˊ ㄏㆲ	bûn-hong	bûn-hong
 聞風破膽	ㆠㄨㄣˊ ㄏㆲ ㄆㄛ˪ ㄉㆰˋ	bûn-hong-phò-tám	bûn-hong-phò-tám
+聬	ㄤˋ	áng	áng
 聬儱	ㄤˋ ㄌㄤˋ	áng-láng	áng-láng
 聬儱	ㄤ˪ ㄌㄤˋ	àng-láng	àng-láng
 聯	ㄌㄧㄢˊ	liân	liân
@@ -75046,6 +75359,7 @@
 聽好	ㄊㄧㄥ˪ ㄏㄛˋ	thìng-hó	thèng-hó
 聽完	ㄊㄧㆩ ㄨㄢˊ	thiann-uân	thiaⁿ-oân
 聽審	ㄊㄧㆩ ㄒㄧㆬˋ	thiann-sím	thiaⁿ-sím
+聽寫	ㄊㄧㆩ ㄒㄧㄚˋ	thiann-siá	thiaⁿ-siá
 聽從	ㄊㄧㆩ ㄐㄧㆲˊ	thiann-tsiông	thiaⁿ-chiông
 聽故事	ㄊㄧㆩ ㄍㆦ˪ ㄙㄨ˫	thiann kòo-sū	thiaⁿ kò͘-sū
 聽有	ㄊㄧㆩ ㄨ˫	thiann-ū	thiaⁿ-ū
@@ -75062,7 +75376,7 @@
 聽者	ㄊㄧㆩ ㄐㄧㄚˋ	thiann-tsiá	thiaⁿ-chiá
 聽聞	ㄊㄧㆩ ㆠㄨㄣˊ	thiann-bûn	thiaⁿ-bûn
 聽落耳	ㄊㄧㆩ ㄌㄛㆷ̇ ㄏㆪ˫	thiann-lo̍h-hīnn	thiaⁿ-lo̍h-hīⁿ
-聽著	ㄊㄧㆩ ㄉㄧㄛㆷ̇	thiann-tio̍h	thiaⁿ-tio̍h
+聽著	ㄊㄧㆩ ㄉㄧㄛㆷ̇	thiann--tio̍h	thiaⁿ--tio̍h
 聽見	ㄊㄧㆩ ㄍㆪ˙	thiann--kìnn	thiaⁿ--kìⁿ
 聽見	ㄊㄧㆩ ㄍㆪ˪	thiann-kìnn	thiaⁿ-kìⁿ
 聽覺	ㄊㄧㆩ ㄍㄚㆻ	thiann-kak	thiaⁿ-kak
@@ -75418,6 +75732,7 @@
 育	ㄧㄛ	io	io
 育	ㄧㆦㆻ̇	io̍k	io̍k
 育囝	ㄧㄛ ㄍㄧㆩˋ	io-kiánn	io-kiáⁿ
+育囝歌	ㄧㄛ ㄍㄧㆩˋ ㄍㄨㄚ	io-kiánn-kua	io-kiáⁿ-koa
 育囝母	ㄧㄛ ㄍㄧㆩˋ ㆠㄛˋ	io-kiánn-bó	io-kiáⁿ-bó
 育囝母	ㄧㄛ ㄍㄧㆩˋ ㆠㄨˋ	io-kiánn-bú	io-kiáⁿ-bú
 育囡仔	ㄧㄛ ㆣㄧㄣˋ ㄚˋ	io gín-á	io gín-á
@@ -75571,6 +75886,7 @@
 胚	ㄆㄨㆤ	phue	phoe
 胚	ㄆㆤ	phe	phe
 胚仔	ㄆㄨㆤ ㄚˋ	phue-á	phoe-á
+胚命	ㄆㄨㆤ ㄇㄧㄚ˫	phue-miā	phoe-miā
 胚命	ㄆㆤ ㄇㄧㄚ˫	phe-miā	phe-miā
 胚模	ㄆㄨㆤ ㆠㆦˊ	phue-bôo	phoe-bô͘
 胚模	ㄆㆤ ㆠㆦˊ	phe-bôo	phe-bô͘
@@ -76024,6 +76340,7 @@
 腳倉䫌	ㄎㄚ ㄘㆭ ㄆㄨㆤˋ	kha-tshng-phué	kha-chhng-phóe
 腳倉口	ㄎㄚ ㄘㆭ ㄎㄠˋ	kha-tshng-kháu	kha-chhng-kháu
 腳倉后話	ㄎㄚ ㄘㆭ ㄠ˫ ㄨㆤ˫	kha-tshng-āu-uē	kha-chhng-āu-ōe
+腳倉花	ㄎㄚ ㄘㆭ ㄏㄨㆤ	kha-tshng-hue	kha-chhng-hoe
 腳健	ㄎㄚ ㄍㄧㆩ˫	kha-kiānn	kha-kiāⁿ
 腳兜	ㄎㄚ ㄉㄠ	kha-tau	kha-tau
 腳刀	ㄎㄚ ㄉㄛ	kha-to	kha-to
@@ -76046,6 +76363,7 @@
 腳尾錢	ㄎㄚ ㆠㆤˋ ㄐㆪˊ	kha-bé-tsînn	kha-bé-chîⁿ
 腳尾飯	ㄎㄚ ㆠㄨㆤˋ ㄅㆭ˫	kha-bué-pn̄g	kha-bóe-pn̄g
 腳尾飯	ㄎㄚ ㆠㆤˋ ㄅㆭ˫	kha-bé-pn̄g	kha-bé-pn̄g
+腳川花	ㄎㄚ ㄘㆭ ㄏㄨㆤ	kha-tshng-hue	kha-chhng-hoe
 腳巾	ㄎㄚ ㄍㄧㄣ	kha-kin	kha-kin
 腳巾	ㄎㄚ ㄍㄨㄣ	kha-kun	kha-kun
 腳帛	ㄎㄚ ㄅㆤㆷ̇	kha-pe̍h	kha-pe̍h
@@ -76158,6 +76476,7 @@
 腳跡	ㄎㄚ ㆢㄧㄚㆷ	kha-jiah	kha-jiah
 腳跡底	ㄎㄚ ㄐㄧㄚㆷ ㄉㄨㆤˋ	kha-tsiah-tué	kha-chiah-tóe
 腳跡底	ㄎㄚ ㄐㄧㄚㆷ ㄉㆤˋ	kha-tsiah-té	kha-chiah-té
+腳路	ㄎㄚ ㄌㆦ˫	kha-lōo	kha-lō͘
 腳踃間仔	ㄎㄚ ㄙㄠ ㄍㄧㄥ ㄚˋ	kha-sau-king-á	kha-sau-keng-á
 腳踏	ㄎㄚ ㄉㄚㆷ̇	kha-ta̍h	kha-ta̍h
 腳踏仔	ㄎㄚ ㄉㄚㆷ̇ ㄚˋ	kha-ta̍h-á	kha-ta̍h-á
@@ -76301,6 +76620,7 @@
 膏膏纏	ㄍㄛˊ ㄍㄛˊ ㄉㆪˊ	kô-kô-tînn	kô-kô-tîⁿ
 膏藥	ㄍㄛ ㄧㄛㆷ̇	ko-io̍h	ko-io̍h
 膏藥	ㄍㆦ ㄧㄛㆷ̇	koo-io̍h	ko͘-io̍h
+膏豆油	ㄍㄛ ㄉㄠ˫ ㄧㄨˊ	ko-tāu-iû	ko-tāu-iû
 膘	ㄅㄧㄛ	pio	pio
 膚	ㄆㆦ	phoo	pho͘
 膚	ㄏㄨ	hu	hu
@@ -76495,6 +76815,7 @@
 臨急	ㄌㄧㆬˊ ㄍㄧㆴ	lîm-kip	lîm-kip
 臨時	ㄌㄧㆬˊ ㄒㄧˊ	lîm-sî	lîm-sî
 臨時動議	ㄌㄧㆬˊ ㄒㄧˊ ㄉㆲ˫ ㆣㄧ˫	lîm-sî tōng-gī	lîm-sî tōng-gī
+臨時工	ㄌㄧㆬˊ ㄒㄧˊ ㄍㄤ	lîm-sî-kang	lîm-sî-kang
 臨時政府	ㄌㄧㆬˊ ㄒㄧˊ ㄐㄧㄥ˪ ㄏㄨˋ	lîm-sî tsìng-hú	lîm-sî chèng-hú
 臨時臨曜	ㄌㄧㆬˊ ㄒㄧˊ ㄌㄧㆬˊ ㄧㄠ˫	lîm-sî-lîm-iāu	lîm-sî-lîm-iāu
 臨時臨曜	ㄌㄧㆰˊ ㄒㄧˊ ㄌㄧㆰˊ ㄧㄠ˫	liâm-sî-liâm-iāu	liâm-sî-liâm-iāu
@@ -76799,7 +77120,7 @@
 臭土味	ㄘㄠ˪ ㄊㆦˊ ㆠㄧ˫	tshàu-thôo-bī	chhàu-thô͘-bī
 臭塗味	ㄘㄠ˪ ㄊㆦˊ ㆠㄧ˫	tshàu-thôo-bī	chhàu-thô͘-bī
 臭天黃	ㄙㄢ˪ ㄏㄨㄧㆷ ㄘㄠˋ	sàn-huih-tsháu	sàn-huih-chháu
-臭奶仔羶	ㄑㄧㄠ˪ ㄋㄧ ㄚˋ ㄏㄧㄢ˪	tshiàu-ni-á-hiàn	chhiàu-ni-á-hiàn
+臭奶仔羶	ㄘㄠ˪ ㄋㄧ ㄚˋ ㄏㄧㄢ˪	tshàu-ni-á-hiàn	chhàu-ni-á-hiàn
 臭奶仔羶	ㄘㄠ˪ ㄌㄧㄥ ㄚˋ ㄏㄧㄢ˪	tshàu-ling-á-hiàn	chhàu-leng-á-hiàn
 臭奶呆	ㄘㄠ˪ ㄋㄧ ㄉㄞ	tshàu-ni-tai	chhàu-ni-tai
 臭奶呆	ㄘㄠ˪ ㄌㄧㄣ ㄉㄞ	tshàu-lin-tai	chhàu-lin-tai
@@ -77119,6 +77440,7 @@
 臺中盆地	ㄉㄞˊ ㄉㄧㆲ ㄆㄨㄣˊ ㄉㆤ˫	Tâi-tiong Phûn-tē	Tâi-tiong Phûn-tē
 臺北	ㄉㄞˊ ㄅㄚㆻ	Tâi-pak	Tâi-pak
 臺北人	ㄉㄞˊ ㄅㄚㆻ ㄌㄤˊ	Tâi-pak-lâng	Tâi-pak-lâng
+臺北倯	ㄉㄞˊ ㄅㄚㆻ ㄙㆲˊ	Tâi-pak-sông	Tâi-pak-sông
 臺北商大	ㄉㄞˊ ㄅㄚㆻ ㄒㄧㆲ ㄉㄞ˫	Tâi-pak Siong-tāi	Tâi-pak Siong-tāi
 臺北地院	ㄉㄞˊ ㄅㄚㆻ ㄉㄨㆤ˫ ㆪ˫	Tâi-pak Tuē-īnn	Tâi-pak Tōe-īⁿ
 臺北大巨蛋	ㄉㄞˊ ㄅㄚㆻ ㄉㄨㄚ˫ ㄍㄧ˫ ㄉㄢ˪	Tâi-pak Tuā-kī-tàn	Tâi-pak Tōa-kī-tàn
@@ -77392,6 +77714,8 @@
 舊屬	ㄍㄨ˫ ㄒㄧㆦㆻ̇	kū-sio̍k	kū-sio̍k
 舊岫	ㄍㄨ˫ ㄒㄧㄨ˫	kū-siū	kū-siū
 舊年	ㄍㄨ˫ ㄋㄧˊ	kū-nî	kū-nî
+舊年尾	ㄍㄨ˫ ㄋㄧˊ ㆠㄨㆤˋ	kū-nî-bué	kū-nî-bóe
+舊年尾	ㄍㄨ˫ ㄋㄧˊ ㆠㆤˋ	kū-nî-bé	kū-nî-bé
 舊年度	ㄍㄨ˫ ㄋㄧˊ ㄉㆦ˫	kū-nî-tōo	kū-nî-tō͘
 舊底	ㄍㄨ˫ ㄉㄨㆤˋ	kū-tué	kū-tóe
 舊底	ㄍㄨ˫ ㄉㆤˋ	kū-té	kū-té
@@ -77499,6 +77823,7 @@
 舞動	ㆠㄨˋ ㄉㆲ˫	bú-tōng	bú-tōng
 舞台	ㆠㄨˋ ㄉㄞˊ	bú-tâi	bú-tâi
 舞台劇	ㆠㄨˋ ㄉㄞˊ ㄍㄧㆦㆻ̇	bú-tâi-kio̍k	bú-tâi-kio̍k
+舞台劇	ㆠㄨˋ ㄉㄞˊ ㄍㄧㆻ̇	bú-tâi-ki̍k	bú-tâi-ke̍k
 舞啥	ㆠㄨˋ ㄒㄧㆩˋ	bú-siánn	bú-siáⁿ
 舞團	ㆠㄨˋ ㄊㄨㄢˊ	bú-thuân	bú-thoân
 舞場	ㆠㄨˋ ㄉㄧㆫˊ	bú-tiûnn	bú-tiûⁿ
@@ -78311,6 +78636,8 @@
 苦塊塊	ㄎㆦˋ ㄉㆤㆷ ㄉㆤㆷ	khóo-teh-teh	khó͘-teh-teh
 苦境	ㄎㆦˋ ㄍㄧㄥˋ	khóo-kíng	khó͘-kéng
 苦學	ㄎㆦˋ ㄏㄚㆻ̇	khóo-ha̍k	khó͘-ha̍k
+苦尾	ㄎㆦˋ ㆠㄨㆤˋ	khóo-bué	khó͘-bóe
+苦尾	ㄎㆦˋ ㆠㆤˋ	khóo-bé	khó͘-bé
 苦尾菜	ㄎㆦˋ ㆠㄨㆤˋ ㄘㄞ˪	khóo-bué-tshài	khó͘-bóe-chhài
 苦尾菜	ㄎㆦˋ ㆠㆤˋ ㄘㄞ˪	khóo-bé-tshài	khó͘-bé-chhài
 苦工	ㄎㆦˋ ㄍㄤ	khóo-kang	khó͘-kang
@@ -79612,6 +79939,8 @@
 落交	ㄌㄠ˪ ㄍㄠ	làu-kau	làu-kau
 落交流道	ㄌㄛㆷ ㄍㄠ ㄌㄧㄨˊ ㄉㄛ˫	loh kau-liû-tō	loh kau-liû-tō
 落人	ㄌㄠ˪ ㄌㄤˊ	làu-lâng	làu-lâng
+落人喙脣皮	ㄌㄛㆷ̇ ㄌㄤˊ ㄘㄨㄧ˪ ㄉㄨㄣˊ ㄆㄨㆤˊ	lo̍h lâng tshuì-tûn-phuê	lo̍h lâng chhùi-tûn-phôe
+落人喙脣皮	ㄌㄛㆷ̇ ㄌㄤˊ ㄘㄨㄧ˪ ㄉㄨㄣˊ ㄆㆤˊ	lo̍h lâng tshuì-tûn-phê	lo̍h lâng chhùi-tûn-phê
 落人嘴	ㄌㄛㆷ̇ ㄌㄤˊ ㄘㄨㄧ˪	lo̍h-lâng-tshuì	lo̍h-lâng-chhùi
 落人的喙	ㄌㄛㆷ̇ ㄌㄤˊ ㆤˊ ㄘㄨㄧ˪	lo̍h-lâng-ê-tshuì	lo̍h-lâng-ê-chhùi
 落任	ㄌㄛㆷ̇ ㄌㄧㆬ˫	lo̍h-līm	lo̍h-līm
@@ -79666,6 +79995,8 @@
 落坐	ㄌㄛㆷ ㄘㆤ˫	loh- tshē	loh- chhē
 落坐	ㄌㄛㆷ̇ ㄘㆤ˫	lo̍h-tshē	lo̍h-chhē
 落坐	ㄌㄠ˪ ㄘㆤ˫	làu-tshē	làu-chhē
+落坐	ㄌㄠ˪ ㄘㆤㆷ	làu-tsheh	làu-chheh
+落坐	ㄌㄠ˪ ㄘㆤㆷ̇	làu-tshe̍h	làu-chhe̍h
 落坐落坐	ㄌㄠ˪ ㄘㆤ˫ ㄌㄠ˪ ㄘㆤ˫	làu tshē làu tshē	làu chhē làu chhē
 落坔	ㄌㄛㆷ̇ ㄌㆰ˪	lo̍h-làm	lo̍h-làm
 落場	ㄌㄛㆷ̇ ㄉㄧㆫˊ	lo̍h-tiûnn	lo̍h-tiûⁿ
@@ -79828,8 +80159,10 @@
 落第	ㄌㆦㆻ̇ ㄉㆤ˫	lo̍k-tē	lo̍k-tē
 落筆	ㄌㄛㆷ̇ ㄅㄧㆵ	lo̍h-pit	lo̍h-pit
 落籍	ㄌㄛㆷ̇ ㄐㄧㆻ̇	lo̍h-tsi̍k	lo̍h-che̍k
+落米仔	ㄌㄚㆻ ㆠㄧˋ ㄚˋ	lak-bí-á	lak-bí-á
 落米雪	ㄌㄛㆷ̇ ㆠㄧˋ ㄙㆤㆷ	lo̍h-bí-seh	lo̍h-bí-seh
 落粧	ㄌㄛㆷ̇ ㄗㆭ	lo̍h-tsng	lo̍h-chng
+落粽	ㄌㄠ˪ ㄗㄤ˪	làu-tsàng	làu-chàng
 落糞	ㄌㄛㆷ̇ ㄅㄨㄣ˪	lo̍h-pùn	lo̍h-pùn
 落糬	ㄌㄠ˪ ㄐㄧˊ	làu-tsî	làu-chî
 落糬	ㄌㄠ˪ ㄗㄨˊ	làu-tsû	làu-chû
@@ -79840,6 +80173,7 @@
 落耳	ㄌㄛㆷ̇ ㄏㄧ˫	lo̍h-hī	lo̍h-hī
 落耳	ㄌㄛㆷ̇ ㄏㆪ˫	lo̍h-hīnn	lo̍h-hīⁿ
 落職	ㄌㄚㆻ ㄐㄧㆵ	lak-tsit	lak-chit
+落肉	ㄌㄚㆻ ㆠㄚㆷ	lak-bah	lak-bah
 落肉	ㄌㄛㆷ̇ ㆠㄚㆷ	lo̍h-bah	lo̍h-bah
 落肚	ㄌㄛㆷ̇ ㄉㆦ˫	lo̍h-tōo	lo̍h-tō͘
 落肚痧	ㄌㄠ˪ ㄉㆦ˫ ㄙㄨㄚ	làu-tōo-sua	làu-tō͘-soa
@@ -79848,6 +80182,7 @@
 落肩風	ㄌㄠ˪ ㄍㄧㄥ ㄏㆲ	làu-king-hong	làu-keng-hong
 落胎	ㄌㄠ˪ ㄊㄜ	làu-ther	làu-ther
 落胎	ㄌㄠ˪ ㄊㆤ	làu-the	làu-the
+落胸落胛	ㄌㄠ˪ ㄏㄧㄥ ㄌㄠ˪ ㄍㄚㆷ	làu-hing-làu-kah	làu-heng-làu-kah
 落腳	ㄌㄛㆷ̇ ㄎㄚ	lo̍h-kha	lo̍h-kha
 落腳氣	ㄌㄛㆷ̇ ㄎㄚ ㄎㄧ˪	lo̍h-kha-khì	lo̍h-kha-khì
 落腳生	ㄌㆦㆻ̇ ㄎㄚ ㄒㄧㄥ	lo̍k-kha-sing	lo̍k-kha-seng
@@ -80761,6 +81096,7 @@
 薰殼仔	ㄏㄨㄣ ㄎㆦㆻ ㄚˋ	hun-khok-á	hun-khok-á
 薰油	ㄏㄨㄣ ㄧㄨˊ	hun-iû	hun-iû
 薰節仔	ㄏㄨㄣ ㄐㄧㄚㆵ ㄚˋ	hun-tsiat-á	hun-chiat-á
+薰篋仔	ㄏㄨㄣ ㄎㆤㆷ ㄚˋ	hun-kheh-á	hun-kheh-á
 薰絲	ㄏㄨㄣ ㄒㄧ	hun-si	hun-si
 薰絲	ㄏㄨㄣ ㄒㄧ˫	hun-sī	hun-sī
 薰肉	ㄏㄨㄣ ㆠㄚㆷ	hun-bah	hun-bah
@@ -81965,9 +82301,12 @@
 蟲草	ㄊㄤˊ ㄘㄠˋ	thâng-tsháu	thâng-chháu
 蟲豸	ㄊㄤˊ ㄊㄨㄚ˫	thâng-thuā	thâng-thōa
 蟳	ㄐㄧㆬˊ	tsîm	chîm
+蟳仁	ㄐㄧㆬˊ ㄌㄧㄣˊ	tsîm-lîn	chîm-lîn
+蟳仁	ㄐㄧㆬˊ ㆢㄧㄣˊ	tsîm-jîn	chîm-jîn
 蟳仔	ㄐㄧㆬˊ ㄚˋ	tsîm-á	chîm-á
 蟳仔仁	ㄐㄧㆬˊ ㄚˋ ㄌㄧㄣˊ	tsîm-á-lîn	chîm-á-lîn
 蟳仔仁	ㄐㄧㆬˊ ㄚˋ ㆢㄧㄣˊ	tsîm-á-jîn	chîm-á-jîn
+蟳仔卵	ㄐㄧㆬˊ ㄚˋ ㄋㆭ˫	tsîm-á-nn̄g	chîm-á-nn̄g
 蟳仔球	ㄐㄧㆬˊ ㄚˋ ㄍㄧㄨˊ	tsîm-á-kiû	chîm-á-kiû
 蟳味條	ㄐㄧㆬˊ ㆠㄧ˫ ㄌㄧㄠˊ	tsîm-bī-liâu	chîm-bī-liâu
 蟳味簽	ㄐㄧㆬˊ ㆠㄧ˫ ㄑㄧㆰ	tsîm-bī-tshiam	chîm-bī-chhiam
@@ -82066,6 +82405,8 @@
 蠶	ㄘㆰˊ	tshâm	chhâm
 蠶仔	ㄊㆰˊ ㄚˋ	thâm-á	thâm-á
 蠶仔樹	ㄋㄧㄨˊ ㄚˋ ㄑㄧㄨ˫	niû-á-tshiū	niû-á-chhiū
+蠶仔絲	ㄊㆰˊ ㄚˋ ㄒㄧ	thâm-á-si	thâm-á-si
+蠶仔葉	ㄊㆰˊ ㄚˋ ㄏㄧㄛㆷ̇	thâm-á-hio̍h	thâm-á-hio̍h
 蠶仔葉樹	ㄋㄧㄨˊ ㄚˋ ㄏㄧㄛㆷ̇ ㄑㄧㄨ˫	niû-á-hio̍h-tshiū	niû-á-hio̍h-chhiū
 蠶豆	ㄘㄢˊ ㄉㄠ˫	tshân-tāu	chhân-tāu
 蠶豆	ㄘㆰˊ ㄉㄠ˫	tshâm-tāu	chhâm-tāu
@@ -82254,6 +82595,7 @@
 行伍	ㄏㄤˊ ㄫㆦˋ	hâng-ngóo	hâng-ngó͘
 行位	ㄍㄧㆩˊ ㄨㄧ˫	kiânn-uī	kiâⁿ-ūi
 行使	ㄏㄧㄥˊ ㄙㄨˋ	hîng-sú	hêng-sú
+行倒轉	ㄍㄧㆩˊ ㄉㄛ˪ ㄉㆭˋ	kiânn tò-tńg	kiâⁿ tò-tńg
 行倒退	ㄍㄧㆩˊ ㄉㄛ˪ ㄊㄨㆤ˪	kiânn tò-thuè	kiâⁿ tò-thòe
 行倒退	ㄍㄧㆩˊ ㄉㄛ˪ ㄊㆤ˪	kiânn-tò-thè	kiâⁿ-tò-thè
 行健機	ㄍㄧㆩˊ ㄍㄧㄢ˫ ㄍㄧ	kiânn-kiān-ki	kiâⁿ-kiān-ki
@@ -82364,12 +82706,14 @@
 行索	ㄍㄧㆩˊ ㄙㄛㆷ	kiânn-soh	kiâⁿ-soh
 行經	ㄍㄧㆩˊ ㄍㄧㄥ	kiânn-king	kiâⁿ-keng
 行義橋	ㄏㄧㄥ˫ ㆣㄧ˫ ㄍㄧㄛˊ	Hīng-gī-kiô	Hēng-gī-kiô
+行翻頭	ㄍㄧㆩˊ ㄏㄨㄢ ㄊㄠˊ	kiânn huan-thâu	kiâⁿ hoan-thâu
 行者	ㄏㄧㄥˊ ㄐㄧㄚˋ	hîng-tsiá	hêng-chiá
 行腳	ㄍㄧㆩˊ ㄎㄚ	kiânn-kha	kiâⁿ-kha
 行腳到	ㄍㄧㆩˊ ㄎㄚ ㄍㄠ˪	kiânn-kha-kàu	kiâⁿ-kha-kàu
 行腳花	ㄍㄧㆩˊ ㄎㄚ ㄏㄨㆤ	kiânn-kha-hue	kiâⁿ-kha-hoe
 行船	ㄍㄧㆩˊ ㄗㄨㄣˊ	kiânn-tsûn	kiâⁿ-chûn
 行船人	ㄍㄧㆩˊ ㄗㄨㄣˊ ㄌㄤˊ	kiânn-tsûn-lâng	kiâⁿ-chûn-lâng
+行船客	ㄍㄧㆩˊ ㄗㄨㄣˊ ㄎㆤㆷ	kiânn-tsûn-kheh	kiâⁿ-chûn-kheh
 行落來	ㄍㄧㆩˊ ㄌㄛㆷ̇ ㄌㄞ˙	kiânn--lo̍h-lâi	kiâⁿ--lo̍h-lâi
 行落去	ㄍㄧㆩˊ ㄌㄛㆷ̇ ㄎㄧ˙	kiânn--lo̍h-khì	kiâⁿ--lo̍h-khì
 行著路	ㄍㄧㆩˊ ㄉㄧㄛㆷ̇ ㄌㆦ˫	kiânn-tio̍h-lōo	kiâⁿ-tio̍h-lō͘
@@ -82389,6 +82733,7 @@
 行起去	ㄍㄧㆩˊ ㄎㄧ˙ ㄎㄧ˙	kiânn--khí-khì	kiâⁿ--khí-khì
 行跡	ㄍㄧㆩˊ ㄌㄧㄚㆷ	kiânn-liah	kiâⁿ-liah
 行跡	ㄍㄧㆩˊ ㆢㄧㄚㆷ	kiânn-jiah	kiâⁿ-jiah
+行跤到	ㄍㄧㆩˊ ㄎㄚ ㄍㄠ˪	kiânn-kha-kàu	kiâⁿ-kha-kàu
 行跤花	ㄍㄧㆩˊ ㄎㄚ ㄏㄨㆤ	kiânn-kha-hue	kiâⁿ-kha-hoe
 行跤踏	ㄍㄧㆩˊ ㄎㄚ ㄉㄚㆷ̇	kiânn-kha-ta̍h	kiâⁿ-kha-ta̍h
 行路	ㄍㄧㆩˊ ㄌㆦ˫	kiânn-lōo	kiâⁿ-lō͘
@@ -82429,6 +82774,7 @@
 行香	ㄏㄧㄥˊ ㄏㄧㆫ	hîng-hiunn	hêng-hiuⁿ
 行駛	ㄏㄧㄥˊ ㄙㄨˋ	hîng-sú	hêng-sú
 行騙	ㄏㄧㄥˊ ㄆㄧㄢ˪	hîng-phiàn	hêng-phiàn
+行骹到	ㄍㄧㆩˊ ㄎㄚ ㄍㄠ˪	kiânn-kha-kàu	kiâⁿ-kha-kàu
 行骹花	ㄍㄧㆩˊ ㄎㄚ ㄏㄨㆤ	kiânn-kha-hue	kiâⁿ-kha-hoe
 行𣍐開腳	ㄍㄧㆩˊ ㆠㄨㆤ˫ ㄎㄨㄧ ㄎㄚ	kiânn-buē-khui-kha	kiâⁿ-bōe-khui-kha
 行𣍐開腳	ㄍㄧㆩˊ ㆠㆤ˫ ㄎㄨㄧ ㄎㄚ	kiânn-bē-khui-kha	kiâⁿ-bē-khui-kha
@@ -82811,6 +83157,7 @@
 袂曉看風勢	ㆠㆤ˫ ㄏㄧㄠˋ ㄎㄨㆩ˪ ㄏㆲ ㄙㆤ˪	bē-hiáu khuànn hong-sè	bē-hiáu khòaⁿ hong-sè
 袂曉衰	ㆠㄨㆤ˫ ㄏㄧㄠˋ ㄙㄨㆤ	buē-hiáu-sue	bōe-hiáu-soe
 袂曉衰	ㆠㆤ˫ ㄏㄧㄠˋ ㄙㄨㆤ	bē-hiáu-sue	bē-hiáu-soe
+袂曉見笑	ㆠㄨㆤ˫ ㄏㄧㄠˋ ㄍㄧㄢ˪ ㄒㄧㄠ˪	buē-hiáu kiàn-siàu	bōe-hiáu kiàn-siàu
 袂曉見笑	ㆠㆤ˫ ㄏㄧㄠˋ ㄍㄧㄢ˪ ㄒㄧㄠ˪	bē-hiáu kiàn-siàu	bē-hiáu kiàn-siàu
 袂曉講話	ㆠㆤ˫ ㄏㄧㄠˋ ㄍㆲˋ ㄨㆤ˫	bē-hiáu kóng-uē	bē-hiáu kóng-ōe
 袂曉踅鹿角	ㆠㆤ˫ ㄏㄧㄠˋ ㄙㆤㆷ̇ ㄌㆦㆻ̇ ㄍㄚㆻ	bē-hiáu se̍h lo̍k-kak	bē-hiáu se̍h lo̍k-kak
@@ -82873,7 +83220,7 @@
 袂褒得	ㆠㆤ˫ ㄅㄛ ㄉㄧㆵ	bē po tit	bē po tit
 袂要緊	ㆠㄨㆤ˫ ㄚˋ ㄍㄧㄣˋ	buē á-kín	bōe á-kín
 袂要緊	ㆠㄨㆤ˫ ㄧㄠ˪ ㄍㄧㄣˋ	buē iàu-kín	bōe iàu-kín
-袂要緊	ㆠㆤ˫ ㄧㄠ˪ ㄍㄧㄣˋ	bē-iàu-kín	bē-iàu-kín
+袂要緊	ㆠㆤ˫ ㄧㄠ˪ ㄍㄧㄣˋ	bē iàu-kín	bē iàu-kín
 袂見眾	ㆠㄨㆤ˫ ㄍㆪ˪ ㄐㄧㄥ˪	buē-kìnn-tsìng	bōe-kìⁿ-chèng
 袂見眾	ㆠㆤ˫ ㄍㆪ˪ ㄐㄧㄥ˪	bē-kìnn-tsìng	bē-kìⁿ-chèng
 袂見眾得	ㆠㆤ˫ ㄍㆪ˪ ㄐㄧㄥ˪ ㄉㄧㆵ	bē-kìnn-tsìng-tit	bē-kìⁿ-chèng-tit
@@ -82958,6 +83305,7 @@
 袚	ㄆㄨㄚㆷ̇	phua̍h	phoa̍h
 袚巾	ㄆㄨㄚㆷ̇ ㄍㄧㄣ	phua̍h-kin	phoa̍h-kin
 袚巾	ㄆㄨㄚㆷ̇ ㄍㄨㄣ	phua̍h-kun	phoa̍h-kun
+袚袚	ㄆㄨㄚㆷ̇ ㄆㄨㄚㆷ̇	phua̍h-phua̍h	phoa̍h-phoa̍h
 袚鍊	ㄆㄨㄚㆷ̇ ㄌㄧㄢ˫	phua̍h-liān	phoa̍h-liān
 袜仔	ㆠㄨㆤㆷ̇ ㄚˋ	bue̍h-á	boe̍h-á
 袞	ㄍㄨㄣˋ	kún	kún
@@ -83059,6 +83407,7 @@
 裂戎散甲	ㄌㄧㆷ̇ ㄌㄧㆲˊ ㄙㄨㆩ˪ ㄍㄚㆷ	li̍h-liông-suànn-kah	li̍h-liông-sòaⁿ-kah
 裂扦	ㄌㄧ˪ ㄘㄨㆩ	lì-tshuann	lì-chhoaⁿ
 裂扦	ㄌㄧㄚㆷ ㄘㄨㆩ	liah-tshuann	liah-chhoaⁿ
+裂扦	ㄌㄧㆷ̇ ㄘㄨㆩ	li̍h-tshuann	li̍h-chhoaⁿ
 裂獅獅	ㄌㄧㆷ̇ ㄙㄞ ㄙㄞ	li̍h-sai-sai	li̍h-sai-sai
 裂痕	ㄌㄧㄚㆵ̇ ㄏㄨㄣˊ	lia̍t-hûn	lia̍t-hûn
 裂痕	ㄌㄧㆷ̇ ㄏㄨㄣˊ	li̍h-hûn	li̍h-hûn
@@ -83069,6 +83418,8 @@
 裂經	ㄌㄧㆷ̇ ㄍㄧㄥ	li̍h-king	li̍h-keng
 裂線坐	ㄌㄧㆷ̇ ㄙㄨㆩ˪ ㄗㄨㆤ˫	li̍h-suànn-tsuē	li̍h-sòaⁿ-chōe
 裂線坐	ㄌㄧㆷ̇ ㄙㄨㆩ˪ ㄗㆤ˫	li̍h-suànn-tsē	li̍h-sòaⁿ-chē
+裂線綴	ㄌㄧㆷ̇ ㄙㄨㆩ˪ ㄗㄨㆤ˫	li̍h-suànn-tsuē	li̍h-sòaⁿ-chōe
+裂線綴	ㄌㄧㆷ̇ ㄙㄨㆩ˪ ㄗㆤ˫	li̍h-suànn-tsē	li̍h-sòaⁿ-chē
 裂縫	ㄌㄧㆷ̇ ㄆㄤ˫	li̍h-phāng	li̍h-phāng
 裂胸散甲	ㄌㄧㆷ̇ ㄏㄧㄥ ㄙㄢ˪ ㄍㄚㆷ	li̍h hing sàn kah	li̍h heng sàn kah
 裂開	ㄌㄧㄚㆷ ㄎㄨㄧ	liah-khui	liah-khui
@@ -83237,6 +83588,7 @@
 裼	ㄊㆤㆷ	theh	theh
 裼屑屑	ㄊㆤㆷ ㄙㄨㆵ ㄙㄨㆵ	theh-sut-sut	theh-sut-sut
 裼溜溜	ㄊㆤㆷ ㄌㄧㄨ ㄌㄧㄨ	theh-liu-liu	theh-liu-liu
+裼食	ㄊㆤㆷ ㄐㄧㄚㆷ̇	theh-tsia̍h	theh-chia̍h
 製	ㄗㆤ˪	tsè	chè
 製作	ㄗㆤ˪ ㄗㆦㆻ	tsè-tsok	chè-chok
 製作人	ㄗㆤ˪ ㄗㆦㆻ ㄌㄧㄣˊ	tsè-tsok-lîn	chè-chok-lîn
@@ -83748,6 +84100,7 @@
 規定	ㄍㄨㄧ ㄉㄧㄥ˫	kui-tīng	kui-tēng
 規家伙仔	ㄍㄨㄧ ㄍㆤ ㄏㄨㆤˋ ㄚˋ	kui-ke-hué-á	kui-ke-hóe-á
 規家伙仔	ㄍㄨㄧ ㄍㆤ ㄏㆤˋ ㄚˋ	kui-ke-hé-á	kui-ke-hé-á
+規家口仔	ㄍㄨㄧ ㄍㆤ ㄎㄠˋ ㄚˋ	kui-ke-kháu-á	kui-ke-kháu-á
 規山坪	ㄍㄨㄧ ㄙㄨㆩ ㄆㄧㆩˊ	kui-suann-phiânn	kui-soaⁿ-phiâⁿ
 規崙日	ㄍㄨㄧ ㄋㆭˊ ㄌㄧㆵ̇	kui-nn̂g-li̍t	kui-nn̂g-li̍t
 規崙日	ㄍㄨㄧ ㄋㆭˊ ㆢㄧㆵ̇	kui-nn̂g-ji̍t	kui-nn̂g-ji̍t
@@ -83908,6 +84261,7 @@
 親家倌	ㄑㄧㄣ ㄍㆤ ㄍㄨㆩ	tshin-ke-kuann	chhin-ke-koaⁿ
 親家公	ㄑㄧㄣ ㄍㆤ ㄍㆲ	tshin-ke-kong	chhin-ke-kong
 親家姆	ㄑㄧㄣ ㄍㆤ ㆬˋ	tshin-ke-ḿ	chhin-ke-ḿ
+親家媽	ㄑㄧㄣ ㄍㆤ ㄇㄚˋ	tshin-ke-má	chhin-ke-má
 親密	ㄑㄧㄣ ㆠㄧㆵ̇	tshin-bi̍t	chhin-bi̍t
 親屬	ㄑㄧㄣ ㄒㄧㆦㆻ̇	tshin-sio̍k	chhin-sio̍k
 親情	ㄑㄧㄣ ㄐㄧㄥˊ	tshin-tsîng	chhin-chêng
@@ -83929,6 +84283,8 @@
 親生	ㄑㄧㄣ ㄒㆪ	tshin-sinn	chhin-siⁿ
 親生	ㄑㄧㄣ ㄙㆥ	tshin-senn	chhin-seⁿ
 親生囝	ㄑㄧㄣ ㄙㆥ ㄍㄧㆩˋ	tshin-senn-kiánn	chhin-seⁿ-kiáⁿ
+親生的	ㄑㄧㄣ ㄒㆪ ㆤ˙	tshin-sinn--ê	chhin-siⁿ--ê
+親生的	ㄑㄧㄣ ㄙㆥ ㆤ˙	tshin-senn--ê	chhin-seⁿ--ê
 親疊親	ㄑㄧㄣ ㄊㄚㆷ̇ ㄑㄧㄣ	tshin-tha̍h-tshin	chhin-tha̍h-chhin
 親疊親	ㄑㄧㄣ ㄊㄧㄚㆴ̇ ㄑㄧㄣ	tshin-thia̍p-tshin	chhin-thia̍p-chhin
 親目	ㄑㄧㄣ ㆠㄚㆻ̇	tshin-ba̍k	chhin-ba̍k
@@ -84132,12 +84488,17 @@
 解職	ㄍㄞˋ ㄐㄧㆵ	kái-tsit	kái-chit
 解脫	ㄍㄞˋ ㄊㄨㄚㆵ	kái-thuat	kái-thoat
 解薰	ㄍㄞˋ ㄏㄨㄣ	kái-hun	kái-hun
+解藥	ㄍㄞˋ ㄧㄛㆷ̇	kái-io̍h	kái-io̍h
 解衰	ㄍㄞˋ ㄙㄨㆤ	kái-sue	kái-soe
 解說	ㄍㄞˋ ㄙㄨㆤㆷ	kái-sueh	kái-soeh
 解說	ㄍㄞˋ ㄙㆤㆷ	kái-seh	kái-seh
 解說	ㄍㄨㆤˋ ㄙㄨㆤㆷ	kué-sueh	kóe-soeh
 解說	ㄍㄨㆤˋ ㄙㆤㆷ	kué-seh	kóe-seh
 解說	ㄍㆤˋ ㄙㄨㆤㆷ	ké-sueh	ké-soeh
+解說員	ㄍㄞˋ ㄙㄨㆤㆷ ㄨㄢˊ	kái-sueh-uân	kái-soeh-oân
+解說員	ㄍㄞˋ ㄙㄨㆤㆷ ㆣㄨㄢˊ	kái-sueh-guân	kái-soeh-goân
+解說員	ㄍㄞˋ ㄙㆤㆷ ㄨㄢˊ	kái-seh-uân	kái-seh-oân
+解說員	ㄍㄞˋ ㄙㆤㆷ ㆣㄨㄢˊ	kái-seh-guân	kái-seh-goân
 解讀	ㄍㄞˋ ㄊㆦㆻ̇	kái-tho̍k	kái-tho̍k
 解送	ㄍㄞˋ ㄙㄤ˪	kái-sàng	kái-sàng
 解酒	ㄍㄞˋ ㄐㄧㄨˋ	kái-tsiú	kái-chiú
@@ -84285,6 +84646,7 @@
 計會	ㄍㆤ˪ ㆤ˪	kè-è	kè-è
 計略	ㄍㆤ˪ ㄌㄧㄚㆻ̇	kè-lia̍k	kè-lia̍k
 計略	ㄍㆤ˪ ㄌㄧㆦㆻ̇	kè-lio̍k	kè-lio̍k
+計畫	ㄍㆤ˪ ㄨㄧ˫	kè-uī	kè-ūi
 計畫	ㄍㆤ˪ ㄨㆤ˫	kè-uē	kè-ōe
 計程仔	ㄍㆤ˪ ㄊㄧㄥˊ ㄚˋ	kè-thîng-á	kè-thêng-á
 計程車	ㄍㆤ˪ ㄉㄧㄥˊ ㄑㄧㄚ	kè-tîng-tshia	kè-têng-chhia
@@ -84334,6 +84696,7 @@
 討情	ㄊㄛˋ ㄐㄧㄥˊ	thó-tsîng	thó-chêng
 討惜惜	ㄊㄛˋ ㄒㄧㄛㆷ ㄒㄧㄛㆷ	thó-sioh-sioh	thó-sioh-sioh
 討戰	ㄊㄛˋ ㄐㄧㄢ˪	thó-tsiàn	thó-chiàn
+討捔	ㄊㄛˋ ㄍㄚㆻ̇	thó-ka̍k	thó-ka̍k
 討掠	ㄊㄛˋ ㄌㄧㄚㆷ̇	thó-lia̍h	thó-lia̍h
 討掬	ㄊㄛˋ ㄍㄚㆻ̇	thó-ka̍k	thó-ka̍k
 討救兵	ㄊㄛˋ ㄍㄧㄨ˪ ㄅㄧㄥ	thó-kiù-ping	thó-kiù-peng
@@ -84415,6 +84778,7 @@
 託辦	ㄊㆦㆻ ㄅㄢ˫	thok-pān	thok-pān
 記	ㄍㄧ˪	kì	kì
 記下	ㄍㄧ˪ ㄏㄚ˫	kì-hā	kì-hā
+記事	ㄍㄧ˪ ㄙㄨ˫	kì-sū	kì-sū
 記事本	ㄍㄧ˪ ㄙㄨ˫ ㄅㄨㄣˋ	kì-sū-pún	kì-sū-pún
 記人	ㄍㄧ˪ ㄌㄤˊ	kì lâng	kì lâng
 記分	ㄍㄧ˪ ㄏㄨㄣ	kì-hun	kì-hun
@@ -84756,6 +85120,7 @@
 話題	ㄨㆤ˫ ㄉㄨㆤˊ	uē-tuê	ōe-tôe
 話題	ㄨㆤ˫ ㄉㆤˊ	uē-tê	ōe-tê
 話骨	ㄨㆤ˫ ㄍㄨㆵ	uē-kut	ōe-kut
+話鬚	ㄨㆤ˫ ㄑㄧㄨ	uē-tshiu	ōe-chhiu
 該	ㄍㄞ	kai	kai
 該哉	ㄍㄞ ㄗㄞ˪	kai-tsài	kai-chài
 該欲衰	ㄍㄞ ㆠㄨㆤㆷ ㄙㄨㆤ	kai-bueh-sue	kai-boeh-soe
@@ -84777,7 +85142,9 @@
 詳解	ㄒㄧㆲˊ ㄍㄞˋ	siông-kái	siông-kái
 詹	ㄐㄧㆰ	Tsiam	Chiam
 詼	ㄎㄨㆤ	khue	khoe
+詼	ㄎㆤ	khe	khe
 詼仙	ㄎㄨㆤ ㄒㄧㄢ	khue-sian	khoe-sian
+詼仙	ㄎㆤ ㄒㄧㄢ	khe-sian	khe-sian
 詼妹仔	ㄎㄨㆤ ㄇㄨㆤ˫ ㄚˋ	khue-muē-á	khoe-mōe-á
 詼妹仔	ㄎㄨㆤ ㄇㆤ˫ ㄚˋ	khue-mē-á	khoe-mē-á
 詼妹仔	ㄎㄨㆤ ㆠㆤ˫ ㄚˋ	khue-bē-á	khoe-bē-á
@@ -85181,6 +85548,7 @@
 請問	ㄑㄧㆩˋ ㄇㆭ˫	tshiánn-mn̄g	chhiáⁿ-mn̄g
 請坐	ㄑㄧㆩˋ ㄗㆤ˫	tshiánn-tsē	chhiáⁿ-chē
 請安	ㄑㄧㄥˋ ㄢ	tshíng-an	chhéng-an
+請客	ㄑㄧㆩˋ ㄎㆤㆷ	tshiánn-kheh	chhiáⁿ-kheh
 請帖	ㄑㄧㆩˋ ㄊㄧㄚㆴ	tshiánn-thiap	chhiáⁿ-thiap
 請拳	ㄑㄧㆩˋ ㄍㄨㄣˊ	tshiánn-kûn	chhiáⁿ-kûn
 請教	ㄑㄧㄥˋ ㄍㄠ˪	tshíng-kàu	chhéng-kàu
@@ -85567,6 +85935,7 @@
 譟	ㄘㄛ˪	tshò	chhò
 譟姦撟	ㄘㄛ˪ ㄍㄢ˪ ㄍㄧㄠ˫	tshò-kàn-kiāu	chhò-kàn-kiāu
 警	ㄍㄧㄥˋ	kíng	kéng
+警世	ㄍㄧㄥˋ ㄙㆤ˪	kíng-sè	kéng-sè
 警備	ㄍㄧㄥˋ ㄅㄧ˫	kíng-pī	kéng-pī
 警備車	ㄍㄧㄥˋ ㄅㄧ˫ ㄑㄧㄚ	kíng-pī-tshia	kéng-pī-chhia
 警備隊	ㄍㄧㄥˋ ㄅㄧ˫ ㄉㄨㄧ˫	kíng-pī-tuī	kéng-pī-tūi
@@ -85598,6 +85967,7 @@
 警所	ㄍㄧㄥˋ ㄙㆦˋ	kíng-sóo	kéng-só͘
 警探	ㄍㄧㄥˋ ㄊㆰ˪	kíng-thàm	kéng-thàm
 警政	ㄍㄧㄥˋ ㄐㄧㄥ˪	kíng-tsìng	kéng-chèng
+警政署	ㄍㄧㄥˋ ㄐㄧㄥ˪ ㄙㄨˋ	Kíng-tsìng-sú	Kéng-chèng-sú
 警政署	ㄍㄧㄥˋ ㄐㄧㄥ˪ ㄙㄨ˫	kíng-tsìng-sū	kéng-chèng-sū
 警方	ㄍㄧㄥˋ ㄏㆲ	kíng-hong	kéng-hong
 警方	ㄍㄧㄥ˪ ㄏㆲ	kìng-hong	kèng-hong
@@ -85620,6 +85990,7 @@
 警醒	ㄍㄧㄥˋ ㄑㆪˋ	kíng-tshínn	kéng-chhíⁿ
 警醒	ㄍㄧㄥˋ ㄘㆥˋ	kíng-tshénn	kéng-chhéⁿ
 警鈴	ㄍㄧㄥˋ ㄌㄧㄥˊ	kíng-lîng	kéng-lêng
+警鐘	ㄍㄧㄥˋ ㄐㄧㄥ	kíng-tsing	kéng-cheng
 警長	ㄍㄧㄥˋ ㄉㄧㆫˋ	kíng-tiúnn	kéng-tiúⁿ
 警長	ㄍㄧㄥ˪ ㄉㄧㆫˋ	kìng-tiúnn	kèng-tiúⁿ
 譬	ㄆㄧ˪	phì	phì
@@ -85763,9 +86134,12 @@
 變化球	ㄅㄧㄢ˪ ㄏㄨㄚ˪ ㄍㄧㄨˊ	piàn-huà-kiû	piàn-hòa-kiû
 變卦	ㄅㄧㄢ˪ ㄍㄨㄚ˪	piàn-kuà	piàn-kòa
 變味	ㄅㄧㄢ˪ ㆠㄧ˫	piàn-bī	piàn-bī
-變啥物魍	ㄅㆪ˪ ㄒㄧㆩˋ ㄇㄧㆷ ㆠㄤˋ	pìnn siánn-mih báng	pìⁿ siáⁿ-mih báng
+變啥物魍	ㄅㆪ˪ ㄒㄧㆩˋ ㄇㄧㆷ ㆠㄤˋ	pìnn-siánn-mih-báng	pìⁿ-siáⁿ-mih-báng
+變啥空	ㄅㆪ˪ ㄒㄧㆩˋ ㄎㄤ	pìnn-siánn-khang	pìⁿ-siáⁿ-khang
+變啥空頭	ㄅㆪ˪ ㄒㄧㆩˋ ㄎㄤ ㄊㄠˊ	pìnn-siánn-khang-thâu	pìⁿ-siáⁿ-khang-thâu
 變啥魍	ㄅㆪ˪ ㄒㄧㆩˋ ㆠㄤˋ	pìnn-siánn-báng	pìⁿ-siáⁿ-báng
 變啥魍	ㄅㆪ˪ ㄙㆩˋ ㆠㄤˋ	pìnn-sánn-báng	pìⁿ-sáⁿ-báng
+變啥齣頭	ㄅㆪ˪ ㄒㄧㆩˋ ㄘㄨㆵ ㄊㄠˊ	pìnn-siánn-tshut-thâu	pìⁿ-siáⁿ-chhut-thâu
 變地忽	ㄅㄧㄢ˪ ㄉㆤ˫ ㄏㄨㆵ	piàn-tē-hut	piàn-tē-hut
 變壓器	ㄅㄧㄢ˪ ㄚㆴ ㄎㄧ˪	piàn-ap-khì	piàn-ap-khì
 變壞	ㄅㆪ˪ ㄏㄞ˫	pìnn-hāi	pìⁿ-hāi
@@ -85962,6 +86336,7 @@
 豆枝	ㄉㄠ˫ ㄍㄧ	tāu-ki	tāu-ki
 豆殼	ㄉㄠ˫ ㄎㄚㆻ	tāu-khak	tāu-khak
 豆沙	ㄉㄠ˫ ㄒㄧㆤ	tāu-sie	tāu-sie
+豆沙	ㄉㄠ˫ ㄙㄚ	tāu-sa	tāu-sa
 豆沙	ㄉㄠ˫ ㄙㆤ	tāu-se	tāu-se
 豆油	ㄉㄠ˫ ㄧㄨˊ	tāu-iû	tāu-iû
 豆油店	ㄉㄠ˫ ㄧㄨˊ ㄉㄧㆰ˪	tāu-iû-tiàm	tāu-iû-tiàm
@@ -86005,7 +86380,7 @@
 豆菜底的	ㄉㄠ˫ ㄘㄞ˪ ㄉㄨㆤˋ ㆤ˙	tāu-tshài-tué--ê	tāu-chhài-tóe--ê
 豆菜底的	ㄉㄠ˫ ㄘㄞ˪ ㄉㆤˋ ㆤˊ	tāu-tshài-té-ê	tāu-chhài-té-ê
 豆菜底的	ㄉㄠ˫ ㄘㄞ˪ ㄉㆤˋ ㆤ˙	tāu-tshài-té--ê	tāu-chhài-té--ê
-豆菜芽	ㄉㄠ˫ ㄘㄞ˪ ㆣㆤˊ	tāu-tshài gê	tāu-chhài gê
+豆菜芽	ㄉㄠ˫ ㄘㄞ˪ ㆣㆤˊ	tāu-tshài-gê	tāu-chhài-gê
 豆蔻	ㄉㄠ˫ ㄎㆦ˪	tāu-khòo	tāu-khò͘
 豆蔻	ㄉㆦ˫ ㄎㆦ˪	tōo-khòo	tō͘-khò͘
 豆薯	ㄉㄠ˫ ㄐㄧˊ	tāu-tsî	tāu-chî
@@ -86056,7 +86431,7 @@
 豉膎	ㄒㆪ˫ ㄍㄨㆤˊ	sīnn-kuê	sīⁿ-kôe
 豉膎	ㄒㆪ˫ ㄍㆤˊ	sīnn-kê	sīⁿ-kê
 豉菜	ㄒㆪ˫ ㄘㄞ˪	sīnn-tshài	sīⁿ-chhài
-豉菜頭	ㄒㆪ˫ ㄘㄞ˪ ㄊㄠˊ	sīnn-tshài-thâu	sīⁿ-chhài-thâu
+豉菜頭	ㄒㆪ˫ ㄘㄞ˪ ㄊㄠˊ	sīnn tshài-thâu	sīⁿ chhài-thâu
 豉豆油	ㄒㆪ˫ ㄉㄠ˫ ㄧㄨˊ	sīnn-tāu-iû	sīⁿ-tāu-iû
 豉鹹	ㄒㆪ˫ ㄍㄧㆰˊ	sīnn-kiâm	sīⁿ-kiâm
 豉鹹菜	ㄒㆪ˫ ㄍㄧㆰˊ ㄘㄞ˪	sīnn kiâm-tshài	sīⁿ kiâm-chhài
@@ -86424,6 +86799,7 @@
 貓仔	ㄋㄧㄠ ㄚˋ	niau-á	niau-á
 貓仔	ㆠㄚˊ ㄚˋ	bâ-á	bâ-á
 貓仔司奶	ㄋㄧㄠ ㄚˋ ㄙㄞ ㄋㄞ	niau-á-sai-nai	niau-á-sai-nai
+貓仔吃	ㄋㄧㄠ ㄚˋ ㄐㄧㄚㆷ̇	niau-á-tsia̍h	niau-á-chia̍h
 貓仔囝	ㄋㄧㄠ ㄚˋ ㄍㄧㆩˋ	niau-á-kiánn	niau-á-kiáⁿ
 貓仔奴	ㄋㄧㄠ ㄚˋ ㄌㆦˊ	niau-á-lôo	niau-á-lô͘
 貓仔枋	ㄋㄧㄠ ㄚˋ ㄅㄤ	niau-á-pang	niau-á-pang
@@ -86544,6 +86920,7 @@
 財政廳	ㄗㄞˊ ㄐㄧㄥ˪ ㄊㄧㆩ	Tsâi-tsìng-thiann	Châi-chèng-thiaⁿ
 財政科	ㄗㄞˊ ㄐㄧㄥ˪ ㄎㄛ	tsâi-tsìng-kho	châi-chèng-kho
 財政部	ㄗㄞˊ ㄐㄧㄥ˪ ㄅㆦ˫	Tsâi-tsìng-pōo	Châi-chèng-pō͘
+財本	ㄗㄞˊ ㄅㄨㄣˋ	tsâi-pún	châi-pún
 財權	ㄗㄞˊ ㄍㄨㄢˊ	tsâi-kuân	châi-koân
 財氣	ㄗㄞˊ ㄎㄧ˪	tsâi-khì	châi-khì
 財源	ㄗㄞˊ ㆣㄨㄢˊ	tsâi-guân	châi-goân
@@ -86573,6 +86950,7 @@
 貢糖	ㄍㆲ˪ ㄊㆭˊ	kòng-thn̂g	kòng-thn̂g
 貧	ㄅㄧㄣˊ	pîn	pîn
 貧乏	ㄅㄧㄣˊ ㄏㄚㆵ̇	pîn-ha̍t	pîn-ha̍t
+貧家	ㄅㄧㄣˊ ㄍㄚ	pîn-ka	pîn-ka
 貧富不均	ㄅㄧㄣˊ ㄏㄨ˪ ㄅㄨㆵ ㄍㄧㄣ	pîn-hù-put-kin	pîn-hù-put-kin
 貧富不均	ㄅㄧㄣˊ ㄏㄨ˪ ㄅㄨㆵ ㄍㄨㄣ	pîn-hù-put-kun	pîn-hù-put-kun
 貧富差距	ㄅㄧㄣˊ ㄏㄨ˪ ㄘㄚ ㄍㄧ˫	pîn-hù tsha-kī	pîn-hù chha-kī
@@ -86581,6 +86959,7 @@
 貧惰	ㄅㄢ˫ ㄉㄨㆩ˫	pān-tuānn	pān-tōaⁿ
 貧惰	ㄅㄧㄣˊ ㄉㄨㆩ˫	pîn-tuānn	pîn-tōaⁿ
 貧惰	ㄅㄨㄣˊ ㄉㄨㆩ˫	pûn-tuānn	pûn-tōaⁿ
+貧惰仙	ㄅㄧㄣˊ ㄉㄨㆩ˫ ㄒㄧㄢ	pîn-tuānn-sian	pîn-tōaⁿ-sian
 貧惰河馬	ㄅㄧㄣˊ ㄉㄨㆩ˫ ㄏㄛˊ ㆠㆤˋ	pîn-tuānn-hô-bé	pîn-tōaⁿ-hô-bé
 貧惰蟲	ㄅㄧㄣˊ ㄉㄨㆩ˫ ㄊㄤˊ	pîn-tuānn-thâng	pîn-tōaⁿ-thâng
 貧惰骨	ㄅㄢˊ ㄉㄨㆩ˫ ㄍㄨㆵ	pân-tuānn-kut	pân-tōaⁿ-kut
@@ -86705,6 +87084,7 @@
 貪污罪	ㄊㆰ ㄨ ㄗㄨㆤ˫	tham-u-tsuē	tham-u-chōe
 貪瀆	ㄊㆰ ㄉㆦㆻ̇	tham-to̍k	tham-to̍k
 貪眠	ㄊㆰ ㆠㄧㄣˊ	tham-bîn	tham-bîn
+貪睏	ㄊㆰ ㄎㄨㄣ˪	tham khùn	tham khùn
 貪老	ㄊㆰ ㄌㄠ˫	tham-lāu	tham-lāu
 貪色	ㄊㆰ ㄒㄧㆻ	tham-sik	tham-sek
 貪花	ㄊㆰ ㄏㄨㆤ	tham-hue	tham-hoe
@@ -86793,6 +87173,7 @@
 貴夫人	ㄍㄨㄧ˪ ㄏㄨ ㄌㄧㄣˊ	kuì-hu-lîn	kùi-hu-lîn
 貴夫人	ㄍㄨㄧ˪ ㄏㄨ ㆢㄧㄣˊ	kuì-hu-jîn	kùi-hu-jîn
 貴妃	ㄍㄨㄧ˪ ㄏㄨㄧ	kuì-hui	kùi-hui
+貴姓	ㄍㄨㄧ˪ ㄒㆪ˪	kuì-sìnn	kùi-sìⁿ
 貴姓	ㄍㄨㄧ˪ ㄙㆥ˪	kuì-sènn	kùi-sèⁿ
 貴婦人	ㄍㄨㄧ˪ ㄏㄨ˫ ㄌㄤˊ	kuì-hū-lâng	kùi-hū-lâng
 貴客	ㄍㄨㄧ˪ ㄎㆤㆷ	kuì-kheh	kùi-kheh
@@ -86841,6 +87222,8 @@
 買厝	ㆠㆤˋ ㄘㄨ˪	bé-tshù	bé-chhù
 買命	ㆠㄨㆤˋ ㄇㄧㄚ˫	bué-miā	bóe-miā
 買命	ㆠㆤˋ ㄇㄧㄚ˫	bé-miā	bé-miā
+買命錢	ㆠㄨㆤˋ ㄇㄧㄚ˫ ㄐㆪˊ	bué-miā-tsînn	bóe-miā-chîⁿ
+買命錢	ㆠㆤˋ ㄇㄧㄚ˫ ㄐㆪˊ	bé-miā-tsînn	bé-miā-chîⁿ
 買單	ㆠㄨㆤˋ ㄉㄨㆩ	bué-tuann	bóe-toaⁿ
 買單	ㆠㆤˋ ㄉㄨㆩ	bé-tuann	bé-toaⁿ
 買囑	ㄇㄞˋ ㄐㄧㆦㆻ	mái-tsiok	mái-chiok
@@ -87667,12 +88050,14 @@
 走街仔仙	ㄗㄠˋ ㄍㆤ ㄚˋ ㄒㄧㄢ	tsáu-ke-á-sian	cháu-ke-á-sian
 走袂去	ㄗㄠˋ ㆠㄨㆤ˫ ㄎㄧ˪	tsáu buē khì	cháu bōe khì
 走袂去	ㄗㄠˋ ㆠㆤ˫ ㄎㄧ˪	tsáu bē khì	cháu bē khì
+走袂過手	ㄗㄠˋ ㆠㄨㆤ˫ ㄍㆤ˪ ㄑㄧㄨˋ	tsáu buē kè-tshiú	cháu bōe kè-chhiú
+走袂過手	ㄗㄠˋ ㆠㆤ˫ ㄍㄨㆤ˪ ㄑㄧㄨˋ	tsáu bē kuè-tshiú	cháu bē kòe-chhiú
 走袂開跤	ㄗㄠˋ ㆠㄨㆤ˫ ㄎㄨㄧ ㄎㄚ	tsáu-buē-khui-kha	cháu-bōe-khui-kha
 走袂開跤	ㄗㄠˋ ㆠㆤ˫ ㄎㄨㄧ ㄎㄚ	tsáu-bē-khui-kha	cháu-bē-khui-kha
 走袂開骹	ㄗㄠˋ ㆠㄨㆤ˫ ㄎㄨㄧ ㄎㄚ	tsáu-buē-khui-kha	cháu-bōe-khui-kha
 走袂開骹	ㄗㄠˋ ㆠㆤ˫ ㄎㄨㄧ ㄎㄚ	tsáu-bē-khui-kha	cháu-bē-khui-kha
-走袂離	ㄗㄠˋ ㆠㄨㆤ˫ ㄌㄧ˫	tsáu-buē-lī	cháu-bōe-lī
-走袂離	ㄗㄠˋ ㆠㆤ˫ ㄌㄧ˫	tsáu-bē-lī	cháu-bē-lī
+走袂離	ㄗㄠˋ ㆠㄨㆤ˫ ㄌㄧ˫	tsáu buē lī	cháu bōe lī
+走袂離	ㄗㄠˋ ㆠㆤ˫ ㄌㄧ˫	tsáu bē lī	cháu bē lī
 走訪	ㄗㄠˋ ㄏㆲˋ	tsáu-hóng	cháu-hóng
 走賊拄著虎	ㄗㄠˋ ㄘㄚㆵ̇ ㄉㄨˋ ㄉㄧㄛㆷ̇ ㄏㆦˋ	tsáu-tsha̍t tú-tio̍h hóo	cháu-chha̍t tú-tio̍h hó͘
 走赦馬	ㄗㄠˋ ㄒㄧㄚ˪ ㆠㆤˋ	tsáu-sià-bé	cháu-sià-bé
@@ -87684,8 +88069,8 @@
 走車碌路	ㄗㄠˋ ㄑㄧㄚ ㄌㄧㆻ̇ ㄌㆦ˫	tsáu-tshia-li̍k-lōo	cháu-chhia-le̍k-lō͘
 走透	ㄗㄠˋ ㄊㄠ˪	tsáu-thàu	cháu-thàu
 走逝	ㄗㄠˋ ㄗㄨㄚ˫	tsáu-tsuā	cháu-chōa
-走過手	ㄗㄠˋ ㄍㄨㆤ˪ ㄑㄧㄨˋ	tsáu-kuè-tshiú	cháu-kòe-chhiú
-走過手	ㄗㄠˋ ㄍㆤ˪ ㄑㄧㄨˋ	tsáu-kè-tshiú	cháu-kè-chhiú
+走過手	ㄗㄠˋ ㄍㄨㆤ˪ ㄑㄧㄨˋ	tsáu kuè-tshiú	cháu kòe-chhiú
+走過手	ㄗㄠˋ ㄍㆤ˪ ㄑㄧㄨˋ	tsáu kè-tshiú	cháu kè-chhiú
 走避	ㄗㄠˋ ㄅㄧ˫	tsáu-pī	cháu-pī
 走銀	ㄗㄠˋ ㆣㄧㄣˊ	tsáu-gîn	cháu-gîn
 走長碼	ㄗㄠˋ ㄉㆭˊ ㆠㄚˋ	tsáu tn̂g bá	cháu tn̂g bá
@@ -87719,8 +88104,8 @@
 走鬮	ㄗㄠˋ ㄎㄠ	tsáu-khau	cháu-khau
 走𣍐開腳	ㄗㄠˋ ㆠㄨㆤ˫ ㄎㄨㄧ ㄎㄚ	tsáu-buē-khui-kha	cháu-bōe-khui-kha
 走𣍐開腳	ㄗㄠˋ ㆠㆤ˫ ㄎㄨㄧ ㄎㄚ	tsáu-bē-khui-kha	cháu-bē-khui-kha
-走𣍐離	ㄗㄠˋ ㆠㄨㆤ˫ ㄌㄧ˫	tsáu-buē-lī	cháu-bōe-lī
-走𣍐離	ㄗㄠˋ ㆠㆤ˫ ㄌㄧ˫	tsáu-bē-lī	cháu-bē-lī
+走𣍐離	ㄗㄠˋ ㆠㄨㆤ˫ ㄌㄧ˫	tsáu buē lī	cháu bōe lī
+走𣍐離	ㄗㄠˋ ㆠㆤ˫ ㄌㄧ˫	tsáu bē lī	cháu bē lī
 赴	ㄏㄨ˪	hù	hù
 赴任	ㄏㄨ˪ ㄌㄧㆬ˫	hù-līm	hù-līm
 赴任	ㄏㄨ˪ ㆢㄧㆬ˫	hù-jīm	hù-jīm
@@ -87763,7 +88148,6 @@
 起凊瘼	ㄎㄧˋ ㄑㄧㄣ˪ ㄇㆦ˫	khí-tshìn-mōo	khí-chhìn-mō͘
 起凊瘼	ㄎㄧˋ ㄑㄧㄣ˪ ㄇㆦㆷ	khí-tshìn-mooh	khí-chhìn-mo͘h
 起凊瘼	ㄎㄧˋ ㄑㄧㄣ˪ ㄇㆦㆷ̇	khí-tshìn-mo̍oh	khí-chhìn-mo̍͘h
-起凊瘼	ㄎㄧˋ ㄑㄧㄣ˪ ㄇㆧㆷ̇	khí-tshìn-mo̍nnh	khí-chhìn-mo̍ⁿh
 起初	ㄎㄧˋ ㄘㄨㆤ	khí-tshue	khí-chhoe
 起初	ㄎㄧˋ ㄘㆦ	khí-tshoo	khí-chho͘
 起加陰	ㄎㄧˋ ㄍㄚ ㄧㆰ	khí-ka-iam	khí-ka-iam
@@ -87817,6 +88201,7 @@
 起惡面	ㄎㄧˋ ㆦㆻ ㆠㄧㄣ˫	khí-ok-bīn	khí-ok-bīn
 起意	ㄎㄧˋ ㄧ˪	khí-ì	khí-ì
 起愛笑	ㄎㄧˋ ㄞ˪ ㄑㄧㄛ˪	khí-ài-tshiò	khí-ài-chhiò
+起慄色	ㄎㄧˋ ㄌㄧㆻ ㄒㄧㆻ	khí-lik-sik	khí-lek-sek
 起慼	ㄎㄧˋ ㄘㄨㆤㆷ	khí-tshueh	khí-chhoeh
 起慼	ㄎㄧˋ ㄘㆤㆷ	khí-tsheh	khí-chheh
 起慼到地	ㄎㄧˋ ㄘㆤㆷ ㄍㄠ˪ ㄉㆤ˪	khí-tsheh kàu-tè	khí-chheh kàu-tè
@@ -87982,6 +88367,7 @@
 起貨	ㄎㄧˋ ㄏㆤˋ	khí-hé	khí-hé
 起貨	ㄎㄧˋ ㄏㆤ˪	khí-hè	khí-hè
 起走	ㄎㄧˋ ㄗㄠˋ	khí-tsáu	khí-cháu
+起起	ㄎㄧˋ ㄎㄧˋ	khí-khí	khí-khí
 起起來	ㄎㄧˋ ㄎㄧ˙ ㄌㄞ˙	khí--khí-lâi	khí--khí-lâi
 起起倒倒	ㄎㄧˋ ㄎㄧˋ ㄉㄛˋ ㄉㄛˋ	khí-khí-tó-tó	khí-khí-tó-tó
 起起落落	ㄎㄧˋ ㄎㄧˋ ㄌㄛㆷ̇ ㄌㄛㆷ̇	khí-khí-lo̍h-lo̍h	khí-khí-lo̍h-lo̍h
@@ -88166,6 +88552,7 @@
 趒腳雞	ㄉㄧㄛˊ ㄎㄚ ㄍㄨㆤ	tiô-kha-kue	tiô-kha-koe
 趒腳雞	ㄉㄧㄛˊ ㄎㄚ ㄍㆤ	tiô-kha-ke	tiô-kha-ke
 趒起來	ㄉㄧㄛˊ ㄎㄧˋ ㄌㄞˊ	tiô-khí-lâi	tiô-khí-lâi
+趒跤頓地	ㄉㄧㄛˊ ㄎㄚ ㄉㆭ˪ ㄉㆤ˫	tiô-kha-tǹg-tē	tiô-kha-tǹg-tē
 趒跤頓蹄	ㄉㄧㄛˊ ㄎㄚ ㄉㆭ˪ ㄉㆤˊ	tiô-kha-tǹg-tê	tiô-kha-tǹg-tê
 趒跳	ㄉㄧㄛˊ ㄊㄧㄠ˪	tiô-thiàu	tiô-thiàu
 趒軟	ㄉㄧㄛˊ ㄋㆭˋ	tiô-nńg	tiô-nńg
@@ -88289,6 +88676,8 @@
 足成	ㄐㄧㆦㆻ ㄒㄧㆩˊ	tsiok-siânn	chiok-siâⁿ
 足成金	ㄐㄧㆦㆻ ㄒㄧㆩˊ ㄍㄧㆬ	tsiok-siânn-kim	chiok-siâⁿ-kim
 足捷	ㄐㄧㆦㆻ ㄐㄧㄚㆴ̇	tsiok tsia̍p	chiok chia̍p
+足月	ㄐㄧㆦㆻ ㆣㄨㆤㆷ̇	tsiok-gue̍h	chiok-goe̍h
+足月	ㄐㄧㆦㆻ ㆣㆤㆷ̇	tsiok-ge̍h	chiok-ge̍h
 足有名	ㄐㄧㆦㆻ ㄨ˫ ㄇㄧㄚˊ	tsiok ū-miâ	chiok ū-miâ
 足歡喜	ㄐㄧㆦㆻ ㄏㄨㆩ ㄏㄧˋ	tsiok huann-hí	chiok hoaⁿ-hí
 足歲	ㄐㄧㆦㆻ ㄏㄨㆤ˪	tsiok-huè	chiok-hòe
@@ -88462,9 +88851,11 @@
 跤	ㄎㄚ	kha	kha
 跤仔	ㄎㄚ ㄚˋ	kha-á	kha-á
 跤仔先	ㄎㄚ ㄚˋ ㄒㄧㄢ	kha-á-sian	kha-á-sian
+跤仙	ㄎㄚ ㄒㄧㄢ	kha-sian	kha-sian
 跤來手來	ㄎㄚ ㄌㄞˊ ㄑㄧㄨˋ ㄌㄞˊ	kha-lâi-tshiú-lâi	kha-lâi-chhiú-lâi
 跤兜	ㄎㄚ ㄉㄠ	kha-tau	kha-tau
 跤刀	ㄎㄚ ㄉㄛ	kha-to	kha-to
+跤力	ㄎㄚ ㄌㄧㆻ̇	kha-li̍k	kha-le̍k
 跤印	ㄎㄚ ㄧㄣ˪	kha-ìn	kha-ìn
 跤墊仔	ㄎㄚ ㄉㄧㆰ˫ ㄚˋ	kha-tiām-á	kha-tiām-á
 跤寒手寒	ㄎㄚ ㆣㄢˊ ㄑㄧㄨˋ ㆣㄢˊ	kha gân tshiú gân	kha gân chhiú gân
@@ -88891,6 +89282,7 @@
 踏觸	ㄉㄚㆷ̇ ㄉㄚㆻ	ta̍h-tak	ta̍h-tak
 踏話頭	ㄉㄚㆷ̇ ㄨㆤ˫ ㄊㄠˊ	ta̍h-uē-thâu	ta̍h-ōe-thâu
 踏趨	ㄉㄚㆷ̇ ㄘㄨ	ta̍h-tshu	ta̍h-chhu
+踏跤到	ㄉㄚㆷ̇ ㄎㄚ ㄍㄠ˪	ta̍h-kha-kàu	ta̍h-kha-kàu
 踏跤蹺	ㄉㄚㆷ̇ ㄎㄚ ㄎㄧㄠ	ta̍h-kha-khiau	ta̍h-kha-khiau
 踏蹺	ㄉㄚ˫ ㄎㄧㄠ	tā-khiau	tā-khiau
 踏蹺	ㄉㄚㆷ̇ ㄎㄧㄠ	ta̍h-khiau	ta̍h-khiau
@@ -89242,6 +89634,7 @@
 躼跤蠓	ㄌㄛ˪ ㄎㄚ ㆠㄤˋ	lò-kha-báng	lò-kha-báng
 躼跤蠓	ㄌㄧㄛ˪ ㄎㄚ ㆠㄤˋ	liò-kha-báng	liò-kha-báng
 躼躼長	ㄌㄛ˪ ㄌㄛ˪ ㄉㆭˊ	lò-lò-tn̂g	lò-lò-tn̂g
+躼躼長	ㄌㄧㄛ˪ ㄌㄧㄛ˪ ㄉㆭˊ	liò-liò-tn̂g	liò-liò-tn̂g
 躼骹仔	ㄌㄛ˪ ㄎㄚ ㄚˋ	lò-kha-á	lò-kha-á
 躽	ㄋㄨㄚ˪	nuà	nòa
 躽床	ㄋㄨㄚ˪ ㄘㆭˊ	nuà-tshn̂g	nòa-chhn̂g
@@ -89470,6 +89863,7 @@
 軍用	ㄍㄨㄣ ㄧㆲ˫	kun-iōng	kun-iōng
 軍用狗	ㄍㄨㄣ ㄧㆲ˫ ㄍㄠˋ	kun-iōng-káu	kun-iōng-káu
 軍種	ㄍㄨㄣ ㄐㄧㆲˋ	kun-tsióng	kun-chióng
+軍糧	ㄍㄨㄣ ㄋㄧㄨˊ	kun-niû	kun-niû
 軍職	ㄍㄨㄣ ㄐㄧㆵ	kun-tsit	kun-chit
 軍艦	ㄍㄨㄣ ㄌㆰ˫	kun-lām	kun-lām
 軍裝	ㄍㄨㄣ ㄗㆲ	kun-tsong	kun-chong
@@ -89545,6 +89939,7 @@
 軟球仔	ㄋㆭˋ ㄍㄧㄨˊ ㄚˋ	nńg-kiû-á	nńg-kiû-á
 軟略	ㄋㄨㄧˋ ㄌㄧㄛㆷ̇	nuí-lio̍h	núi-lio̍h
 軟略	ㄋㆭˋ ㄌㄧㄛㆷ̇	nńg-lio̍h	nńg-lio̍h
+軟略仔	ㄋㆭˋ ㄌㄧㄛㆷ̇ ㄚˋ	nńg-lio̍h-á	nńg-lio̍h-á
 軟痠	ㄋㆭˋ ㄙㆭ	nńg-sng	nńg-sng
 軟禁	ㄋㆭˋ ㄍㄧㆬ˪	nńg-kìm	nńg-kìm
 軟筆	ㄋㆭˋ ㄅㄧㆵ	nńg-pit	nńg-pit
@@ -89662,6 +90057,8 @@
 載物臺	ㄗㄞ˪ ㆠㄨㆵ̇ ㄉㄞˊ	tsài-bu̍t-tâi	chài-bu̍t-tâi
 載貨	ㄗㄞ˪ ㄏㄨㆤ˪	tsài-huè	chài-hòe
 載貨	ㄗㄞ˪ ㄏㆤ˪	tsài-hè	chài-hè
+載貨車	ㄗㄞ˪ ㄏㄨㆤ˪ ㄑㄧㄚ	tsài-huè-tshia	chài-hòe-chhia
+載貨車	ㄗㄞ˪ ㄏㆤ˪ ㄑㄧㄚ	tsài-hè-tshia	chài-hè-chhia
 載運	ㄗㄞ˪ ㄨㄣ˫	tsài-ūn	chài-ūn
 載重	ㄗㄞ˪ ㄉㄤ˫	tsài-tāng	chài-tāng
 載銀	ㄗㄞ˪ ㆣㄧㄣˊ	tsài-gîn	chài-gîn
@@ -89713,6 +90110,7 @@
 輕工業	ㄎㄧㄥ ㄍㄤ ㆣㄧㄚㆴ̇	khing-kang-gia̍p	kheng-kang-gia̍p
 輕巧	ㄎㄧㄣ ㄎㄚˋ	khin-khá	khin-khá
 輕度	ㄎㄧㄣ ㄉㆦ˫	khin-tōo	khin-tō͘
+輕微	ㄎㄧㄥ ㆠㄧˊ	khing-bî	kheng-bî
 輕快	ㄎㄧㄣ ㄎㄨㄞ˪	khin-khuài	khin-khoài
 輕忽	ㄎㄧㄣ ㄏㄨㆵ	khin-hut	khin-hut
 輕手	ㄎㄧㄣ ㄑㄧㄨˋ	khin-tshiú	khin-chhiú
@@ -90824,6 +91222,8 @@
 逐	ㆢㄧㆻ	jik	jek
 逐	ㆣㄧㆦㆻ	giok	giok
 逐三頓	ㄉㄚㆻ̇ ㄙㆩ ㄉㆭ˪	ta̍k-sann-tǹg	ta̍k-saⁿ-tǹg
+逐下昏	ㄉㄚㆻ̇ ㆤ ㄏㆭ	ta̍k-e-hng	ta̍k-e-hng
+逐不時	ㄉㄚㆻ̇ ㄅㄨㆵ ㄒㄧˊ	ta̍k-put-sî	ta̍k-put-sî
 逐个	ㄉㄚㆻ̇ ㆤˊ	ta̍k ê	ta̍k ê
 逐个人	ㄉㄚㆻ̇ ㆤˊ ㄌㄤˊ	ta̍k ê lâng	ta̍k ê lâng
 逐人	ㄉㄚㆻ̇ ㄌㄤˊ	ta̍k-lâng	ta̍k-lâng
@@ -90853,6 +91253,8 @@
 逐日	ㄉㄚㆻ̇ ㄌㄧㆵ̇	ta̍k-li̍t	ta̍k-li̍t
 逐日	ㄉㄚㆻ̇ ㆢㄧㆵ̇	ta̍k-ji̍t	ta̍k-ji̍t
 逐暗	ㄉㄚㆻ̇ ㆰ˪	ta̍k-àm	ta̍k-àm
+逐暝	ㄉㄚㆻ̇ ㄇㄧˊ	ta̍k-mî	ta̍k-mî
+逐暝	ㄉㄚㆻ̇ ㄇㆤˊ	ta̍k-mê	ta̍k-mê
 逐月	ㄉㄚㆻ̇ ㆣㄨㆤㆷ̇	ta̍k-gue̍h	ta̍k-goe̍h
 逐月	ㄉㄚㆻ̇ ㆣㆤㆷ̇	ta̍k-ge̍h	ta̍k-ge̍h
 逐查某囡仔	ㆢㄧㆦㆻ ㄗㄚ ㆠㆦˋ ㆣㄧㄣˋ ㄚˋ	jiok tsa-bóo gín-á	jiok cha-bó͘ gín-á
@@ -91700,6 +92102,7 @@
 過年過節	ㄍㄨㆤ˪ ㄋㄧˊ ㄍㄨㆤ˪ ㄗㆤㆷ	kuè-nî-kuè-tseh	kòe-nî-kòe-cheh
 過年過節	ㄍㆤ˪ ㄋㄧˊ ㄍㆤ˪ ㄗㄨㆤㆷ	kè-nî-kè-tsueh	kè-nî-kè-choeh
 過年錢	ㄍㄨㆤ˪ ㄋㄧˊ ㄐㆪˊ	kuè-nî-tsînn	kòe-nî-chîⁿ
+過年錢	ㄍㆤ˪ ㄋㄧˊ ㄐㆪˊ	kè-nî-tsînn	kè-nî-chîⁿ
 過年飯	ㄍㄨㆤ˪ ㄋㄧˊ ㄅㆭ˫	kuè-nî-pn̄g	kòe-nî-pn̄g
 過年飯	ㄍㆤ˪ ㄋㄧˊ ㄅㆭ˫	kè-nî-pn̄g	kè-nî-pn̄g
 過度	ㄍㄨㆤ˪ ㄉㆦ˫	kuè-tōo	kòe-tō͘
@@ -92089,6 +92492,7 @@
 遛喙罩	ㄌㄧㄨ˪ ㄘㄨㄧ˪ ㄉㄚ˪	liù tshuì-tà	liù chhùi-tà
 遛帽	ㄌㄧㄨ˪ ㆠㄛ˫	liù-bō	liù-bō
 遛手	ㄌㄧㄨ˪ ㄑㄧㄨˋ	liù-tshiú	liù-chhiú
+遛扦	ㄌㄧㄨ˪ ㄘㄨㆩ	liù-tshuann	liù-chhoaⁿ
 遛疕仔	ㄌㄧㄨ˪ ㄆㄧˋ ㄚˋ	liù-phí-á	liù-phí-á
 遛皮	ㄌㄧㄨ˪ ㄆㄜˊ	liù-phêr	liù-phêr
 遛皮	ㄌㄧㄨ˪ ㄆㄨㆤˊ	liù-phuê	liù-phôe
@@ -93482,6 +93886,7 @@
 量約	ㄌㄧㆲ˫ ㄧㆦㆻ	liōng-iok	liōng-iok
 量約仔	ㄌㄧㄤ˫ ㄧㆦㆻ ㄚˋ	liāng-iok-á	liāng-iok-á
 量約仔	ㄌㄧㆲ˫ ㄧㄚㆻ ㄚˋ	liōng-iak-á	liōng-iak-á
+量約仔	ㄌㄧㆲ˫ ㄧㆦㆻ ㄚˋ	liōng-iok-á	liōng-iok-á
 量苦	ㄌㄧㄤ˫ ㄎㆦˋ	liāng-khóo	liāng-khó͘
 量苦	ㄌㄧㆲ˫ ㄎㆦˋ	liōng-khóo	liōng-khó͘
 量血壓	ㄋㄧㄨˊ ㄏㄨㄧㆷ ㄚㆴ	niû-huih-ap	niû-huih-ap
@@ -93602,6 +94007,7 @@
 金榜題名	ㄍㄧㆬ ㄅㆭˋ ㄉㆤˊ ㄇㄧㄚˊ	kim-pńg-tê-miâ	kim-pńg-tê-miâ
 金榭榴	ㄍㄧㆬ ㄒㄧㄚ˫ ㄌㄧㄨˊ	kim-siā-liû	kim-siā-liû
 金橘	ㄍㄧㆬ ㄍㄧㆵ	kim-kit	kim-kit
+金櫃	ㄍㄧㆬ ㄍㄨㄧ˫	kim-kuī	kim-kūi
 金櫻子	ㄍㄧㆬ ㄧㄥ ㄐㄧˋ	kim-ing-tsí	kim-eng-chí
 金正恩	ㄍㄧㆬ ㄐㄧㄥ˪ ㄨㄣ	Kim Tsìng-un	Kim Chèng-un
 金沙	ㄍㄧㆬ ㄙㄨㄚ	kim-sua	kim-soa
@@ -93720,6 +94126,8 @@
 金蘭	ㄍㄧㆬ ㄌㄢˊ	kim-lân	kim-lân
 金蚼	ㄍㄧㆬ ㄍㄨ	kim-ku	kim-ku
 金融	ㄍㄧㆬ ㄧㆲˊ	kim-iông	kim-iông
+金融卡	ㄍㄧㆬ ㄧㆲˊ ㄎㄚˋ	kim-iông-khá	kim-iông-khá
+金融卡	ㄍㄧㆬ ㄧㆲˊ ㄎㄚㆷ	kim-iông-khah	kim-iông-khah
 金融界	ㄍㄧㆬ ㄧㆲˊ ㄍㄞ˪	kim-iông-kài	kim-iông-kài
 金蠅	ㄍㄧㆬ ㄒㄧㄣˊ	kim-sîn	kim-sîn
 金角	ㄍㄧㆬ ㄍㄚㆻ	kim-kak	kim-kak
@@ -94422,6 +94830,7 @@
 鋸仔鯊	ㄍㄧ˪ ㄚˋ ㄙㄨㄚ	kì-á-sua	kì-á-soa
 鋸仔鯊	ㄍㄨ˪ ㄚˋ ㄙㄨㄚ	kù-á-sua	kù-á-soa
 鋸屑	ㄍㄧ˪ ㄙㄨㆵ	kì-sut	kì-sut
+鋸屑	ㄍㄨ˪ ㄙㄨㆵ	kù-sut	kù-sut
 鋸屑灰	ㄍㄧ˪ ㄙㄨㆵ ㄏㄨ	kì-sut-hu	kì-sut-hu
 鋸屑烌	ㄍㄧ˪ ㄙㄨㆵ ㄏㄨ	kì-sut-hu	kì-sut-hu
 鋸屑烌	ㄍㄨ˪ ㄙㄨㆵ ㄏㄨ	kù-sut-hu	kù-sut-hu
@@ -94471,6 +94880,7 @@
 錄影	ㄌㄧㆦㆻ̇ ㄧㆩˋ	lio̍k-iánn	lio̍k-iáⁿ
 錄影	ㄌㆦㆻ̇ ㄧㆩˋ	lo̍k-iánn	lo̍k-iáⁿ
 錄影帶	ㄌㄧㆦㆻ̇ ㄧㆩˋ ㄉㄨㄚ˪	lio̍k-iánn-tuà	lio̍k-iáⁿ-tòa
+錄影帶	ㄌㆦㆻ̇ ㄧㆩˋ ㄉㄨㄚ˪	lo̍k-iánn-tuà	lo̍k-iáⁿ-tòa
 錄影機	ㄌㄧㆦㆻ̇ ㄧㆩˋ ㄍㄧ	lio̍k-iánn-ki	lio̍k-iáⁿ-ki
 錄用	ㄌㄧㆦㆻ̇ ㄧㆲ˫	lio̍k-iōng	lio̍k-iōng
 錄用	ㄌㆦㆻ̇ ㄧㆲ˫	lo̍k-iōng	lo̍k-iōng
@@ -94479,6 +94889,7 @@
 錄製	ㄌㆦㆻ̇ ㄗㆤ˪	lo̍k-tsè	lo̍k-chè
 錄音	ㄌㄧㆦㆻ̇ ㄧㆬ	lio̍k-im	lio̍k-im
 錄音	ㄌㆦㆻ̇ ㄧㆬ	lo̍k-im	lo̍k-im
+錄音室	ㄌㆦㆻ̇ ㄧㆬ ㄒㄧㆻ	lo̍k-im-sik	lo̍k-im-sek
 錄音師	ㄌㄧㆦㆻ̇ ㄧㆬ ㄙㄨ	lio̍k-im-su	lio̍k-im-su
 錄音師	ㄌㆦㆻ̇ ㄧㆬ ㄙㄨ	lo̍k-im-su	lo̍k-im-su
 錄音帶	ㄌㄧㆦㆻ̇ ㄧㆬ ㄉㄨㄚ˪	lio̍k-im-tuà	lio̍k-im-tòa
@@ -94512,6 +94923,7 @@
 錢包	ㄐㆪˊ ㄅㄠ	tsînn-pau	chîⁿ-pau
 錢包仔	ㄐㆪˊ ㄅㄠ ㄚˋ	tsînn-pau-á	chîⁿ-pau-á
 錢單	ㄐㆪˊ ㄉㄨㆩ	tsînn-tuann	chîⁿ-toaⁿ
+錢囊仔	ㄐㆪˊ ㄌㆲˊ ㄚˋ	tsînn-lông-á	chîⁿ-lông-á
 錢圓	ㄐㆪˊ ㆪˊ	tsînn-înn	chîⁿ-îⁿ
 錢奴才	ㄐㆪˊ ㄌㆦˊ ㄗㄞˊ	tsînn-lôo-tsâi	chîⁿ-lô͘-châi
 錢孔	ㄐㆪˊ ㄎㄤ	tsînn-khang	chîⁿ-khang
@@ -94520,10 +94932,12 @@
 錢幣	ㄐㆪˊ ㄅㆤ˪	tsînn-pè	chîⁿ-pè
 錢有力	ㄐㆪˊ ㄨ˫ ㄌㄚㆵ̇	tsînn ū-la̍t	chîⁿ ū-la̍t
 錢本	ㄐㆪˊ ㄅㄨㄣˋ	tsînn-pún	chîⁿ-pún
+錢架仔	ㄐㆪˊ ㄍㆤ˪ ㄚˋ	tsînn-kè-á	chîⁿ-kè-á
 錢根	ㄐㆪˊ ㄍㄧㄣ	tsînn-kin	chîⁿ-kin
 錢根	ㄐㆪˊ ㄍㄨㄣ	tsînn-kun	chîⁿ-kun
 錢桌仔	ㄐㆪˊ ㄉㄛㆷ ㄚˋ	tsînn-toh-á	chîⁿ-toh-á
 錢桮	ㄐㆪˊ ㄅㄨㆤ	tsînn-pue	chîⁿ-poe
+錢橐仔	ㄐㆪˊ ㄌㆦㆻ ㄚˋ	tsînn-lok-á	chîⁿ-lok-á
 錢櫃	ㄐㆪˊ ㄍㄨㄧ˫	tsînn-kuī	chîⁿ-kūi
 錢櫃仔	ㄐㆪˊ ㄍㄨㄧ˫ ㄚˋ	tsînn-kuī-á	chîⁿ-kūi-á
 錢櫃仔店	ㄐㆪˊ ㄍㄨㄧ˫ ㄚˋ ㄉㄧㆰ˪	tsînn-kuī-á-tiàm	chîⁿ-kūi-á-tiàm
@@ -94842,6 +95256,7 @@
 鐮勒仔	ㄋㄧˊ ㄌㄧㆻ ㄚˋ	nî-lik-á	nî-lek-á
 鐮歷仔	ㄌㄧㆰˊ ㄌㄧㆻ̇ ㄚˋ	liâm-li̍k-á	liâm-le̍k-á
 鐮鍥仔	ㄋㄧˊ ㄍㄨㆤㆷ ㄚˋ	nî-kueh-á	nî-koeh-á
+鐮𠠝仔	ㄌㄧㆰˊ ㄌㄧㆻ̇ ㄚˋ	liâm-li̍k-á	liâm-le̍k-á
 鐳	ㄌㄨㄧ	lui	lui
 鐳	ㄌㄨㄧˊ	luî	lûi
 鐳	ㄌㄨㄧˋ	luí	lúi
@@ -95029,6 +95444,7 @@
 鐵飯碗	ㄊㄧㆷ ㄅㆭ˫ ㄨㆩˋ	thih-pn̄g-uánn	thih-pn̄g-óaⁿ
 鐵餅	ㄊㄧㆷ ㄅㄧㆩˋ	thih-piánn	thih-piáⁿ
 鐵馬	ㄊㄧㆷ ㆠㆤˋ	thih-bé	thih-bé
+鐵馬仔	ㄊㄧㆷ ㆠㆤˋ ㄚˋ	thih-bé-á	thih-bé-á
 鐵馬蹄	ㄊㄧㆷ ㆠㆤˋ ㄉㆤˊ	thih-bé-tê	thih-bé-tê
 鐵馬鞭	ㄊㄧㆷ ㆠㄧˋ ㄅㆪ	thih-bí-pinn	thih-bí-piⁿ
 鐵馬鞭	ㄊㄧㆷ ㆠㆤˋ ㄅㆪ	thih-bé-pinn	thih-bé-piⁿ
@@ -95352,6 +95768,7 @@
 長頭毛	ㄉㆭˊ ㄊㄠˊ ㄇㆭˊ	tn̂g thâu-mn̂g	tn̂g thâu-mn̂g
 長頭鬃	ㄉㆭˊ ㄊㄠˊ ㄗㄤ	tn̂g thâu-tsang	tn̂g thâu-chang
 長頭鹿	ㄉㆭˊ ㄊㄠˊ ㄌㆦㆻ̇	tn̂g thâu lo̍k	tn̂g thâu lo̍k
+長頭鹿仔	ㄉㆭˊ ㄊㄠˊ ㄌㆦㆻ̇ ㄚˋ	tn̂g-thâu-lo̍k-á	tn̂g-thâu-lo̍k-á
 長頷蛇	ㄉㆭˊ ㆰ˫ ㄗㄨㄚˊ	tn̂g-ām-tsuâ	tn̂g-ām-chôa
 長頷鳥	ㄉㆭˊ ㆰ˫ ㄐㄧㄠˋ	tn̂g-ām-tsiáu	tn̂g-ām-chiáu
 長頷鹿	ㄉㆭˊ ㆰ˫ ㄌㆦㆻ̇	tn̂g-ām-lo̍k	tn̂g-ām-lo̍k
@@ -95468,6 +95885,7 @@
 門額	ㄇㆭˊ ㄏㄧㄚㆷ̇	mn̂g-hia̍h	mn̂g-hia̍h
 門風	ㄇㆭˊ ㄏㆲ	mn̂g-hong	mn̂g-hong
 門風	ㆠㄨㄣˊ ㄏㆲ	bûn-hong	bûn-hong
+門風相對	ㄇㆭˊ ㄏㆲ ㄒㄧㆲ ㄉㄨㄧ˪	mn̂g-hong siong-tuì	mn̂g-hong siong-tùi
 門骹口	ㄇㆭˊ ㄎㄚ ㄎㄠˋ	mn̂g-kha-kháu	mn̂g-kha-kháu
 門齒	ㄇㆭˊ ㄎㄧˋ	mn̂g-khí	mn̂g-khí
 閂	ㄘㄨㆩ˪	tshuànn	chhòaⁿ
@@ -95610,6 +96028,7 @@
 開幕	ㄎㄞ ㆠㆦ˫	khai-bōo	khai-bō͘
 開幕	ㄎㄨㄧ ㆠㆦ˫	khui-bōo	khui-bō͘
 開幕式	ㄎㄞ ㆠㆦ˫ ㄒㄧㆻ	khai-bōo-sik	khai-bō͘-sek
+開幕式	ㄎㄨㄧ ㆠㆦ˫ ㄒㄧㆻ	khui-bōo-sik	khui-bō͘-sek
 開平餐飲學校	ㄎㄞ ㄅㄧㄥˊ ㄘㄢ ㄧㆬˋ ㄏㄚㆻ̇ ㄏㄠ˫	Khai-pîng Tshan-ím Ha̍k-hāu	Khai-pêng Chhan-ím Ha̍k-hāu
 開底褲	ㄎㄨㄧ ㄉㄨㆤˋ ㄎㆦ˪	khui-tué-khòo	khui-tóe-khò͘
 開底褲	ㄎㄨㄧ ㄉㆤˋ ㄎㆦ˪	khui-té-khòo	khui-té-khò͘
@@ -95657,6 +96076,7 @@
 開會	ㄎㄨㄧ ㄏㄨㆤ˫	khui-huē	khui-hōe
 開朗	ㄎㄞ ㄌㆲˋ	khai-lóng	khai-lóng
 開查某	ㄎㄞ ㄗㄚ ㆠㆦˋ	khai-tsa-bóo	khai-cha-bó͘
+開查某的	ㄎㄞ ㄗㄚ ㆠㆦˋ ㆤ˙	khai-tsa-bóo--ê	khai-cha-bó͘--ê
 開框	ㄎㄨㄧ ㄎㄧㄥ	khui-khing	khui-kheng
 開桌	ㄎㄨㄧ ㄉㄛㆷ	khui-toh	khui-toh
 開棚	ㄎㄨㄧ ㄅㆪˊ	khui-pînn	khui-pîⁿ
@@ -95678,6 +96098,7 @@
 開火	ㄎㄨㄧ ㄏㄨㆤˋ	khui-hué	khui-hóe
 開火	ㄎㄨㄧ ㄏㆤˋ	khui-hé	khui-hé
 開獎	ㄎㄞ ㄐㄧㆲˋ	khai-tsióng	khai-chióng
+開獎	ㄎㄨㄧ ㄐㄧㆲˋ	khui-tsióng	khui-chióng
 開班	ㄎㄨㄧ ㄅㄢ	khui-pan	khui-pan
 開球	ㄎㄞ ㄍㄧㄨˊ	khai-kiû	khai-kiû
 開球	ㄎㄨㄧ ㄍㄧㄨˊ	khui-kiû	khui-kiû
@@ -95978,10 +96399,13 @@
 閬	ㄌㆲ˪	lòng	lòng
 閬位坐	ㄌㄤ˪ ㄨㄧ˫ ㄗㆤ˫	làng-uī-tsē	làng-ūi-chē
 閬工	ㄌㄤ˪ ㄍㄤ	làng-kang	làng-kang
+閬曠	ㄌㆲ˪ ㄎㆲ˪	lòng-khòng	lòng-khòng
+閬曠闊	ㄌㆲ˪ ㄎㆲ˪ ㄎㄨㄚㆷ	lòng-khòng-khuah	lòng-khòng-khoah
 閬月	ㄌㄤ˪ ㆣㄨㆤㆷ̇	làng-gue̍h	làng-goe̍h
 閬月	ㄌㄤ˪ ㆣㆤㆷ̇	làng-ge̍h	làng-ge̍h
 閬歇時間	ㄌㄤ˪ ㄏㄧㄛㆷ ㄒㄧˊ ㄍㄢ	làng-hioh sî-kan	làng-hioh sî-kan
 閬港	ㄌㄤ˪ ㄍㄤˋ	làng-káng	làng-káng
+閬空	ㄌㄤ˪ ㄎㄤ	làng-khang	làng-khang
 閬站	ㄌㄤ˪ ㄗㆰ˫	làng-tsām	làng-chām
 閬縫	ㄌㄤ˪ ㄆㄤ˫	làng-phāng	làng-phāng
 閬蹘	ㄌㄤ˪ ㄌㄧㄠˊ	làng-liâu	làng-liâu
@@ -95989,6 +96413,7 @@
 閬閌間	ㄌㆲ˪ ㄎㆲ˪ ㄍㄧㄥ	lòng-khòng king	lòng-khòng keng
 閬閬	ㄌㆲ˪ ㄌㆲ˪	lòng-lòng	lòng-lòng
 閬隔數	ㄌㄤ˪ ㄍㆤㆷ ㄙㆦ˪	làng-keh-sòo	làng-keh-sò͘
+閬雨站	ㄌㄤ˪ ㄏㆦ˫ ㄗㆰ˫	làng hōo-tsām	làng hō͘-chām
 閬雨縫	ㄌㄤ˪ ㄏㆦ˫ ㄆㄤ˫	làng hōo-phāng	làng hō͘-phāng
 閬雲	ㄌㄤ˪ ㄏㄨㄣˊ	làng-hûn	làng-hûn
 閬音	ㄌㄤ˪ ㄧㆬ	làng-im	làng-im
@@ -96023,6 +96448,7 @@
 閻君	ㆣㄧㆰˊ ㄍㄨㄣ	Giâm-kun	Giâm-kun
 閻王	ㆣㄧㆰˊ ㆲˊ	Giâm-ông	Giâm-ông
 閻王債	ㆣㄧㆰˊ ㆲˊ ㄗㆤ˪	giâm-ông-tsè	giâm-ông-chè
+閻羅	ㆣㄧㆰˊ ㄌㄛˊ	Giâm-lô	Giâm-lô
 閻羅星	ㄧㆰˊ ㄌㄛˊ ㄑㆪ	Iâm-lô-tshinn	Iâm-lô-chhiⁿ
 閻羅星	ㄧㆰˊ ㄌㄛˊ ㄘㆥ	Iâm-lô-tshenn	Iâm-lô-chheⁿ
 閻羅王	ㆣㄧㆰˊ ㄌㄛˊ ㆲˊ	Giâm-lô-ông	Giâm-lô-ông
@@ -96536,6 +96962,7 @@
 限時	ㄏㄢ˫ ㄒㄧˊ	hān-sî	hān-sî
 限時批	ㄏㄢ˫ ㄒㄧˊ ㄆㄨㆤ	hān-sî-phue	hān-sî-phoe
 限時批	ㄏㄢ˫ ㄒㄧˊ ㄆㆤ	hān-sî-phe	hān-sî-phe
+限時的	ㄏㄢ˫ ㄒㄧˊ ㆤ˙	hān-sî--ê	hān-sî--ê
 限期	ㄏㄢ˫ ㄍㄧˊ	hān-kî	hān-kî
 限期	ㄢ˫ ㄍㄧˊ	ān-kî	ān-kî
 限死死	ㄏㄢ˫ ㄒㄧˋ ㄒㄧˋ	hān-sí-sí	hān-sí-sí
@@ -97135,6 +97562,7 @@
 雄火	ㄏㄧㆲˊ ㄏㆤˋ	hiông-hé	hiông-hé
 雄狂	ㄏㄧㆲˊ ㄍㆲˊ	hiông-kông	hiông-kông
 雄獅	ㄏㄧㆲˊ ㄙㄞ	hiông-sai	hiông-sai
+雄蓋蓋	ㄏㄧㆲˊ ㄍㄞ˪ ㄍㄞ˪	hiông-kài-kài	hiông-kài-kài
 雄辯	ㄏㄧㆲ ㄅㄧㄢ˫	hiong-piān	hiong-piān
 雄迫迫	ㄏㄧㆲˊ ㄅㄧㄚㆷ ㄅㄧㄚㆷ	hiông-piah-piah	hiông-piah-piah
 雄逼逼	ㄏㄧㄥˊ ㄅㄧㆻ ㄅㄧㆻ	hîng-pik-pik	hêng-pek-pek
@@ -97320,6 +97748,8 @@
 雙管齊下	ㄒㄧㄤ ㄍㄨㄢˋ ㄗㆤˊ ㄏㄚ˫	siang-kuán-tsê-hā	siang-koán-chê-hā
 雙糕潤	ㄒㄧㄤ ㄍㄛ ㄌㄨㄣ˫	siang-ko-lūn	siang-ko-lūn
 雙糕潤	ㄒㄧㄤ ㄍㄛ ㆡㄨㄣ˫	siang-ko-jūn	siang-ko-jūn
+雙糕粿	ㄒㄧㄤ ㄍㄛ ㄍㄨㆤˋ	siang-ko-kué	siang-ko-kóe
+雙糕粿	ㄒㄧㄤ ㄍㄛ ㄍㆤˋ	siang-ko-ké	siang-ko-ké
 雙線	ㄒㄧㄤ ㄙㄨㆩ˪	siang-suànn	siang-sòaⁿ
 雙翼	ㄒㄧㄤ ㄒㄧㆵ̇	siang-si̍t	siang-si̍t
 雙聲響	ㄒㄧㄤ ㄒㄧㆩ ㄏㄧㆫˋ	siang-siann-hiúnn	siang-siaⁿ-hiúⁿ
@@ -98311,6 +98741,7 @@
 電唱機	ㄉㄧㄢ˫ ㄑㄧㆫ˪ ㄍㄧ	tiān-tshiùnn-ki	tiān-chhiùⁿ-ki
 電器	ㄉㄧㄢ˫ ㄎㄧ˪	tiān-khì	tiān-khì
 電器用品	ㄉㄧㄢ˫ ㄎㄧ˪ ㄧㆲ˫ ㄆㄧㄣˋ	tiān-khì iōng-phín	tiān-khì iōng-phín
+電器行	ㄉㄧㄢ˫ ㄎㄧ˪ ㄏㄤˊ	tiān-khì-hâng	tiān-khì-hâng
 電土	ㄉㄧㄢ˫ ㄊㆦˊ	tiān-thôo	tiān-thô͘
 電域	ㄉㄧㄢ˫ ㄏㄧㆻ̇	tiān-hi̍k	tiān-he̍k
 電報	ㄉㄧㄢ˫ ㄅㄛ˪	tiān-pò	tiān-pò
@@ -98359,6 +98790,7 @@
 電扇紡	ㄉㄧㄢ˫ ㄒㆪ˪ ㄆㄤˋ	tiān-sìnn-pháng	tiān-sìⁿ-pháng
 電扇風	ㄉㄧㄢ˫ ㄒㆪ˪ ㄏㆲ	tiān-sìnn-hong	tiān-sìⁿ-hong
 電扶梯	ㄉㄧㄢ˫ ㄏㄨˊ ㄊㄨㄧ	tiān-hû-thui	tiān-hû-thui
+電批	ㄉㄧㄢ˫ ㄆㄨㆤ	tiān-phue	tiān-phoe
 電抿仔	ㄉㄧㄢ˫ ㆠㄧㄣˋ ㄚˋ	tiān-bín-á	tiān-bín-á
 電掃	ㄉㄧㄢ˫ ㄙㄠ˪	tiān-sàu	tiān-sàu
 電掃帚	ㄉㄧㄢ˫ ㄙㄠ˪ ㄑㄧㄨˋ	tiān-sàu-tshiú	tiān-sàu-chhiú
@@ -98634,6 +99066,7 @@
 霧霾	ㆠㄨ˫ ㆠㄞˊ	bū-bâi	bū-bâi
 霧面	ㆠㄨ˫ ㆠㄧㄣ˫	bū-bīn	bū-bīn
 霰彈	ㄙㄨㆩ˪ ㄉㄨㆩˊ	suànn-tuânn	sòaⁿ-tôaⁿ
+露	ㄌㆦ˪	lòo	lò͘
 露	ㄌㆦ˫	lōo	lō͘
 露	ㄌㆦㆻ̇	lo̍k	lo̍k
 露出	ㄌㆦ˫ ㄘㄨㆵ̇	lōo-tshu̍t	lō͘-chhu̍t
@@ -98827,6 +99260,8 @@
 青田街	ㄑㄧㄥ ㄉㄧㄢˊ ㄍㄨㆤ	Tshing-tiân-kue	Chheng-tiân-koe
 青番仔薑	ㄘㆥ ㄏㄨㄢ ㄚˋ ㄍㄧㆧ	tshenn-huan-á-kionn	chheⁿ-hoan-á-kioⁿ
 青番薑	ㄑㆪ ㄏㄨㄢ ㄍㄧㆫ	tshinn-huan-kiunn	chhiⁿ-hoan-kiuⁿ
+青番薑仔	ㄑㆪ ㄏㄨㄢ ㄍㄧㆫ ㄚˋ	tshinn-huan-kiunn-á	chhiⁿ-hoan-kiuⁿ-á
+青番薑仔	ㄘㆥ ㄏㄨㄢ ㄍㄧㆫ ㄚˋ	tshenn-huan-kiunn-á	chheⁿ-hoan-kiuⁿ-á
 青疏	ㄑㆪ ㄙㆦ	tshinn-soo	chhiⁿ-so͘
 青疏	ㄘㆥ ㄙㆦ	tshenn-soo	chheⁿ-so͘
 青疑	ㄑㆪ ㆣㄧˊ	tshinn-gî	chhiⁿ-gî
@@ -99085,6 +99520,7 @@
 靠港	ㄎㄛ˪ ㄍㄤˋ	khò-káng	khò-káng
 靠硬	ㄎㄛ˪ ㄫㄧ˫	khò-ngī	khò-ngī
 靠硬	ㄎㄛ˪ ㄫㆤ˫	khò-ngē	khò-ngē
+靠碼頭	ㄎㄛ˪ ㆠㆤˋ ㄊㄠˊ	khò bé-thâu	khò bé-thâu
 靠礁	ㄎㄛ˪ ㄉㄚ	khò-ta	khò-ta
 靠礁	ㄎㄨㄚ˪ ㄉㄚ	khuà-ta	khòa-ta
 靠著	ㄎㄛ˪ ㄉㄧㄛㆷ̇	khò-tio̍h	khò-tio̍h
@@ -99131,6 +99567,7 @@
 面憂面皺	ㆠㄧㄣ˫ ㄧㄨ ㆠㄧㄣ˫ ㄌㄧㄠˊ	bīn-iu-bīn-liâu	bīn-iu-bīn-liâu
 面憂面皺	ㆠㄧㄣ˫ ㄧㄨ ㆠㄧㄣ˫ ㆢㄧㄠˊ	bīn-iu-bīn-jiâu	bīn-iu-bīn-jiâu
 面憂面結	ㆠㄧㄣ˫ ㄧㄨ ㆠㄧㄣ˫ ㄍㄚㆵ	bīn-iu-bīn-kat	bīn-iu-bīn-kat
+面憂面虯	ㆠㄧㄣ˫ ㄧㄨ ㆠㄧㄣ˫ ㄎㄧㄨˊ	bīn-iu-bīn-khiû	bīn-iu-bīn-khiû
 面挽挽	ㆠㄧㄣ˫ ㆠㄢˋ ㆠㄢˋ	bīn-bán-bán	bīn-bán-bán
 面捗	ㆠㄧㄣ˫ ㄅㆦˊ	bīn-pôo	bīn-pô͘
 面攏慄色	ㆠㄧㄣ˫ ㄌㆲˋ ㄌㄧㆻ ㄒㄧㆻ	bīn lóng lik-sik	bīn lóng lek-sek
@@ -99170,6 +99607,7 @@
 面目	ㆠㄧㄣ˫ ㆠㄚㆻ̇	bīn-ba̍k	bīn-ba̍k
 面目	ㆠㄧㄣ˫ ㆠㆦㆻ̇	bīn-bo̍k	bīn-bo̍k
 面目全非	ㆠㄧㄣ˫ ㆠㆦㆻ̇ ㄗㄨㄢˊ ㄏㄨㄧ	bīn-bo̍k-tsuân-hui	bīn-bo̍k-choân-hui
+面相	ㆠㄧㄣ˫ ㄒㄧㆲ˪	bīn-siòng	bīn-siòng
 面積	ㆠㄧㄢ˫ ㄐㄧㆻ	biān-tsik	biān-chek
 面積	ㆠㄧㄣ˫ ㄐㄧㆻ	bīn-tsik	bīn-chek
 面積公式	ㆠㄧㄣ˫ ㄐㄧㆻ ㄍㆲ ㄒㄧㆻ	bīn-tsik kong-sik	bīn-chek kong-sek
@@ -99489,6 +99927,7 @@
 頁過來	ㄧㄚㆷ̇ ㄍㆤ˙ ㄌㄞ˙	ia̍h--kè-lâi	ia̍h--kè-lâi
 頁面	ㄧㄚㆷ̇ ㆠㄧㄣ˫	ia̍h bīn	ia̍h bīn
 頂	ㄉㄧㄥˋ	tíng	téng
+頂	ㄉㄧㆩˋ	tiánn	tiáⁿ
 頂一日	ㄉㄧㄥˋ ㄐㄧㆵ̇ ㄌㄧㆵ̇	tíng-tsi̍t-li̍t	téng-chi̍t-li̍t
 頂一步	ㄉㄧㄥˋ ㄐㄧㆵ̇ ㄅㆦ˫	tíng-tsi̍t-pōo	téng-chi̍t-pō͘
 頂一站仔	ㄉㄧㄥˋ ㄐㄧㆵ̇ ㄗㆰ˫ ㄚˋ	tíng-tsi̍t-tsām-á	téng-chi̍t-chām-á
@@ -99502,7 +99941,7 @@
 頂下文	ㄉㄧㄥˋ ㆤ˫ ㆠㄨㄣˊ	tíng-ē-bûn	téng-ē-bûn
 頂下歲	ㄉㄧㄥˋ ㆤ˫ ㄏㄨㆤ˪	tíng-ē-huè	téng-ē-hòe
 頂下歲	ㄉㄧㄥˋ ㆤ˫ ㄏㆤ˪	tíng-ē-hè	téng-ē-hè
-頂下沿	ㄉㄧㄥˋ ㆤ˫ ㄧㄢˊ	tíng-ē iân	téng-ē iân
+頂下沿	ㄉㄧㄥˋ ㆤ˫ ㄧㄢˊ	tíng-ē-iân	téng-ē-iân
 頂世	ㄉㄧㄥˋ ㄒㄧ˪	tíng-sì	téng-sì
 頂世人	ㄉㄧㄥˋ ㄒㄧ˪ ㄌㄤˊ	tíng-sì-lâng	téng-sì-lâng
 頂世儂	ㄉㄧㄥˋ ㄒㄧ˪ ㄌㄤˊ	tíng-sì-lâng	téng-sì-lâng
@@ -99613,6 +100052,7 @@
 頂禮拜	ㄉㄧㄥˋ ㄌㆤˋ ㄅㄞ˪	tíng lé pài	téng lé pài
 頂空鬥下空	ㄉㄧㄥˋ ㄎㄤ ㄉㄠ˪ ㆤ˫ ㄎㄤ	tíng khang tàu ē khang	téng khang tàu ē khang
 頂端	ㄉㄧㄥˋ ㄉㄨㄢ	tíng-tuan	téng-toan
+頂級	ㄉㄧㄥˋ ㄍㄧㆴ	tíng-kip	téng-kip
 頂肱骨	ㄉㄧㄥˋ ㄍㆲ ㄍㄨㆵ	tíng-kong-kut	téng-kong-kut
 頂脣	ㄉㄧㄥˋ ㄉㄨㄣˊ	tíng-tûn	téng-tûn
 頂腳	ㄉㄧㄥˋ ㄎㄚ	tíng-kha	téng-kha
@@ -99889,7 +100329,7 @@
 領	ㄋㄧㄚˋ	niá	niá
 領	ㄌㄧㄥˋ	líng	léng
 領事	ㄌㄧㄥˋ ㄙㄨ˫	líng-sū	léng-sū
-領事館	ㄌㄧㄥˋ ㄙㄨ˫ ㄍㄨㄢˋ	Líng-sū-kuán	Léng-sū-koán
+領事館	ㄌㄧㄥˋ ㄙㄨ˫ ㄍㄨㄢˋ	líng-sū-kuán	léng-sū-koán
 領仔	ㄋㄧㄚˋ ㄚˋ	niá-á	niá-á
 領先	ㄌㄧㄥˋ ㄒㄧㄢ	líng-sian	léng-sian
 領兵	ㄋㄧㄚˋ ㄅㄧㄥ	niá-ping	niá-peng
@@ -99912,6 +100352,7 @@
 領巾	ㄋㄧㄚˋ ㄍㄧㄣ	niá-kin	niá-kin
 領巾	ㄋㄧㄚˋ ㄍㄨㄣ	niá-kun	niá-kun
 領帶	ㄋㄧㄚˋ ㄉㄨㄚ˪	niá-tuà	niá-tòa
+領悟	ㄌㄧㄥˋ ㄫㆦ˫	líng-ngōo	léng-ngō͘
 領悟	ㄌㄧㄥˋ ㆣㆦ˫	líng-gōo	léng-gō͘
 領情	ㄋㄧㄚˋ ㄐㄧㄥˊ	niá-tsîng	niá-chêng
 領收	ㄋㄧㄚˋ ㄒㄧㄨ	niá-siu	niá-siu
@@ -99926,6 +100367,7 @@
 領略	ㄌㄧㄥˋ ㄌㄧㄚㆻ̇	líng-lia̍k	léng-lia̍k
 領略	ㄌㄧㄥˋ ㄌㄧㆦㆻ̇	líng-lio̍k	léng-lio̍k
 領空	ㄋㄧㄚˋ ㄎㆲ	niá-khong	niá-khong
+領空	ㄌㄧㄥˋ ㄎㆲ	líng-khong	léng-khong
 領脰	ㄋㄧㄚˋ ㄉㄠ˫	niá-tāu	niá-tāu
 領航	ㄌㄧㄥˋ ㄏㄤˊ	Líng-hâng	Léng-hâng
 領著	ㄋㄧㄚˋ ㄉㄧㄛㆷ̇	niá--tio̍h	niá--tio̍h
@@ -99941,6 +100383,7 @@
 領錢片	ㄋㄧㄚˋ ㄐㆪˊ ㄆㆪ˪	niá-tsînn-phìnn	niá-chîⁿ-phìⁿ
 領隊	ㄋㄧㄚˋ ㄉㄨㄧ˫	niá-tuī	niá-tūi
 領隊	ㄌㄧㄥˋ ㄉㄨㄧ˫	líng-tuī	léng-tūi
+領養	ㄋㄧㄚˋ ㄧㆲˋ	niá-ióng	niá-ióng
 領養代替購買	ㄋㄧㄚˋ ㄧㆲˋ ㄉㄞ˫ ㄊㆤ˪ ㄍㆦ˪ ㆠㆤˋ	niá-ióng tāi-thè kòo-bé	niá-ióng tāi-thè kò͘-bé
 頡	ㄎㄧㄚㆵ	khiat	khiat
 頦	ㄏㄞˊ	hâi	hâi
@@ -99951,6 +100394,7 @@
 頭㨑尾	ㄊㄠˊ ㄗㄤ ㆠㄨㆤˋ	thâu-tsang-bué	thâu-chang-bóe
 頭㨑尾	ㄊㄠˊ ㄗㄤ ㆠㆤˋ	thâu-tsang-bé	thâu-chang-bé
 頭一	ㄊㄠˊ ㄐㄧㆵ̇	thâu-tsi̍t	thâu-chi̍t
+頭一回	ㄊㄠˊ ㄐㄧㆵ̇ ㄏㄨㆤˊ	thâu tsi̍t huê	thâu chi̍t hôe
 頭一工	ㄊㄠˊ ㄐㄧㆵ̇ ㄍㄤ	thâu tsi̍t kang	thâu chi̍t kang
 頭一步	ㄊㄠˊ ㄐㄧㆵ̇ ㄅㆦ˫	thâu tsi̍t pōo	thâu chi̍t pō͘
 頭一等	ㄊㄠˊ ㄧㆵ ㄉㄧㄥˋ	thâu-it-tíng	thâu-it-téng
@@ -100060,6 +100504,7 @@
 頭摠	ㄊㄠˊ ㄗㄤˋ	thâu-tsáng	thâu-cháng
 頭擴	ㄊㄠˊ ㄎㆦㆻ	thâu-khok	thâu-khok
 頭擺	ㄊㄠˊ ㄅㄞˋ	thâu-pái	thâu-pái
+頭改	ㄊㄠˊ ㄍㄞˋ	thâu-kái	thâu-kái
 頭方	ㄊㄠˊ ㄏㆲ	thâu-hong	thâu-hong
 頭旋	ㄊㄠˊ ㄗㆭ˫	thâu-tsn̄g	thâu-chn̄g
 頭旗	ㄊㄠˊ ㄍㄧˊ	thâu-kî	thâu-kî
@@ -100070,6 +100515,7 @@
 頭昏昏腦鈍鈍	ㄊㄠˊ ㄏㄨㄣ ㄏㄨㄣ ㄋㄠˋ ㄉㄨㄣ˪ ㄉㄨㄣ˪	thâu hun-hun náu tùn-tùn	thâu hun-hun náu tùn-tùn
 頭杮仔	ㄊㄠˊ ㄆㄨㆤ˪ ㄚˋ	thâu-phuè-á	thâu-phòe-á
 頭桱師仔	ㄊㄠˊ ㄍㆪ˪ ㄙㄞ ㄚˋ	thâu-kìnn sai-á	thâu-kìⁿ sai-á
+頭條	ㄊㄠˊ ㄉㄧㄠˊ	thâu-tiâu	thâu-tiâu
 頭梳	ㄊㄠˊ ㄙㄨㆤ	thâu-sue	thâu-soe
 頭楞楞	ㄊㄠˊ ㆣㆲˊ ㆣㆲˊ	thâu gông-gông	thâu gông-gông
 頭槌	ㄊㄠˊ ㄊㄨㄧˊ	thâu-thuî	thâu-thûi
@@ -100124,8 +100570,10 @@
 頭毛菜	ㄊㄠˊ ㄇㆦ ㄘㄞ˪	thâu-moo-tshài	thâu-mo͘-chhài
 頭毛菜	ㄊㄠˊ ㄇㆭˊ ㄘㄞ˪	thâu-mn̂g-tshài	thâu-mn̂g-chhài
 頭毛蠟	ㄊㄠˊ ㄇㆭˊ ㄌㄚㆷ̇	thâu-mn̂g-la̍h	thâu-mn̂g-la̍h
-頭毛試火	ㄊㄠˊ ㄇㆭˊ ㄑㄧ˪ ㄏㄨㆤˋ	thâu-mn̂g tshì hué	thâu-mn̂g chhì hóe
-頭毛試火	ㄊㄠˊ ㄇㆭˊ ㄑㄧ˪ ㄏㆤˋ	thâu-mn̂g tshì hé	thâu-mn̂g chhì hé
+頭毛試火	ㄊㄠˊ ㄇㆦ ㄑㄧ˪ ㄏㄨㆤˋ	thâu-moo-tshì-hué	thâu-mo͘-chhì-hóe
+頭毛試火	ㄊㄠˊ ㄇㆦ ㄑㄧ˪ ㄏㆤˋ	thâu-moo-tshì-hé	thâu-mo͘-chhì-hé
+頭毛試火	ㄊㄠˊ ㄇㆭˊ ㄑㄧ˪ ㄏㄨㆤˋ	thâu-mn̂g-tshì-hué	thâu-mn̂g-chhì-hóe
+頭毛試火	ㄊㄠˊ ㄇㆭˊ ㄑㄧ˪ ㄏㆤˋ	thâu-mn̂g-tshì-hé	thâu-mn̂g-chhì-hé
 頭毛鋏仔	ㄊㄠˊ ㄇㆭˊ ㄫㆤㆷ ㄚˋ	thâu-mn̂g-ngeh-á	thâu-mn̂g-ngeh-á
 頭毛鋏仔	ㄊㄠˊ ㄇㆭˊ ㆣㄧㄚㆴ ㄚˋ	thâu-mn̂g-giap-á	thâu-mn̂g-giap-á
 頭毛鬖鬖	ㄊㄠˊ ㄇㆭˊ ㄙㆰ˪ ㄙㆰ˪	thâu-mn̂g sàm-sàm	thâu-mn̂g sàm-sàm
@@ -100218,7 +100666,7 @@
 頭青目腫	ㄊㄠˊ ㄘㆥ ㆠㄚㆻ̇ ㄐㄧㄥˋ	thâu-tshenn-ba̍k-tsíng	thâu-chheⁿ-ba̍k-chéng
 頭面	ㄊㄠˊ ㆠㄧㄣ˫	thâu-bīn	thâu-bīn
 頭面等	ㄊㄠˊ ㆠㄧㄣ˫ ㄉㄧㄥˋ	thâu-bīn-tíng	thâu-bīn-téng
-頭面頂百	ㄊㄠˊ ㆠㄧㄣ˫ ㄉㄧㄥˋ ㄅㄚㆷ	thâu bīn-tíng-pah	thâu bīn-téng-pah
+頭面頂百	ㄊㄠˊ ㆠㄧㄣ˫ ㄉㄧㄥˋ ㄅㄚㆷ	thâu-bīn-tíng-pah	thâu-bīn-téng-pah
 頭頁	ㄊㄠˊ ㄧㄚㆷ̇	thâu-ia̍h	thâu-ia̍h
 頭頂	ㄊㄠˊ ㄉㄧㄥˋ	thâu-tíng	thâu-téng
 頭項	ㄊㄠˊ ㄏㄤ˫	thâu-hāng	thâu-hāng
@@ -100373,6 +100821,7 @@
 額𩟗	ㄏㄧㄚㆷ̇ ㄐㄧㆩˋ	hia̍h-tsiánn	hia̍h-chiáⁿ
 顎	ㄍㆦㆻ	kok	kok
 顎	ㄎㆦㆻ	khok	khok
+顎	ㆣㆦㆻ̇	go̍k	go̍k
 顏	ㆣㄢˊ	Gân	Gân
 顏回	ㆣㄢˊ ㄏㄨㆤˊ	Gân Huê	Gân Hôe
 顏寬恆	ㆣㄢˊ ㄎㄨㄢ ㄏㆲˊ	Gân Khuan-hông	Gân Khoan-hông
@@ -100397,7 +100846,7 @@
 顛倒向	ㄉㄧㄢ ㄉㄛ˪ ㄏㄧㄤ˪	tian-tò-hiàng	tian-tò-hiàng
 顛倒好	ㄉㄧㄢ ㄉㄛ˪ ㄏㄛˋ	tian-tò-hó	tian-tò-hó
 顛倒害	ㄉㄧㄢ ㄉㄛ˪ ㄏㄞ˫	tian-tò hāi	tian-tò hāi
-顛倒是	ㄉㄧㄢ ㄉㄛ˪ ㄒㄧ˫	tian-tò-sī	tian-tò-sī
+顛倒是	ㄉㄧㄢ ㄉㄛ˪ ㄒㄧ˫	tian-tò sī	tian-tò sī
 顛倒是非	ㄉㄧㄢ ㄉㄛˋ ㄒㄧ˫ ㄏㄨㄧ	tian-tó-sī-hui	tian-tó-sī-hui
 顛倒是非	ㄉㄧㄢ ㄉㄛ˪ ㄒㄧ˫ ㄏㄨㄧ	tian-tò sī-hui	tian-tò sī-hui
 顛倒爿	ㄉㄧㄢ ㄉㄛ˪ ㄅㄧㄥˊ	tian-tò-pîng	tian-tò-pêng
@@ -100434,8 +100883,8 @@
 顧到	ㄍㆦ˪ ㄍㄠ˪	kòo-kàu	kò͘-kàu
 顧厝	ㄍㆦ˪ ㄘㄨ˪	kòo-tshù	kò͘-chhù
 顧問	ㄍㆦ˪ ㆠㄨㄣ˫	kòo-būn	kò͘-būn
-顧囡仔	ㄍㆦ˪ ㆣㄧㄣˋ ㄚˋ	kòo-gín-á	kò͘-gín-á
-顧囡仔	ㄍㆦ˪ ㆣㄧㄣˋ ㄚ˙	kòo-gín--á	kò͘-gín--á
+顧囡仔	ㄍㆦ˪ ㆣㄧㄣˋ ㄚˋ	kòo gín-á	kò͘ gín-á
+顧囡仔	ㄍㆦ˪ ㆣㄧㄣˋ ㄚ˙	kòo gín--á	kò͘ gín--á
 顧墓	ㄍㆦ˪ ㆠㆲ˫	kòo bōng	kò͘ bōng
 顧守	ㄍㆦ˪ ㄒㄧㄨˋ	kòo-siú	kò͘-siú
 顧客	ㄍㆦ˪ ㄎㆤㆷ	kòo-kheh	kò͘-kheh
@@ -100996,6 +101445,8 @@
 食屎啦	ㄐㄧㄚㆷ̇ ㄙㄞˋ ㄌㄚㆷ̇	tsia̍h sái--lah	chia̍h sái--lah
 食山	ㄐㄧㄚㆷ̇ ㄙㄨㆩ	tsia̍h-suann	chia̍h-soaⁿ
 食工	ㄐㄧㄚㆷ̇ ㄍㄤ	tsia̍h-kang	chia̍h-kang
+食巾仔	ㄐㄧㄚㆷ̇ ㄍㄧㄣ ㄚˋ	tsia̍h-kin-á	chia̍h-kin-á
+食巾仔	ㄐㄧㄚㆷ̇ ㄍㄨㄣ ㄚˋ	tsia̍h-kun-á	chia̍h-kun-á
 食市	ㄐㄧㄚㆷ̇ ㄑㄧ˫	tsia̍h-tshī	chia̍h-chhī
 食帶	ㄐㄧㄚㆷ̇ ㄉㄨㄚ˪	tsia̍h-tuà	chia̍h-tòa
 食志	ㄐㄧㄚㆷ̇ ㄐㄧ˪	tsia̍h-tsì	chia̍h-chì
@@ -101015,6 +101466,8 @@
 食晝	ㄐㄧㄚㆷ̇ ㄉㄠ˪	tsia̍h-tàu	chia̍h-tàu
 食暗	ㄐㄧㄚㆷ̇ ㆰ˪	tsia̍h-àm	chia̍h-àm
 食暗頓	ㄐㄧㄚㆷ̇ ㆰ˪ ㄉㄨㆪ˪	tsia̍h-àm-tuìnn	chia̍h-àm-tùiⁿ
+食暗頓	ㄐㄧㄚㆷ̇ ㆰ˪ ㄉㆭ˪	tsia̍h-àm-tǹg	chia̍h-àm-tǹg
+食暗飯	ㄐㄧㄚㆷ̇ ㆰ˪ ㄅㆭ˫	tsia̍h-àm-pn̄g	chia̍h-àm-pn̄g
 食會	ㄐㄧㄚㆷ̇ ㄏㄨㆤ˫	tsia̍h-huē	chia̍h-hōe
 食會合	ㄐㄧㄚㆷ̇ ㆤ˫ ㄏㄚㆷ̇	tsia̍h-ē-ha̍h	chia̍h-ē-ha̍h
 食會消	ㄐㄧㄚㆷ̇ ㆤ˫ ㄒㄧㄠ	tsia̍h-ē-siau	chia̍h-ē-siau
@@ -101211,6 +101664,7 @@
 食雞腿	ㄐㄧㄚㆷ̇ ㄍㆤ ㄊㄨㄧˋ	tsia̍h-ke-thuí	chia̍h-ke-thúi
 食零星	ㄐㄧㄚㆷ̇ ㄌㄢˊ ㄙㄢ	tsia̍h-lân-san	chia̍h-lân-san
 食電	ㄐㄧㄚㆷ̇ ㄉㄧㄢ˫	tsia̍h-tiān	chia̍h-tiān
+食露水	ㄐㄧㄚㆷ̇ ㄌㆦ˫ ㄗㄨㄧˋ	tsia̍h-lōo-tsuí	chia̍h-lō͘-chúi
 食頭路	ㄐㄧㄚㆷ̇ ㄊㄠˊ ㄌㆦ˫	tsia̍h-thâu-lōo	chia̍h-thâu-lō͘
 食頭路人	ㄐㄧㄚㆷ̇ ㄊㄠˊ ㄌㆦ˫ ㄌㄤˊ	tsia̍h-thâu-lōo lâng	chia̍h-thâu-lō͘ lâng
 食題	ㄐㄧㄚㆷ̇ ㄉㄨㆤˊ	tsia̍h-tuê	chia̍h-tôe
@@ -102159,6 +102613,7 @@
 驗	ㆣㄧㆰ˫	giām	giām
 驗傷	ㆣㄧㆰ˫ ㄒㄧㆲ	giām siong	giām siong
 驗傷單	ㆣㄧㆰ˫ ㄒㄧㆲ ㄉㄨㆩ	giām-siong-tuann	giām-siong-toaⁿ
+驗光	ㆣㄧㆰ˫ ㄍㆭ	giām-kng	giām-kng
 驗尿	ㆣㄧㆰ˫ ㄌㄧㄛ˫	giām-liō	giām-liō
 驗尿	ㆣㄧㆰ˫ ㆢㄧㄛ˫	giām-jiō	giām-jiō
 驗屍	ㆣㄧㆰ˫ ㄒㄧ	giām-si	giām-si
@@ -102167,19 +102622,21 @@
 驗明正身	ㆣㄧㆰ˫ ㆠㄧㄥˊ ㄐㄧㄥ˪ ㄒㄧㄣ	giām-bîng-tsìng-sin	giām-bêng-chèng-sin
 驗疫	ㆣㄧㆰ˫ ㄧㆻ̇	giām-i̍k	giām-e̍k
 驗目睭	ㆣㄧㆰ˫ ㆠㄚㆻ̇ ㄐㄧㄨ	giām-ba̍k-tsiu	giām-ba̍k-chiu
+驗票	ㆣㄧㆰ˫ ㄆㄧㄛ˪	giām-phiò	giām-phiò
 驗算	ㆣㄧㆰ˫ ㄙㆭ˪	giām-sǹg	giām-sǹg
 驗血	ㆣㄧㆰ˫ ㄏㄨㄧㆷ	giām-huih	giām-huih
 驗血	ㆣㄧㆰ˫ ㄏㄨㆤㆷ	giām-hueh	giām-hoeh
 驗證	ㆣㄧㆰ˫ ㄐㄧㄥ˪	giām-tsìng	giām-chèng
 驗證碼	ㆣㄧㆰ˫ ㄐㄧㄥ˪ ㆠㆤˋ	giām-tsìng-bé	giām-chèng-bé
 驗貨	ㆣㄧㆰ˫ ㄏㄨㆤ˪	giām-huè	giām-hòe
+驗車	ㆣㄧㆰ˫ ㄑㄧㄚ	giām-tshia	giām-chhia
 驚	ㄍㄧㄥ	king	keng
 驚	ㄍㄧㆩ	kiann	kiaⁿ
 驚	ㄍㆥ	kenn	keⁿ
 驚	ㄍㆪ	kinn	kiⁿ
 驚一下	ㄍㄧㆩ ㄐㄧㆵ̇ ㆤ˫	kiann-tsi̍t-ē	kiaⁿ-chi̍t-ē
 驚一下戇面去	ㄍㄧㆩ ㄐㄧㆵ̇ ㆤ˫ ㆣㆲ˫ ㆠㄧㄣ˫ ㄎㄧ˙	kiann-tsi̍t-ē gōng-bīn--khì	kiaⁿ-chi̍t-ē gōng-bīn--khì
-驚一趒	ㄍㄧㆩ ㄐㄧㆵ̇ ㄉㄧㄛˊ	kiann-tsi̍t-tiô	kiaⁿ-chi̍t-tiô
+驚一趒	ㄍㄧㆩ ㄐㄧㆵ̇ ㄉㄧㄛˊ	kiann tsi̍t tiô	kiaⁿ chi̍t tiô
 驚世	ㄍㄧㆩ ㄙㆤ˪	kiann-sè	kiaⁿ-sè
 驚了	ㄍㄧㆩ ㄌㄧㄠˋ	kiann-liáu	kiaⁿ-liáu
 驚事	ㄍㄧㆩ ㄙㄨ˫	kiann-sū	kiaⁿ-sū
@@ -102215,6 +102672,7 @@
 驚掣	ㄍㄧㆩ ㄘㄨㄚㆷ	kiann-tshuah	kiaⁿ-chhoah
 驚撓草	ㄍㄧㆩ ㄫㄧㄠ ㄘㄠˋ	kiann-ngiau-tsháu	kiaⁿ-ngiau-chháu
 驚東忌西	ㄍㄧㆩ ㄉㄤ ㄎㄧ˫ ㄙㄞ	kiann-tang-khī-sai	kiaⁿ-tang-khī-sai
+驚東驚西	ㄍㄧㆩ ㄉㄤ ㄍㄧㆩ ㄙㄞ	kiann-tang-kiann-sai	kiaⁿ-tang-kiaⁿ-sai
 驚某	ㄍㄧㆩ ㆠㆦˋ	kiann bóo	kiaⁿ bó͘
 驚桀桀	ㄍㄧㆩ ㄎㄧㄚㆵ̇ ㄎㄧㄚㆵ̇	kiann-khia̍t-khia̍t	kiaⁿ-khia̍t-khia̍t
 驚桀桀	ㄍㄧㆩ ㄎㆤㆷ̇ ㄎㆤㆷ̇	kiann-khe̍h-khe̍h	kiaⁿ-khe̍h-khe̍h
@@ -102246,6 +102704,7 @@
 驚著	ㄍㄧㆩ ㄉㄧㄛㆷ̇	kiann-tio̍h	kiaⁿ-tio̍h
 驚蟄	ㄍㆥ ㄉㄧㆵ̇	kenn-ti̍t	keⁿ-ti̍t
 驚蟄	ㄍㆪ ㄉㄧㆵ̇	kinn-ti̍t	kiⁿ-ti̍t
+驚見	ㄍㄧㆩ ㄍㆪ˪	kiann-kìnn	kiaⁿ-kìⁿ
 驚見笑	ㄍㄧㆩ ㄍㄧㄢ˪ ㄒㄧㄠ˪	kiann-kiàn-siàu	kiaⁿ-kiàn-siàu
 驚醒	ㄍㄧㄥ ㄒㄧㄥˋ	king-síng	keng-séng
 驚醒	ㄍㄧㆩ ㄑㆪˋ	kiann-tshínn	kiaⁿ-chhíⁿ
@@ -102397,6 +102856,7 @@
 骹腿	ㄎㄚ ㄊㄨㄧˋ	kha-thuí	kha-thúi
 骹跡	ㄎㄚ ㄌㄧㄚㆷ	kha-liah	kha-liah
 骹跡	ㄎㄚ ㆢㄧㄚㆷ	kha-jiah	kha-jiah
+骹路	ㄎㄚ ㄌㆦ˫	kha-lōo	kha-lō͘
 骹踃間仔	ㄎㄚ ㄙㄠ ㄍㄧㄥ ㄚˋ	kha-sau-king-á	kha-sau-keng-á
 骹踏仔	ㄎㄚ ㄉㄚㆷ̇ ㄚˋ	kha-ta̍h-á	kha-ta̍h-á
 骹骨	ㄎㄚ ㄍㄨㆵ	kha-kut	kha-kut
@@ -102564,6 +103024,7 @@
 高歌	ㄍㄛ ㄍㄨㄚ	ko-kua	ko-koa
 高氣壓	ㄍㄛ ㄎㄧ˪ ㄚㆴ	ko-khì-ap	ko-khì-ap
 高氣壓中心	ㄍㄛ ㄎㄧ˪ ㄚㆴ ㄉㄧㆲ ㄒㄧㆬ	ko-khì-ap tiong-sim	ko-khì-ap tiong-sim
+高深	ㄍㄛ ㄑㄧㆬ	ko-tshim	ko-chhim
 高溫	ㄍㄛ ㄨㄣ	ko-un	ko-un
 高漲	ㄍㄛ ㄉㄧㆲ˪	ko-tiòng	ko-tiòng
 高潮	ㄍㄛ ㄉㄧㄠ	ko-tiau	ko-tiau
@@ -103302,6 +103763,8 @@
 鮡魚	ㄊㄧㄠˊ ㄏㄨˊ	thiâu-hû	thiâu-hû
 鮢鱖	ㄗㄨ ㄍㄨㆤ˪	tsu-kuè	chu-kòe
 鮢鱖	ㄗㄨ ㄍㆤ˪	tsu-kè	chu-kè
+鮢鱖魚	ㄗㄨ ㄍㄨㆤ˪ ㄏㄧˊ	tsu-kuè-hî	chu-kòe-hî
+鮢鱖魚	ㄗㄨ ㄍㆤ˪ ㄏㄨˊ	tsu-kè-hû	chu-kè-hû
 鮫	ㄍㄚ	ka	ka
 鮫	ㄍㄠ	kau	kau
 鮫鰳魚	ㄍㄚ ㄌㄚㆷ̇ ㄏㄧˊ	ka-la̍h-hî	ka-la̍h-hî
@@ -104333,6 +104796,7 @@
 麵包車	ㄇㄧ˫ ㄅㄠ ㄑㄧㄚ	mī-pau-tshia	mī-pau-chhia
 麵尪仔	ㄇㄧ˫ ㄤ ㄚˋ	mī-ang-á	mī-ang-á
 麵干	ㄇㄧ˫ ㄍㄨㆩ	mī-kuann	mī-koaⁿ
+麵店	ㄇㄧ˫ ㄉㄧㆰ˪	mī-tiàm	mī-tiàm
 麵披	ㄇㄧ˫ ㄆㄧ	mī-phi	mī-phi
 麵摵仔	ㄇㄧ˫ ㄑㄧㆻ̇ ㄚˋ	mī-tshi̍k-á	mī-chhe̍k-á
 麵擔仔	ㄇㄧ˫ ㄉㆩ˪ ㄚˋ	mī-tànn-á	mī-tàⁿ-á
@@ -105090,6 +105554,7 @@
 鼾	ㄍㆧˊ	kônn	kôⁿ
 鼾	ㄏㄨㆩ	huann	hoaⁿ
 鼾	ㄏㄨㆩˊ	huânn	hôaⁿ
+鼾鼾叫	ㄍㆧˊ ㄍㆧˊ ㄍㄧㄛ˪	kônn-kônn-kiò	kôⁿ-kôⁿ-kiò
 鼾鼾叫	ㄏㄨㆩ ㄏㄨㆩ ㄍㄧㄛ˪	huann-huann-kiò	hoaⁿ-hoaⁿ-kiò
 鼾鼾叫	ㄏㄨㆩˊ ㄏㄨㆩˊ ㄍㄧㄛ˪	huânn-huânn-kiò	hôaⁿ-hôaⁿ-kiò
 鼾鼾叫	ㄏㆧˊ ㄏㆧˊ ㄍㄧㄛ˪	hônn-hônn-kiò	hôⁿ-hôⁿ-kiò
@@ -105845,5 +106310,6 @@
 𬦰起來	ㄅㆤㆷ ㄎㄧ˙ ㄌㄞ˙	peh--khí-lâi	peh--khí-lâi
 𬦰起跤	ㄅㆤㆷ ㄎㄧˋ ㄎㄚ	peh-khí-kha	peh-khí-kha
 𬦰起跤弄	ㄅㆤㆷ ㄎㄧˋ ㄎㄚ ㄌㆲ˫	peh-khí-kha-lōng	peh-khí-kha-lōng
+𬦰起跤踉	ㄅㆤㆷ ㄎㄧˋ ㄎㄚ ㄌㆲ˫	peh-khí-kha-lōng	peh-khí-kha-lōng
 𬦰起𬦰落	ㄅㆤㆷ ㄎㄧˋ ㄅㆤㆷ ㄌㄛㆷ̇	peh-khí-peh-lo̍h	peh-khí-peh-lo̍h
 𰣻	ㄍㄛ	ko	ko
