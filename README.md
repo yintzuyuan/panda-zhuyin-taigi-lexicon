@@ -97,7 +97,7 @@ for line in open("phrases-taigi.txt", encoding="utf-8"):
 - **教育部辭典**部分依 CC BY-ND 3.0 TW 重製並標示出處。臺羅→方音符號為規則驅動的機械式標音系統轉換，無創作性投入，屬**重製**而非改作；CC BY-ND 3.0 TW 第 3 條明文授權重製、散布與公開傳輸，且不限商業用途。
 - **iTaigi**（CC0）、**台語地名**（Supaplextw 整理自 Wikidata，CC0）、**公視新詞**（CC BY 4.0）向上相容併入 CC BY-SA。
 - **教育部學科術語對譯**依政府網站資料開放宣告釋出（無償、得再授權、可改作、可商用，須註明出處＝CC BY 等價），向上相容併入 CC BY-SA。
-- 臺羅→方音符號轉換規則移植自 g0v [`trs2bpmf`](https://github.com/g0v/moedict-process)（CC0）。
+- 臺羅→方音符號轉換規則移植自 g0v [`trs2bpmf`](https://github.com/g0v/moedict-data-twblg)（上游 README 聲明其轉換與編排成果以 CC0 釋出；這支程式檔的授權未另外明示，本專案只移植演算法結構）。
 
 ## 再利用標示範本
 

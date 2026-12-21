@@ -3398,7 +3398,7 @@
 予我	ㄏㆦ˫ ㆣㄨㄚ˙	hōo--guá	hō͘--góa
 予我張著	ㄏㆦ˫ ㆣㄨㄚˋ ㄉㆭ ㄉㄧㄛㆷ̇	hōo guá tng--tio̍h	hō͘ góa tng--tio̍h
 予我請	ㄏㆦ˫ ㆣㄨㄚˋ ㄑㄧㆩˋ	hōo guá tshiánn	hō͘ góa chhiáⁿ
-予招个	ㄏㆦ˫ ㄐㄧㄛ ㆤ˙	hōo-tsio--ê	hō͘-chio--ê
+予招的	ㄏㆦ˫ ㄐㄧㄛ ㆤ˙	hōo-tsio--ê	hō͘-chio--ê
 予水駐死	ㄏㆦ˫ ㄗㄨㄧˋ ㄉㄨ˫ ㄒㄧ˙	hōo tsuí tū--sí	hō͘ chúi tū--sí
 予焦啦	ㄏㆦ˫ ㄉㄚ ㄌㄚㆷ̇	hōo ta--lah	hō͘ ta--lah
 予球擉著	ㄏㆦ˫ ㄍㄧㄨˊ ㄉㄧㄚㆻ̇ ㄉㄧㄛㆷ̇	hōo kiû tia̍k-tio̍h	hō͘ kiû tia̍k-tio̍h
@@ -6881,7 +6881,6 @@
 倦	ㄍㄨㄢ˫	kuān	koān
 倨	ㄍㄨ˪	kù	kù
 倩	ㄑㄧㆩ˪	tshiànn	chhiàⁿ
-倩个	ㄑㄧㆩ˪ ㆤ˙	tshiànn--ê	chhiàⁿ--ê
 倩人	ㄑㄧㆩ˪ ㄌㄤˊ	tshiànn-lâng	chhiàⁿ-lâng
 倩工	ㄑㄧㆩ˪ ㄍㄤ	tshiànn-kang	chhiàⁿ-kang
 倩的	ㄑㄧㆩ˪ ㆤˊ	tshiànn-ê	chhiàⁿ-ê
@@ -26509,7 +26508,6 @@
 宋江陣	ㄒㄧㆲ˪ ㄍㄤ ㄉㄧㄣ˫	Siòng-kang-tīn	Siòng-kang-tīn
 宋江陣	ㄙㆲ˪ ㄍㄤ ㄉㄧㄣ˫	Sòng-kang-tīn	Sòng-kang-tīn
 宋版	ㄙㆲ˪ ㄅㄢˋ	Sòng-pán	Sòng-pán
-宋盻个	ㄙㆲ˪ ㄆㄢ˪ ㆤ˙	sòng-phàn--ê	sòng-phàn--ê
 宋盼	ㄙㆲ˪ ㄆㄢ˪	sòng-phàn	sòng-phàn
 宋盼的	ㄙㆲ˪ ㄆㄢ˪ ㆤ˙	sòng-phàn--ê	sòng-phàn--ê
 宋米仔	ㄙㆲ˪ ㆠㄧˋ ㄚˋ	sòng-bí-á	sòng-bí-á
@@ -48162,7 +48160,7 @@
 楗	ㄍㄢ˫	kān	kān
 楗	ㄍㄧㄥ˫	kīng	kēng
 楗	ㄍㆮ˫	kāinn	kāiⁿ
-楗个	ㄍㆮ˫ ㆤ˙	kāinn--ê	kāiⁿ--ê
+楗的	ㄍㆮ˫ ㆤ˙	kāinn--ê	kāiⁿ--ê
 楗空	ㄍㆮ˫ ㄎㄤ	kāinn-khang	kāiⁿ-khang
 楗錢	ㄍㆮ˫ ㄐㆪˊ	kāinn-tsînn	kāiⁿ-chîⁿ
 楚	ㄘㄛˋ	tshó	chhó
